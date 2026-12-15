@@ -23,9 +23,9 @@ Cybersecurity · Python Programming · Drone Engineering · AI Engineering · Co
 
 ## 🚀 برنامج المشاريع اليومية | Daily Project Program
 
-**10 مشاريع حقيقية كل يوم**، مشروع كل ساعتين من 6 الصبح لـ12 الليل (بتوقيت بغداد). كل مشروع: لوحة تحكم حقيقية، تصميم حديث بأنيميشن وأيقونات متحركة، عربي/إنجليزي، مساعد **صابونة AI** 🔴 داخل المشروع، ويجرّبونه **20 وكيل ذكاء اصطناعي** على كل صفحة قبل النشر.
+**10 مشاريع حقيقية كل يوم**، مشروع كل ساعتين من 6 الصبح لـ12 الليل (بتوقيت الولايات المتحدة الأمريكية). كل مشروع: لوحة تحكم حقيقية، تصميم حديث بأنيميشن وأيقونات متحركة، عربي/إنجليزي، مساعد **صابونة AI** 🔴 داخل المشروع، ويجرّبونه **20 وكيل ذكاء اصطناعي** على كل صفحة قبل النشر.
 
-**10 real projects every day**, one every two hours from 06:00 to 00:00 (Baghdad time). Every project: a real dashboard, modern animated design with animated icons, Arabic/English, a **Sabouna AI** 🔴 assistant inside, and testing by **20 AI agents** on every page before publishing.
+**10 real projects every day**, one every two hours from 06:00 to 00:00 (U.S. time). Every project: a real dashboard, modern animated design with animated icons, Arabic/English, a **Sabouna AI** 🔴 assistant inside, and testing by **20 AI agents** on every page before publishing.
 
 | الوقت Time | المجال Field | الوقت Time | المجال Field |
 |:---:|:---|:---:|:---|
