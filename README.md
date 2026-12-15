@@ -1,149 +1,156 @@
-# MURTAZA | SOFTWARE DEVELOPER
+<div align="center">
 
-## 🚀 المشاريع
+<img src="assets/banner.svg" alt="المبرمج مرتضى | Programmer Mortada" width="100%"/>
 
-- [Soap AI](https://github.com/Murtaza-omr/Soap-ai) — منصة الذكاء الاصطناعي.
-- [MURTAZA Safe Python Tools](https://github.com/Murtaza-omr/safe-python-tools) — أدوات Python دفاعية لـ iSH وTermux.
+<img src="assets/sabouna.svg" alt="صابونة AI | Sabouna AI" width="150"/>
 
-## 🧰 الأدوات المنشورة
+# المبرمج مرتضى | Programmer Mortada
 
-كل أداة في مستودع مستقل مع README وطريقة تشغيل على Python وTermux وiSH.
+**أبني مشاريع حقيقية كل يوم — لا محاكاة، لا بيانات وهمية، كل شي يشتغل فعلياً.**
+**I build real projects every day — no simulations, no fake data, everything actually works.**
 
-- [01-url-header-audit](https://github.com/Murtaza-omr/01-url-header-audit)
-- [02-tls-certificate-viewer](https://github.com/Murtaza-omr/02-tls-certificate-viewer)
-- [03-dns-record-inspector](https://github.com/Murtaza-omr/03-dns-record-inspector)
-- [04-password-policy-checker](https://github.com/Murtaza-omr/04-password-policy-checker)
-- [05-secret-pattern-scanner](https://github.com/Murtaza-omr/05-secret-pattern-scanner)
-- [06-file-integrity-manifest](https://github.com/Murtaza-omr/06-file-integrity-manifest)
-- [07-json-log-analyzer](https://github.com/Murtaza-omr/07-json-log-analyzer)
-- [08-csv-log-summary](https://github.com/Murtaza-omr/08-csv-log-summary)
-- [35-checksum-compare](https://github.com/Murtaza-omr/35-checksum-compare)
-- [36-base64-utility](https://github.com/Murtaza-omr/36-base64-utility)
-- [37-url-encoder](https://github.com/Murtaza-omr/37-url-encoder)
-- [38-html-escape-tool](https://github.com/Murtaza-omr/38-html-escape-tool)
-- [39-ini-reader](https://github.com/Murtaza-omr/39-ini-reader)
-- [40-http-status-cli](https://github.com/Murtaza-omr/40-http-status-cli)
-- [41-color-palette](https://github.com/Murtaza-omr/41-color-palette)
-- [42-token-generator](https://github.com/Murtaza-omr/42-token-generator)
-- [43-test-data-generator](https://github.com/Murtaza-omr/43-test-data-generator)
-- [44-python-import-report](https://github.com/Murtaza-omr/44-python-import-report)
+🛡️ الأمن السيبراني · 🐍 برمجة بايثون · 🚁 هندسة الطائرات المسيّرة · 🧠 هندسة الذكاء الاصطناعي · 💻 هندسة الكمبيوتر
+Cybersecurity · Python Programming · Drone Engineering · AI Engineering · Computer Engineering
 
-## 🧪 مجموعة 500 أداة هندسية قيد النشر
+![Daily Projects](https://img.shields.io/badge/projects-10%20per%20day-red?style=for-the-badge)
+![Tested](https://img.shields.io/badge/tested%20by-20%20AI%20agents-blue?style=for-the-badge)
+![Bilingual](https://img.shields.io/badge/Arabic%20%2F%20English-bilingual-green?style=for-the-badge)
+![Sabouna AI](https://img.shields.io/badge/Sabouna%20AI-inside%20every%20project-red?style=for-the-badge)
 
-تم إنشاء وفحص 500 أداة محليًا، مقسمة إلى البرمجة، هندسة الحاسوب، هندسة الطائرات المسيّرة بالمحاكاة والتحليل غير التشغيلي، الهندسة الميكانيكية، والكهرومغناطيسية. ستظهر روابطها هنا فقط بعد تحقق GitHub من كل مستودع فعليًا.
-
-
-## 📄 الملف التعريفي والخدمات
-
-# MURTAZA | SOFTWARE DEVELOPER
-
-> 💻 من الفكرة إلى الكود… ومن الكود إلى مشروع متكامل.
-
-أنا المبرمج **مرتضى MURTAZA**، متخصص في تطوير التطبيقات والمواقع والأنظمة والبرمجيات، وصناعة الأدوات البرمجية باستخدام لغات وتقنيات متعددة.
-
-## 🔥 خدماتي البرمجية والأسعار
-
-### 🍎 تطبيقات iOS – Apple App Store
-**150$**
-
-- البرمجة والتصميم.
-- الرفع على متجر Apple App Store.
-- التسليم وتفعيل ميزة الأرباح.
-
-### 🤖 تطبيقات Android – Google Play
-**120$**
-
-- البرمجة والتصميم.
-- الرفع على Google Play.
-- التسليم وتفعيل ميزة الأرباح.
-
-### 🌐 مواقع الويب 2D
-**80$**
-
-- تصميم وبرمجة المواقع.
-- النشر والدومين والاستضافة.
-
-### 🚀 مواقع الويب ثلاثية الأبعاد 3D
-**100$**
-
-- تصميم وبرمجة بتقنيات 3D.
-- مؤثرات وحركات تفاعلية.
-- النشر والدومين والاستضافة.
-
-### 🖥️ أنظمة وبرامج Windows EXE
-**75$**
-
-- تطوير برامج وأنظمة سطح المكتب.
-- واجهات احترافية.
-- تسليم بصيغة EXE.
-
-### 🐧 أنظمة وبرامج Linux
-**85$**
-
-- تطوير أنظمة وأدوات مخصصة.
-- برمجة أدوات سطر الأوامر.
-- تسليم المشاريع.
+</div>
 
 ---
 
-## 👨‍💻 لغات البرمجة والتطوير
+## 🚀 برنامج المشاريع اليومية | Daily Project Program
 
-- **Python** – بايثون.
-- **C++** – سي بلس بلس.
-- **Java** – جافا.
+**10 مشاريع حقيقية كل يوم**، مشروع كل ساعتين من 6 الصبح لـ12 الليل (بتوقيت بغداد). كل مشروع: لوحة تحكم حقيقية، تصميم حديث بأنيميشن وأيقونات متحركة، عربي/إنجليزي، مساعد **صابونة AI** 🔴 داخل المشروع، ويجرّبونه **20 وكيل ذكاء اصطناعي** على كل صفحة قبل النشر.
 
-### تطوير وبرمجة
+**10 real projects every day**, one every two hours from 06:00 to 00:00 (Baghdad time). Every project: a real dashboard, modern animated design with animated icons, Arabic/English, a **Sabouna AI** 🔴 assistant inside, and testing by **20 AI agents** on every page before publishing.
 
-- صناعة أدوات وبرمجيات بلغة Python.
-- تطوير أدوات مخصصة لمختبرات الأمن السيبراني.
-- أدوات فحص وتحليل الشبكات.
-- أدوات تحليل البيانات والملفات.
-- أتمتة المهام البرمجية.
-- تطوير سكربتات وأدوات تقنية مخصصة.
-- بناء أنظمة وحلول برمجية متقدمة.
-
-## 🛡️ الأمن السيبراني Cybersecurity
-
-- تطوير أدوات لمختبرات اختبار الأمن السيبراني.
-- برمجة أدوات تحليل وفحص أمني.
-- تحليل الأنظمة والشبكات.
-- تطوير حلول أمن المعلومات.
-- أتمتة عمليات الفحص والتحليل داخل المختبرات.
-
-## 🎓 الشهادات والمؤهلات
-
-أمتلك شهادات في المجالات التالية:
-
-- برمجة التطبيقات.
-- برمجة المواقع الإلكترونية.
-- برمجة قواعد البيانات.
-- الذكاء الاصطناعي AI.
-- أمن المعلومات والأمن السيبراني Cybersecurity.
-
-## ⚡ مشاريع وحلول برمجية حسب الطلب
-
-- تطبيقات الهواتف الذكية.
-- المواقع والمتاجر الإلكترونية.
-- أنظمة الإدارة والمحاسبة.
-- برامج Windows وLinux.
-- مشاريع الذكاء الاصطناعي.
-- قواعد البيانات.
-- أدوات Python.
-- الأنظمة البرمجية المتخصصة.
+| الوقت Time | المجال Field | الوقت Time | المجال Field |
+|:---:|:---|:---:|:---|
+| 06:00 | 🛡️ الأمن السيبراني Cybersecurity | 16:00 | 🛡️ الأمن السيبراني Cybersecurity |
+| 08:00 | 🐍 برمجة بايثون Python Programming | 18:00 | 🐍 برمجة بايثون Python Programming |
+| 10:00 | 🚁 هندسة الطائرات المسيّرة Drone Engineering | 20:00 | 🚁 هندسة الطائرات المسيّرة Drone Engineering |
+| 12:00 | 🧠 هندسة الذكاء الاصطناعي AI Engineering | 22:00 | 🧠 هندسة الذكاء الاصطناعي AI Engineering |
+| 14:00 | 💻 هندسة الكمبيوتر Computer Engineering | 00:00 | 💻 هندسة الكمبيوتر Computer Engineering |
 
 ---
 
-## 📩 للتواصل وطلب تنفيذ مشروعك
+## 📂 المشاريع | Projects
 
-**👨‍💻 المبرمج مرتضى | MURTAZA**
+### 🧠 الذكاء الاصطناعي | AI
 
-- 📸 Instagram: [@hd34](https://instagram.com/hd34)
-- ✈️ Telegram: [+1 763 342 2732](tel:+17633422732)
+<table>
+<tr>
+<td width="50%" valign="top">
 
-# MURTAZA SOFTWARE DEVELOPMENT
+#### 🧠 مختبر التعلّم الآلي بدون كود
+#### No-Code ML Lab
 
-> **Your Idea. My Code. Your Future.**
+تدريب 4 نماذج تعلّم آلي حقيقية من ملف CSV داخل المتصفح، مع لوحة تحكم ومصفوفة ارتباك وتنبؤ مباشر.
+Train 4 real ML models from a CSV file in the browser, with a dashboard, confusion matrix and live prediction.
+
+🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/no-code-ml-lab/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/no-code-ml-lab)
+
+</td>
+<td width="50%" valign="top">
+
+#### 🔴 صابونة AI
+#### Sabouna AI
+
+منصة ذكاء اصطناعي عربية: محادثة، بناء مواقع وأدوات بالوكلاء، نشر المواقع، وشخصية صابونة الحمراء.
+Arabic AI platform: chat, agent-built websites and tools, site publishing, and the red Sabouna character.
+
+🔗 [المعاينة Live Preview](https://sabouna-ai-production.up.railway.app) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/Soap-ai)
+
+</td>
+</tr>
+</table>
+
+### 🚁 الطائرات المسيّرة والرصد | Drones & Detection
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+#### 📷 رادار الكاميرا
+#### Camera Radar
+
+رصد حركة حقيقي بكاميرا الجهاز: مربع ورقم لكل جسم، التقاط وصوت للجسم المتحرك فقط، ولوحة تحكم كاملة.
+Real motion detection with the device camera: box + number per body, capture and sound for moving bodies only, full dashboard.
+
+🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/camera-radar/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/camera-radar)
+
+</td>
+<td width="50%" valign="top">
+
+#### 🧊 رادار الثلاجة والمخزن
+#### Fridge & Pantry Radar
+
+تتبّع تواريخ انتهاء أكل الثلاجة والمجمّدة والمخزن، تنبيه قبل التلف، قائمة تسوّق، ونسبة هدر حقيقية.
+Track food expiry dates across fridge, freezer and pantry, alerts before waste, shopping list, real waste rate.
+
+🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/fridge-pantry-radar/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/fridge-pantry-radar)
+
+</td>
+</tr>
+</table>
+
+### 💻 هندسة الكمبيوتر | Computer Engineering
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+#### 🖥️ مخطط راك السيرفرات المنزلي
+#### Homelab Rack Planner
+
+حساب حمل الكهرباء والقاطع والتكلفة والحرارة BTU وتدفق الهواء وزمن الـ UPS من أرقامك الحقيقية، مع منظر راك وتنبيهات.
+Calculate power load, breaker, cost, BTU heat, airflow and UPS runtime from your real numbers, with rack view and alerts.
+
+🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/homelab-rack-planner/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/homelab-rack-planner)
+
+</td>
+<td width="50%" valign="top">
+
+#### ⏳ مشاريع جديدة كل يوم
+#### New projects daily
+
+10 مشاريع حقيقية كل يوم بالمجالات الخمسة — تابع المستودعات الجديدة هنا.
+10 real projects every day across the five fields — watch for new repositories here.
+
+🔗 [كل المستودعات All Repositories](https://github.com/Murtaza-omr?tab=repositories)
+
+</td>
+</tr>
+</table>
 
 ---
 
-> جميع الأسعار بالدولار الأمريكي، والميزات الإضافية تُحدد حسب متطلبات المشروع.
+## 🔴 صابونة AI | Sabouna AI
+
+<div align="center">
+
+<img src="assets/sabouna.svg" alt="صابونة AI" width="110"/>
+
+**كرة حمراء مستديرة بعينين فقط — موجودة داخل كل مشروع، عيونها تتبع لمسك، واسألها عن المشروع وبياناتك فتجاوبك بشكل حقيقي.**
+**A round red ball with only two eyes — inside every project, her eyes follow your touch, ask her about the project and your data and she answers for real.**
+
+</div>
+
+---
+
+## 🛠️ شلون أشتغل | How I Work
+
+- ✅ **كل شي حقيقي** — لا محاكاة، لا بيانات وهمية، لا أزرار ميتة. Everything is real — no simulations, no fake data, no dead buttons.
+- 🤖 **20 وكيل ذكاء اصطناعي** يجرّبون كل صفحة بالمشروع ويبلغون عن الأخطاء قبل النشر. 20 AI agents test every page and report errors before publishing.
+- 📊 **لوحة تحكم حقيقية** بمؤشرات محسوبة من البيانات الفعلية في كل مشروع. A real dashboard with indicators computed from actual data in every project.
+- 🎨 **تصميم حديث متطور** بأنيميشن متحرك وأيقونات متحركة تفاعلية. Modern advanced design with real animation and interactive animated icons.
+- 🌍 **عربي / English** في كل مشروع، وأفكار منتشرة بأمريكا وأوروبا ونادرة بالشرق الأوسط. Arabic/English in every project, ideas common in the US/Europe and rare in the Middle East.
+
+<div align="center">
+
+**المبرمج مرتضى | Programmer Mortada** 🔴 صابونة AI
+
+</div>
