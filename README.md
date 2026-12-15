@@ -124,6 +124,20 @@ Arabic AI platform: chat, agent-built websites and tools, site publishing, and t
 
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+
+#### 🧠 مختبر الشبكات العصبية التفاعلي
+#### Neural Network Playground
+
+شبكة عصبية حقيقية تُدرَّب بالانتشار الخلفي داخل المتصفح: حدّ قرار حي، لوحة تحكم، مصفوفة التباس، وتصدير النموذج.
+A real neural network trained by backpropagation in the browser: live decision boundary, dashboard, confusion matrix, and model export.
+
+🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/neural-network-playground/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/neural-network-playground)
+
+</td>
+<td width="50%" valign="top"></td>
+</tr>
 </table>
 
 ### 🚁 الطائرات المسيّرة والرصد | Drones & Detection
