@@ -39,6 +39,35 @@ Cybersecurity · Python Programming · Drone Engineering · AI Engineering · Co
 
 ## 📂 المشاريع | Projects
 
+### 🛡️ الأمن السيبراني | Cybersecurity
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+#### 🛡️ حارس مصادقة البريد الإلكتروني
+#### Email Auth Guardian
+
+فحص حي حقيقي لسجلات SPF وDKIM وDMARC من DNS مباشرة، تحليل ترويسات الرسائل لكشف الانتحال، وتحليل تقارير DMARC XML، مع لوحة تحكم ومساعد صابونة AI.
+Real live SPF/DKIM/DMARC checks straight from DNS, email-header spoof analysis, and DMARC XML report parsing, with a dashboard and Sabouna AI assistant.
+
+🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/email-auth-guardian/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/email-auth-guardian)
+
+</td>
+<td width="50%" valign="top">
+
+#### ⏳ مشاريع أمن سيبراني جديدة
+#### More cybersecurity projects
+
+مشروعا أمن سيبراني دفاعي كل يوم ضمن البرنامج اليومي — تابع المستودعات الجديدة هنا.
+Two defensive cybersecurity projects every day in the daily program — watch for new repositories here.
+
+🔗 [كل المستودعات All Repositories](https://github.com/Murtaza-omr?tab=repositories)
+
+</td>
+</tr>
+</table>
+
 ### 🧠 الذكاء الاصطناعي | AI
 
 <table>
