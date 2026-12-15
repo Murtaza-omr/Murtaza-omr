@@ -201,13 +201,13 @@ Calculate power load, breaker, cost, BTU heat, airflow and UPS runtime from your
 </td>
 <td width="50%" valign="top">
 
-#### ⏳ مشاريع جديدة كل يوم
-#### New projects daily
+#### 💾 مخطّط RAID والتخزين
+#### RAID & Storage Planner
 
-10 مشاريع حقيقية كل يوم بالمجالات الخمسة — تابع المستودعات الجديدة هنا.
-10 real projects every day across the five fields — watch for new repositories here.
+السعة الفعلية وتحمّل الأعطال وزمن إعادة البناء والكلفة لكل TB ومخاطر الفشل لمصفوفة NAS أو سيرفر، مع مقارنة كل مستويات RAID وZFS.
+Usable capacity, fault tolerance, rebuild time, cost per TB and failure risk for a NAS or server array, comparing every RAID and ZFS level.
 
-🔗 [كل المستودعات All Repositories](https://github.com/Murtaza-omr?tab=repositories)
+🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/raid-storage-planner/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/raid-storage-planner)
 
 </td>
 </tr>
