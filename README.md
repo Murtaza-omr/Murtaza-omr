@@ -68,6 +68,35 @@ Two defensive cybersecurity projects every day in the daily program — watch fo
 </tr>
 </table>
 
+### 🐍 برمجة بايثون | Python Programming
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+#### 🐍 استوديو جودة كود بايثون
+#### Python Code Quality Studio
+
+تحليل حقيقي لجودة كود بايثون داخل المتصفح: درجة صحة، تعقيد كل دالة، قابلية صيانة، وكشف مخاطر أمنية، مع سكربت بايثون حقيقي لنفس التحليل بسطر الأوامر.
+Real Python code-quality analysis in the browser: health score, per-function complexity, maintainability, and security-risk detection, plus a real Python CLI for the same analysis.
+
+🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/python-code-quality-studio/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/python-code-quality-studio)
+
+</td>
+<td width="50%" valign="top">
+
+#### ⏳ مشاريع بايثون جديدة
+#### More Python projects
+
+مشروعا برمجة بايثون كل يوم ضمن البرنامج اليومي — تابع المستودعات الجديدة هنا.
+Two Python programming projects every day in the daily program — watch for new repositories here.
+
+🔗 [كل المستودعات All Repositories](https://github.com/Murtaza-omr?tab=repositories)
+
+</td>
+</tr>
+</table>
+
 ### 🧠 الذكاء الاصطناعي | AI
 
 <table>
