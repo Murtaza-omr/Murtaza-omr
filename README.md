@@ -153,6 +153,21 @@ Track food expiry dates across fridge, freezer and pantry, alerts before waste, 
 
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+
+#### 🚁 محلّل سجلات طيران المسيّرات وصحة البطارية
+#### Drone Flight Log & Battery Health Analyzer
+
+تحليل سجل طيران CSV حقيقي: مسار GPS ومسافة Haversine وارتفاع وسرعة واستهلاك بطارية وتنبيهات سلامة، مع سجل طيران وصحة بطارية وفحص قبل الإقلاع.
+Real CSV flight-log analysis: GPS track, Haversine distance, altitude, speed, battery drain and safety warnings, with a logbook, battery health and pre-flight checklist.
+
+🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/drone-flight-log-analyzer/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/drone-flight-log-analyzer)
+
+</td>
+<td width="50%" valign="top">
+</td>
+</tr>
 </table>
 
 ### 💻 هندسة الكمبيوتر | Computer Engineering
