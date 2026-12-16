@@ -56,13 +56,13 @@ Real live SPF/DKIM/DMARC checks straight from DNS, email-header spoof analysis, 
 </td>
 <td width="50%" valign="top">
 
-#### ⏳ مشاريع أمن سيبراني جديدة
-#### More cybersecurity projects
+#### 🛡️ رادار سجلات الأمان
+#### Security Log Radar
 
-مشروعا أمن سيبراني دفاعي كل يوم ضمن البرنامج اليومي — تابع المستودعات الجديدة هنا.
-Two defensive cybersecurity projects every day in the daily program — watch for new repositories here.
+محلّل سجلات دفاعي حقيقي بالمتصفح: سجلات SSH وApache/Nginx وJSON/CSV تكشف تخمين كلمات المرور وحشو الاعتماد والمسح والحقن، بلوحة تحكم حية ودرجة مخاطرة لكل IP ومساعد صابونة AI — كل التحليل محلي على جهازك.
+Real defensive log analyzer in the browser: SSH, Apache/Nginx, JSON/CSV logs reveal password brute force, credential stuffing, scanning and injection, with a live dashboard, per-IP risk score and Sabouna AI assistant — all analysis stays on your device.
 
-🔗 [كل المستودعات All Repositories](https://github.com/Murtaza-omr?tab=repositories)
+🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/security-log-radar/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/security-log-radar)
 
 </td>
 </tr>
