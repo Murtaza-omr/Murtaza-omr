@@ -57,6 +57,7 @@ Cybersecurity · Python Programming · Drone Engineering · AI Engineering · Co
 | [🧹 Python Data Cleaning Studio](https://murtaza-omr.github.io/python-data-cleaning-studio/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/python-data-cleaning-studio?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/python-data-cleaning-studio) |
 | [🗺️ Drone Photogrammetry Planner](https://murtaza-omr.github.io/drone-photogrammetry-planner/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/drone-photogrammetry-planner?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/drone-photogrammetry-planner) |
 | [🧩 PC Build & Bottleneck Studio](https://murtaza-omr.github.io/pc-build-bottleneck-studio/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/pc-build-bottleneck-studio?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/pc-build-bottleneck-studio) |
+| [🛡️ Vulnerability Prioritization Studio](https://murtaza-omr.github.io/vuln-prioritization-studio/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/vuln-prioritization-studio?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/vuln-prioritization-studio) |
 | [📷 Camera Radar](https://murtaza-omr.github.io/camera-radar/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/camera-radar?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/camera-radar) |
 | [🔴 Sabouna AI — صابونة](https://sabouna-ai-production.up.railway.app) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/Soap-ai?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/Soap-ai) |
 
@@ -88,6 +89,19 @@ Real live SPF/DKIM/DMARC checks straight from DNS, email-header spoof analysis, 
 Real defensive log analyzer in the browser: SSH, Apache/Nginx, JSON/CSV logs reveal password brute force, credential stuffing, scanning and injection, with a live dashboard, per-IP risk score and Sabouna AI assistant — all analysis stays on your device.
 
 🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/security-log-radar/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/security-log-radar)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+#### 🛡️ استوديو أولويات الثغرات KEV + EPSS + CVSS
+#### Vulnerability Prioritization Studio
+
+رتّب إصلاح الثغرات بما يُستغَل فعلياً: كتالوج CISA KEV الحي للثغرات المستغَلّة في الواقع + احتمال الاستغلال EPSS من FIRST + حاسبة CVSS 3.1 رسمية، بدرجة أولوية شفافة ومهل SLA ولوحة تحكم حية ومساعد صابونة AI — بيانات أصولك لا تغادر متصفحك.
+Patch in the order attackers actually exploit: the live CISA KEV known-exploited catalog + FIRST EPSS exploitation probability + an official CVSS 3.1 calculator, with a transparent priority score, SLA windows, a live dashboard and Sabouna AI assistant — your asset data never leaves your browser.
+
+🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/vuln-prioritization-studio/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/vuln-prioritization-studio)
 
 </td>
 </tr>
