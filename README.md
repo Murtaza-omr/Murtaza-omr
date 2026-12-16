@@ -61,6 +61,7 @@ Cybersecurity · Python Programming · Drone Engineering · AI Engineering · Co
 | [🧩 PC Build & Bottleneck Studio](https://murtaza-omr.github.io/pc-build-bottleneck-studio/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/pc-build-bottleneck-studio?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/pc-build-bottleneck-studio) |
 | [🛡️ Vulnerability Prioritization Studio](https://murtaza-omr.github.io/vuln-prioritization-studio/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/vuln-prioritization-studio?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/vuln-prioritization-studio) |
 | [🌀 Drone Propulsion Lab](https://murtaza-omr.github.io/drone-propulsion-lab/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/drone-propulsion-lab?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/drone-propulsion-lab) |
+| [🎯 Recommendation Engine Lab](https://murtaza-omr.github.io/recommendation-engine-lab/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/recommendation-engine-lab?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/recommendation-engine-lab) |
 | [⚡ Zeus Sideloading Guide — دليل Zeus](https://murtaza-omr.github.io/zeus-sideloading-guide/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/zeus-sideloading-guide?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/zeus-sideloading-guide) |
 | [📷 Camera Radar](https://murtaza-omr.github.io/camera-radar/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/camera-radar?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/camera-radar) |
 | [🔴 Sabouna AI — صابونة](https://sabouna-ai-production.up.railway.app) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/Soap-ai?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/Soap-ai) |
@@ -216,6 +217,20 @@ Up to 8 real forecasting models (Holt-Winters, AR, seasonal regression) compete 
 🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/time-series-forecasting-studio/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/time-series-forecasting-studio)
 
 </td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+#### 🎯 مختبر محرك التوصية
+#### Recommendation Engine Lab
+
+أنظمة توصية حقيقية بالمتصفح: ترشيح تعاوني عنصر/مستخدم وتحليل مصفوفات SGD على تقييماتك، تقييم باختبار محجوز (RMSE/Precision@5) وتوصيات مفسَّرة ولوحة تحكم.
+Real recommender systems in the browser: item/user collaborative filtering and SGD matrix factorization on your ratings, held-out evaluation (RMSE/Precision@5), explained recommendations and a dashboard.
+
+🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/recommendation-engine-lab/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/recommendation-engine-lab)
+
+</td>
+<td width="50%" valign="top"></td>
 </tr>
 </table>
 
