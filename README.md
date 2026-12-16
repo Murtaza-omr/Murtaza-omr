@@ -193,6 +193,15 @@ Real CSV flight-log analysis: GPS track, Haversine distance, altitude, speed, ba
 
 </td>
 <td width="50%" valign="top">
+
+#### 🗺️ مخطّط مهام التصوير المساحي للمسيّرات
+#### Drone Photogrammetry Mission Planner
+
+من كاميرتك الحقيقية: GSD وبصمة الصورة وخطوط الطيران وعدد الصور والمسافة والوقت والبطاريات، مع خريطة مسار متحركة وتصدير خطة JSON/CSV وتنبيهات سلامة.
+From your real camera: GSD, footprint, flight lines, photo count, distance, time and batteries, with an animated route map, JSON/CSV export and safety alerts.
+
+🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/drone-photogrammetry-planner/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/drone-photogrammetry-planner)
+
 </td>
 </tr>
 </table>
