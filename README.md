@@ -85,6 +85,19 @@ Real Python code-quality analysis in the browser: health score, per-function com
 </td>
 <td width="50%" valign="top">
 
+#### 🧹 استوديو تنظيف البيانات بايثون
+#### Python Data Cleaning Studio
+
+ارفع CSV فوضوياً فيحلّل كل عمود حقيقياً (نوع/مفقود/شواذ/جودة) ويطبّق خطوات تنظيف قابلة للتكرار، ثم يصدّر CSV نظيفاً وسكربت بايثون يعيد نفس الخطوات بالضبط، مع لوحة تحكم حية ومساعد صابونة AI.
+Upload a messy CSV for real per-column profiling (type/missing/outliers/quality) and a repeatable cleaning pipeline, then export a cleaned CSV plus a Python script that reproduces the exact steps, with a live dashboard and Sabouna AI assistant.
+
+🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/python-data-cleaning-studio/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/python-data-cleaning-studio)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
 #### ⏳ مشاريع بايثون جديدة
 #### More Python projects
 
