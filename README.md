@@ -37,6 +37,30 @@ Cybersecurity · Python Programming · Drone Engineering · AI Engineering · Co
 
 ---
 
+
+<!-- live-demos-v1 -->
+## ▶️ عروض حية — جرّب الآن | Live Demos — Try Now
+
+كل مشروع يشتغل مباشرة بالمتصفح، بدون تثبيت. Every project runs live in your browser, no install.
+
+| المشروع Project | ⭐ |
+|---|---|
+| [🧊 Fridge & Pantry Radar](https://murtaza-omr.github.io/fridge-pantry-radar/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/fridge-pantry-radar?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/fridge-pantry-radar) |
+| [🧠 No-Code ML Lab](https://murtaza-omr.github.io/no-code-ml-lab/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/no-code-ml-lab?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/no-code-ml-lab) |
+| [🖥️ Homelab Rack Planner](https://murtaza-omr.github.io/homelab-rack-planner/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/homelab-rack-planner?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/homelab-rack-planner) |
+| [🛡️ Email Auth Guardian](https://murtaza-omr.github.io/email-auth-guardian/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/email-auth-guardian?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/email-auth-guardian) |
+| [🐍 Python Code Quality Studio](https://murtaza-omr.github.io/python-code-quality-studio/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/python-code-quality-studio?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/python-code-quality-studio) |
+| [🚁 Drone Flight Log Analyzer](https://murtaza-omr.github.io/drone-flight-log-analyzer/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/drone-flight-log-analyzer?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/drone-flight-log-analyzer) |
+| [🧠 Neural Network Playground](https://murtaza-omr.github.io/neural-network-playground/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/neural-network-playground?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/neural-network-playground) |
+| [💾 RAID & Storage Planner](https://murtaza-omr.github.io/raid-storage-planner/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/raid-storage-planner?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/raid-storage-planner) |
+| [🛡️ Security Log Radar](https://murtaza-omr.github.io/security-log-radar/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/security-log-radar?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/security-log-radar) |
+| [🧹 Python Data Cleaning Studio](https://murtaza-omr.github.io/python-data-cleaning-studio/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/python-data-cleaning-studio?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/python-data-cleaning-studio) |
+| [🗺️ Drone Photogrammetry Planner](https://murtaza-omr.github.io/drone-photogrammetry-planner/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/drone-photogrammetry-planner?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/drone-photogrammetry-planner) |
+| [📷 Camera Radar](https://murtaza-omr.github.io/camera-radar/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/camera-radar?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/camera-radar) |
+| [🔴 Sabouna AI — صابونة](https://sabouna-ai-production.up.railway.app) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/Soap-ai?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/Soap-ai) |
+
+---
+
 ## 📂 المشاريع | Projects
 
 ### 🛡️ الأمن السيبراني | Cybersecurity
@@ -263,3 +287,10 @@ Usable capacity, fault tolerance, rebuild time, cost per TB and failure risk for
 **المبرمج مرتضى | Programmer Mortada** 🔴 صابونة AI
 
 </div>
+
+<!-- keywords-v1 -->
+## 🔎 كلمات بحث | Keywords
+
+**English:** cybersecurity tools, Python projects, drone engineering, AI engineering, computer engineering, Arabic RTL web apps, real dashboards, open source, Sabouna AI, Programmer Mortada, Iraq developer.
+
+**بالعربي:** أمن سيبراني، مشاريع بايثون، هندسة طائرات مسيّرة، هندسة ذكاء اصطناعي، هندسة كمبيوتر، تطبيقات عربية، لوحات تحكم حقيقية، صابونة AI، المبرمج مرتضى.
