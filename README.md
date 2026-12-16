@@ -60,6 +60,7 @@ Cybersecurity · Python Programming · Drone Engineering · AI Engineering · Co
 | [📈 Time Series Forecasting Studio](https://murtaza-omr.github.io/time-series-forecasting-studio/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/time-series-forecasting-studio?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/time-series-forecasting-studio) |
 | [🧩 PC Build & Bottleneck Studio](https://murtaza-omr.github.io/pc-build-bottleneck-studio/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/pc-build-bottleneck-studio?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/pc-build-bottleneck-studio) |
 | [🛡️ Vulnerability Prioritization Studio](https://murtaza-omr.github.io/vuln-prioritization-studio/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/vuln-prioritization-studio?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/vuln-prioritization-studio) |
+| [🌀 Drone Propulsion Lab](https://murtaza-omr.github.io/drone-propulsion-lab/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/drone-propulsion-lab?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/drone-propulsion-lab) |
 | [📷 Camera Radar](https://murtaza-omr.github.io/camera-radar/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/camera-radar?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/camera-radar) |
 | [🔴 Sabouna AI — صابونة](https://sabouna-ai-production.up.railway.app) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/Soap-ai?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/Soap-ai) |
 
@@ -267,6 +268,20 @@ From your real camera: GSD, footprint, flight lines, photo count, distance, time
 🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/drone-photogrammetry-planner/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/drone-photogrammetry-planner)
 
 </td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+#### 🌀 مختبر دفع المسيّرات
+#### Drone Propulsion Lab
+
+محرك ومروحة وبطارية = دفع حقيقي محسوب: خانق تحويم وزمن طيران وتيارات بطارية ممتلئة وفحوص سلامة ومقارنة إعدادات، مثل eCalc بالعربي.
+Motor + propeller + battery = real computed thrust: hover throttle, flight time, full-charge currents, safety checks and setup comparison — like eCalc, in Arabic.
+
+🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/drone-propulsion-lab/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/drone-propulsion-lab)
+
+</td>
+<td width="50%" valign="top"></td>
 </tr>
 </table>
 
