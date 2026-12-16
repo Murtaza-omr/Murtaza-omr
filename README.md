@@ -173,7 +173,17 @@ A real neural network trained by backpropagation in the browser: live decision b
 🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/neural-network-playground/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/neural-network-playground)
 
 </td>
-<td width="50%" valign="top"></td>
+<td width="50%" valign="top">
+
+#### 📈 استوديو التنبؤ بالسلاسل الزمنية
+#### Time Series Forecasting Studio
+
+حتى 8 نماذج تنبؤ حقيقية (هولت-وينترز، AR، انحدار موسمي) تتنافس باختبار خلفي على بياناتك بالمتصفح، مع فترات ثقة وتفكيك موسمية وكشف شواذ ولوحة تحكم.
+Up to 8 real forecasting models (Holt-Winters, AR, seasonal regression) compete in a backtest on your data in the browser, with confidence intervals, decomposition, anomaly detection and a dashboard.
+
+🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/time-series-forecasting-studio/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/time-series-forecasting-studio)
+
+</td>
 </tr>
 </table>
 
