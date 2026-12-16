@@ -55,7 +55,9 @@ Cybersecurity · Python Programming · Drone Engineering · AI Engineering · Co
 | [💾 RAID & Storage Planner](https://murtaza-omr.github.io/raid-storage-planner/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/raid-storage-planner?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/raid-storage-planner) |
 | [🛡️ Security Log Radar](https://murtaza-omr.github.io/security-log-radar/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/security-log-radar?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/security-log-radar) |
 | [🧹 Python Data Cleaning Studio](https://murtaza-omr.github.io/python-data-cleaning-studio/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/python-data-cleaning-studio?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/python-data-cleaning-studio) |
+| [🐍 Python Dependency Health Studio](https://murtaza-omr.github.io/python-dependency-health-studio/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/python-dependency-health-studio?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/python-dependency-health-studio) |
 | [🗺️ Drone Photogrammetry Planner](https://murtaza-omr.github.io/drone-photogrammetry-planner/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/drone-photogrammetry-planner?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/drone-photogrammetry-planner) |
+| [📈 Time Series Forecasting Studio](https://murtaza-omr.github.io/time-series-forecasting-studio/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/time-series-forecasting-studio?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/time-series-forecasting-studio) |
 | [🧩 PC Build & Bottleneck Studio](https://murtaza-omr.github.io/pc-build-bottleneck-studio/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/pc-build-bottleneck-studio?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/pc-build-bottleneck-studio) |
 | [🛡️ Vulnerability Prioritization Studio](https://murtaza-omr.github.io/vuln-prioritization-studio/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/vuln-prioritization-studio?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/vuln-prioritization-studio) |
 | [📷 Camera Radar](https://murtaza-omr.github.io/camera-radar/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/camera-radar?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/camera-radar) |
@@ -131,6 +133,19 @@ Real Python code-quality analysis in the browser: health score, per-function com
 Upload a messy CSV for real per-column profiling (type/missing/outliers/quality) and a repeatable cleaning pipeline, then export a cleaned CSV plus a Python script that reproduces the exact steps, with a live dashboard and Sabouna AI assistant.
 
 🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/python-data-cleaning-studio/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/python-data-cleaning-studio)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+#### 🐍 استوديو صحة تبعيات بايثون
+#### Python Dependency Health Studio
+
+افحص requirements.txt فعلياً ضد PyPI الحي: إصدارات قديمة، ثغرات معروفة بإصدارك المثبّت (PyPI/OSV)، تراخيص، وملف ترقية بثلاث استراتيجيات + سكربت بايثون لـCI، بلوحة تحكم حية ومساعد صابونة AI.
+Check requirements.txt for real against live PyPI: outdated pins, known vulnerabilities in your exact pinned version (PyPI/OSV), licenses, and an upgraded file in three strategies plus a Python CLI for CI, with a live dashboard and Sabouna AI assistant.
+
+🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/python-dependency-health-studio/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/python-dependency-health-studio)
 
 </td>
 </tr>
