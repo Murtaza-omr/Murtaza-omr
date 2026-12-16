@@ -56,6 +56,7 @@ Cybersecurity · Python Programming · Drone Engineering · AI Engineering · Co
 | [🛡️ Security Log Radar](https://murtaza-omr.github.io/security-log-radar/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/security-log-radar?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/security-log-radar) |
 | [🧹 Python Data Cleaning Studio](https://murtaza-omr.github.io/python-data-cleaning-studio/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/python-data-cleaning-studio?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/python-data-cleaning-studio) |
 | [🗺️ Drone Photogrammetry Planner](https://murtaza-omr.github.io/drone-photogrammetry-planner/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/drone-photogrammetry-planner?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/drone-photogrammetry-planner) |
+| [🧩 PC Build & Bottleneck Studio](https://murtaza-omr.github.io/pc-build-bottleneck-studio/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/pc-build-bottleneck-studio?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/pc-build-bottleneck-studio) |
 | [📷 Camera Radar](https://murtaza-omr.github.io/camera-radar/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/camera-radar?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/camera-radar) |
 | [🔴 Sabouna AI — صابونة](https://sabouna-ai-production.up.railway.app) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/Soap-ai?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/Soap-ai) |
 
@@ -267,9 +268,22 @@ Usable capacity, fault tolerance, rebuild time, cost per TB and failure risk for
 
 </td>
 </tr>
-</table>
+<tr>
+<td width="50%" valign="top">
 
----
+#### 🧩 استوديو تجميعة الحاسوب وفحص عنق الزجاجة
+#### PC Build & Bottleneck Studio
+
+اختر قطعك الحقيقية فيفحص التوافق (مقبس/رام/خلوص/طاقة PPT) ويحسب عنق الزجاجة وFPS التقديري وحمل PSU وعرض نطاق الرام والكلفة، بلوحة تحكم حية ومساعد صابونة AI.
+Pick real parts and check compatibility (socket/RAM/clearance/PPT power), bottleneck, estimated FPS, PSU load, RAM bandwidth and cost, with a live dashboard and Sabouna AI assistant.
+
+🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/pc-build-bottleneck-studio/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/pc-build-bottleneck-studio)
+
+</td>
+<td width="50%" valign="top">
+</td>
+</tr>
+</table>
 
 ## 🔴 صابونة AI | Sabouna AI
 
