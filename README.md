@@ -62,6 +62,7 @@ Cybersecurity · Python Programming · Drone Engineering · AI Engineering · Co
 | [🛡️ Vulnerability Prioritization Studio](https://murtaza-omr.github.io/vuln-prioritization-studio/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/vuln-prioritization-studio?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/vuln-prioritization-studio) |
 | [🌀 Drone Propulsion Lab](https://murtaza-omr.github.io/drone-propulsion-lab/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/drone-propulsion-lab?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/drone-propulsion-lab) |
 | [🎯 Recommendation Engine Lab](https://murtaza-omr.github.io/recommendation-engine-lab/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/recommendation-engine-lab?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/recommendation-engine-lab) |
+| [⚡ Cache & Memory Hierarchy Lab](https://murtaza-omr.github.io/cache-memory-hierarchy-lab/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/cache-memory-hierarchy-lab?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/cache-memory-hierarchy-lab) |
 | [⚡ Zeus Sideloading Guide — دليل Zeus](https://murtaza-omr.github.io/zeus-sideloading-guide/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/zeus-sideloading-guide?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/zeus-sideloading-guide) |
 | [📷 Camera Radar](https://murtaza-omr.github.io/camera-radar/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/camera-radar?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/camera-radar) |
 | [🔴 Sabouna AI — صابونة](https://sabouna-ai-production.up.railway.app) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/Soap-ai?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/Soap-ai) |
@@ -341,6 +342,15 @@ Pick real parts and check compatibility (socket/RAM/clearance/PPT power), bottle
 
 </td>
 <td width="50%" valign="top">
+
+#### ⚡ مختبر الكاش والتسلسل الهرمي للذاكرة
+#### Cache & Memory Hierarchy Lab
+
+أدخل عناوين ذاكرة حقيقية فيحسب بدقة Hits/Misses لذاكرتي L1/L2 وAMAT وتصنيف 3C وتأثير الذاكرة على CPI، مع خريطة حرارة ومقارنة إعدادات.
+Enter real memory addresses and get exact L1/L2 hits/misses, AMAT, the 3C miss split and CPI impact, with a set heatmap and config comparison.
+
+🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/cache-memory-hierarchy-lab/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/cache-memory-hierarchy-lab)
+
 </td>
 </tr>
 </table>
