@@ -69,6 +69,7 @@ Cybersecurity · Python Programming · Drone Engineering · AI Engineering · Co
 | [🔎 RAG Retrieval Lab](https://murtaza-omr.github.io/rag-retrieval-lab/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/rag-retrieval-lab?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/rag-retrieval-lab) |
 | [🧭 DNS Trust & Propagation Studio](https://murtaza-omr.github.io/dns-trust-propagation-studio/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/dns-trust-propagation-studio?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/dns-trust-propagation-studio) |
 | [🖥️ CPU Scheduling Lab](https://murtaza-omr.github.io/cpu-scheduling-lab/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/cpu-scheduling-lab?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/cpu-scheduling-lab) |
+| [📜 Python OpenAPI Contract Studio](https://murtaza-omr.github.io/python-openapi-contract-studio/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/python-openapi-contract-studio?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/python-openapi-contract-studio) |
 | [⚡ Zeus Sideloading Guide — دليل Zeus](https://murtaza-omr.github.io/zeus-sideloading-guide/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/zeus-sideloading-guide?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/zeus-sideloading-guide) |
 | [📷 Camera Radar](https://murtaza-omr.github.io/camera-radar/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/camera-radar?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/camera-radar) |
 | [🔴 Sabouna AI — صابونة](https://sabouna-ai-production.up.railway.app) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/Soap-ai?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/Soap-ai) |
@@ -195,6 +196,19 @@ Check requirements.txt for real against live PyPI: outdated pins, known vulnerab
 Test a Python regex for real on your text: token explanation, CSV/JSON extraction, re.sub substitution, a 14-pattern library, Python code generation and fullmatch tests downloadable as pytest + a CLI, with a live dashboard and Sabouna AI assistant.
 
 🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/python-regex-studio/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/python-regex-studio)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+#### 📜 استوديو عقود واجهات بايثون OpenAPI
+#### Python OpenAPI Contract Studio
+
+الصق مواصفة OpenAPI/Swagger JSON حقيقية: درجة صحة عقد شفافة، كشف أخطاء ومراجع مكسورة، كشف كسر توافق بين نسختين، وتوليد عميل بايثون وFastAPI واختبارات pytest + سكربت CLI، بلوحة تحكم حية ومساعد صابونة AI.
+Paste a real OpenAPI/Swagger JSON spec: transparent contract health score, contract errors and broken refs, breaking-change diff between versions, and generated Python client, FastAPI stub and pytest tests + a CLI, with a live dashboard and Sabouna AI assistant.
+
+🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/python-openapi-contract-studio/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/python-openapi-contract-studio)
 
 </td>
 </tr>
