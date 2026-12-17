@@ -64,6 +64,7 @@ Cybersecurity · Python Programming · Drone Engineering · AI Engineering · Co
 | [🎯 Recommendation Engine Lab](https://murtaza-omr.github.io/recommendation-engine-lab/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/recommendation-engine-lab?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/recommendation-engine-lab) |
 | [⚡ Cache & Memory Hierarchy Lab](https://murtaza-omr.github.io/cache-memory-hierarchy-lab/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/cache-memory-hierarchy-lab?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/cache-memory-hierarchy-lab) |
 | [🛡️ HAR Privacy & Security Studio](https://murtaza-omr.github.io/har-privacy-security-studio/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/har-privacy-security-studio?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/har-privacy-security-studio) |
+| [🔎 Python Regex Studio](https://murtaza-omr.github.io/python-regex-studio/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/python-regex-studio?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/python-regex-studio) |
 | [⚡ Zeus Sideloading Guide — دليل Zeus](https://murtaza-omr.github.io/zeus-sideloading-guide/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/zeus-sideloading-guide?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/zeus-sideloading-guide) |
 | [📷 Camera Radar](https://murtaza-omr.github.io/camera-radar/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/camera-radar?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/camera-radar) |
 | [🔴 Sabouna AI — صابونة](https://sabouna-ai-production.up.railway.app) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/Soap-ai?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/Soap-ai) |
@@ -162,6 +163,19 @@ Upload a messy CSV for real per-column profiling (type/missing/outliers/quality)
 Check requirements.txt for real against live PyPI: outdated pins, known vulnerabilities in your exact pinned version (PyPI/OSV), licenses, and an upgraded file in three strategies plus a Python CLI for CI, with a live dashboard and Sabouna AI assistant.
 
 🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/python-dependency-health-studio/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/python-dependency-health-studio)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+#### 🔎 استوديو التعابير النمطية ببايثون
+#### Python Regex Studio
+
+اختبر نمط Python regex فعلياً على نصّك: شرح كل رمز، استخراج وتصدير CSV/JSON، استبدال re.sub، مكتبة 14 نمطاً، توليد كود بايثون واختبارات fullmatch تُنزَّل pytest + سكربت CLI، بلوحة تحكم حية ومساعد صابونة AI.
+Test a Python regex for real on your text: token explanation, CSV/JSON extraction, re.sub substitution, a 14-pattern library, Python code generation and fullmatch tests downloadable as pytest + a CLI, with a live dashboard and Sabouna AI assistant.
+
+🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/python-regex-studio/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/python-regex-studio)
 
 </td>
 </tr>
