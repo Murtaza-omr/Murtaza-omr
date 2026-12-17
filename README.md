@@ -71,6 +71,7 @@ Cybersecurity · Python Programming · Drone Engineering · AI Engineering · Co
 | [🖥️ CPU Scheduling Lab](https://murtaza-omr.github.io/cpu-scheduling-lab/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/cpu-scheduling-lab?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/cpu-scheduling-lab) |
 | [📜 Python OpenAPI Contract Studio](https://murtaza-omr.github.io/python-openapi-contract-studio/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/python-openapi-contract-studio?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/python-openapi-contract-studio) |
 | [🌦️ Drone Flight Weather Radar](https://murtaza-omr.github.io/drone-flight-weather-radar/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/drone-flight-weather-radar?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/drone-flight-weather-radar) |
+| [👁️ Computer Vision Lab](https://murtaza-omr.github.io/computer-vision-lab/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/computer-vision-lab?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/computer-vision-lab) |
 | [⚡ Zeus Sideloading Guide — دليل Zeus](https://murtaza-omr.github.io/zeus-sideloading-guide/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/zeus-sideloading-guide?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/zeus-sideloading-guide) |
 | [📷 Camera Radar](https://murtaza-omr.github.io/camera-radar/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/camera-radar?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/camera-radar) |
 | [🔴 Sabouna AI — صابونة](https://sabouna-ai-production.up.railway.app) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/Soap-ai?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/Soap-ai) |
@@ -316,6 +317,14 @@ A real in-browser RAG lab: four chunking strategies, BM25/TF-IDF/Hybrid RRF sear
 
 </td>
 <td width="50%" valign="top">
+
+#### 👁️ مختبر الرؤية الحاسوبية
+#### Computer Vision Lab
+
+مختبر رؤية حاسوبية حقيقي بالمتصفح: ارفع صورتك وشغّل حواف Sobel وPrewitt ولابلاسيان، عتبة Otsu التلقائية، تجزئة K-Means، تمويه غاوسي، معادلة هيستوغرام ومورفولوجيا، مع لوحة تحكم حية ومساعد صابونة AI.
+A real in-browser computer vision lab: upload your image and run Sobel/Prewitt/Laplacian edges, automatic Otsu threshold, K-Means segmentation, Gaussian blur, histogram equalization and morphology, with a live dashboard and Sabouna AI assistant.
+
+🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/computer-vision-lab/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/computer-vision-lab)
 
 </td>
 </tr>
