@@ -63,6 +63,7 @@ Cybersecurity · Python Programming · Drone Engineering · AI Engineering · Co
 | [🌀 Drone Propulsion Lab](https://murtaza-omr.github.io/drone-propulsion-lab/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/drone-propulsion-lab?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/drone-propulsion-lab) |
 | [🎯 Recommendation Engine Lab](https://murtaza-omr.github.io/recommendation-engine-lab/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/recommendation-engine-lab?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/recommendation-engine-lab) |
 | [⚡ Cache & Memory Hierarchy Lab](https://murtaza-omr.github.io/cache-memory-hierarchy-lab/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/cache-memory-hierarchy-lab?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/cache-memory-hierarchy-lab) |
+| [🛡️ HAR Privacy & Security Studio](https://murtaza-omr.github.io/har-privacy-security-studio/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/har-privacy-security-studio?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/har-privacy-security-studio) |
 | [⚡ Zeus Sideloading Guide — دليل Zeus](https://murtaza-omr.github.io/zeus-sideloading-guide/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/zeus-sideloading-guide?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/zeus-sideloading-guide) |
 | [📷 Camera Radar](https://murtaza-omr.github.io/camera-radar/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/camera-radar?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/camera-radar) |
 | [🔴 Sabouna AI — صابونة](https://sabouna-ai-production.up.railway.app) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/Soap-ai?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/Soap-ai) |
@@ -108,6 +109,17 @@ Real defensive log analyzer in the browser: SSH, Apache/Nginx, JSON/CSV logs rev
 Patch in the order attackers actually exploit: the live CISA KEV known-exploited catalog + FIRST EPSS exploitation probability + an official CVSS 3.1 calculator, with a transparent priority score, SLA windows, a live dashboard and Sabouna AI assistant — your asset data never leaves your browser.
 
 🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/vuln-prioritization-studio/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/vuln-prioritization-studio)
+
+</td>
+<td width="50%" valign="top">
+
+#### 🛡️ استوديو خصوصية وأمان HAR
+#### HAR Privacy & Security Studio
+
+حلّل ملف HAR الحقيقي محلياً على جهازك: متعقّبات معروفة وكوكيز وترويسات أمان ومواضع أسرار (أسماء فقط)، ثم نزّل نسخة منقّحة REDACTED تشمل أجسام الردود قبل مشاركته، بلوحة تحكم حية ومساعد صابونة AI — لا يُرفع شيء لأي خادم.
+Analyze a real HAR fully locally: known trackers, cookies, security headers and secret locations (names only), then download a REDACTED copy including response bodies before sharing, with a live dashboard and Sabouna AI assistant — nothing is uploaded.
+
+🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/har-privacy-security-studio/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/har-privacy-security-studio)
 
 </td>
 </tr>
