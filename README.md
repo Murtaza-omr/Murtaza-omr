@@ -65,6 +65,7 @@ Cybersecurity · Python Programming · Drone Engineering · AI Engineering · Co
 | [⚡ Cache & Memory Hierarchy Lab](https://murtaza-omr.github.io/cache-memory-hierarchy-lab/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/cache-memory-hierarchy-lab?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/cache-memory-hierarchy-lab) |
 | [🛡️ HAR Privacy & Security Studio](https://murtaza-omr.github.io/har-privacy-security-studio/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/har-privacy-security-studio?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/har-privacy-security-studio) |
 | [🔎 Python Regex Studio](https://murtaza-omr.github.io/python-regex-studio/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/python-regex-studio?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/python-regex-studio) |
+| [🆘 Drone SAR Search Planner](https://murtaza-omr.github.io/drone-sar-search-planner/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/drone-sar-search-planner?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/drone-sar-search-planner) |
 | [⚡ Zeus Sideloading Guide — دليل Zeus](https://murtaza-omr.github.io/zeus-sideloading-guide/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/zeus-sideloading-guide?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/zeus-sideloading-guide) |
 | [📷 Camera Radar](https://murtaza-omr.github.io/camera-radar/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/camera-radar?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/camera-radar) |
 | [🔴 Sabouna AI — صابونة](https://sabouna-ai-production.up.railway.app) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/Soap-ai?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/Soap-ai) |
@@ -257,7 +258,17 @@ Real recommender systems in the browser: item/user collaborative filtering and S
 🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/recommendation-engine-lab/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/recommendation-engine-lab)
 
 </td>
-<td width="50%" valign="top"></td>
+<td width="50%" valign="top">
+
+#### 🆘 مخطّط أنماط بحث وإنقاذ المسيّرات
+#### Drone SAR Search Pattern Planner
+
+أنماط IAMSAR الأربعة الحقيقية: عرض كنس وعامل تغطية C=W/S واحتمالية كشف Koopman وتصحيح ريح وبطاريات وتصدير GPX/KML، مثل أدوات فرق الإنقاذ الأمريكية/الأوروبية بالعربي.
+The four real IAMSAR patterns: sweep width, coverage C=W/S, Koopman POD, wind correction, batteries and GPX/KML export — like US/European SAR team tools, in Arabic.
+
+🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/drone-sar-search-planner/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/drone-sar-search-planner)
+
+</td>
 </tr>
 </table>
 
