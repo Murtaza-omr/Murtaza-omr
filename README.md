@@ -67,6 +67,7 @@ Cybersecurity · Python Programming · Drone Engineering · AI Engineering · Co
 | [🔎 Python Regex Studio](https://murtaza-omr.github.io/python-regex-studio/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/python-regex-studio?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/python-regex-studio) |
 | [🆘 Drone SAR Search Planner](https://murtaza-omr.github.io/drone-sar-search-planner/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/drone-sar-search-planner?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/drone-sar-search-planner) |
 | [🔎 RAG Retrieval Lab](https://murtaza-omr.github.io/rag-retrieval-lab/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/rag-retrieval-lab?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/rag-retrieval-lab) |
+| [🖥️ CPU Scheduling Lab](https://murtaza-omr.github.io/cpu-scheduling-lab/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/cpu-scheduling-lab?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/cpu-scheduling-lab) |
 | [⚡ Zeus Sideloading Guide — دليل Zeus](https://murtaza-omr.github.io/zeus-sideloading-guide/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/zeus-sideloading-guide?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/zeus-sideloading-guide) |
 | [📷 Camera Radar](https://murtaza-omr.github.io/camera-radar/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/camera-radar?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/camera-radar) |
 | [🔴 Sabouna AI — صابونة](https://sabouna-ai-production.up.railway.app) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/Soap-ai?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/Soap-ai) |
@@ -406,6 +407,20 @@ Enter real memory addresses and get exact L1/L2 hits/misses, AMAT, the 3C miss s
 🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/cache-memory-hierarchy-lab/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/cache-memory-hierarchy-lab)
 
 </td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+#### 🖥️ مختبر جدولة المعالج
+#### CPU Scheduling Lab
+
+أدخل عملياتك فيحسب سبع خوارزميات جدولة (FCFS/SJF/SRTF/أولوية/RR/MLFQ) مع Gantt متحرك ولوحة تحكم ومقارنة كاملة ومساعد صابونة AI.
+Enter your processes and compute seven scheduling algorithms (FCFS/SJF/SRTF/Priority/RR/MLFQ) with an animated Gantt, dashboard, full comparison and Sabouna AI assistant.
+
+🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/cpu-scheduling-lab/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/cpu-scheduling-lab)
+
+</td>
+<td width="50%" valign="top"></td>
 </tr>
 </table>
 
