@@ -67,6 +67,7 @@ Cybersecurity · Python Programming · Drone Engineering · AI Engineering · Co
 | [🔎 Python Regex Studio](https://murtaza-omr.github.io/python-regex-studio/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/python-regex-studio?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/python-regex-studio) |
 | [🆘 Drone SAR Search Planner](https://murtaza-omr.github.io/drone-sar-search-planner/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/drone-sar-search-planner?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/drone-sar-search-planner) |
 | [🔎 RAG Retrieval Lab](https://murtaza-omr.github.io/rag-retrieval-lab/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/rag-retrieval-lab?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/rag-retrieval-lab) |
+| [🧭 DNS Trust & Propagation Studio](https://murtaza-omr.github.io/dns-trust-propagation-studio/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/dns-trust-propagation-studio?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/dns-trust-propagation-studio) |
 | [🖥️ CPU Scheduling Lab](https://murtaza-omr.github.io/cpu-scheduling-lab/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/cpu-scheduling-lab?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/cpu-scheduling-lab) |
 | [⚡ Zeus Sideloading Guide — دليل Zeus](https://murtaza-omr.github.io/zeus-sideloading-guide/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/zeus-sideloading-guide?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/zeus-sideloading-guide) |
 | [📷 Camera Radar](https://murtaza-omr.github.io/camera-radar/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/camera-radar?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/camera-radar) |
@@ -125,6 +126,21 @@ Analyze a real HAR fully locally: known trackers, cookies, security headers and 
 
 🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/har-privacy-security-studio/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/har-privacy-security-studio)
 
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+#### 🧭 استوديو ثقة وانتشار DNS
+#### DNS Trust & Propagation Studio
+
+فحص حي حقيقي لإعداد DNS عبر ثلاثة محلّلات DoH عامة (Cloudflare/Google/DNS.SB): اتساق الانتشار لكل نوع سجل، تحقق DNSSEC، CAA، تنوّع NS، ودرجة ثقة شفافة بخصومات مفسَّرة، بلوحة تحكم حية ومساعد صابونة AI.
+Real live DNS setup check across three public DoH resolvers (Cloudflare/Google/DNS.SB): propagation agreement per record type, DNSSEC validation, CAA, NS diversity and a transparent explained trust score, with a live dashboard and Sabouna AI assistant.
+
+🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/dns-trust-propagation-studio/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/dns-trust-propagation-studio)
+
+</td>
+<td width="50%" valign="top">
 </td>
 </tr>
 </table>
