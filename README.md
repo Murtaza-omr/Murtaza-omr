@@ -70,6 +70,7 @@ Cybersecurity · Python Programming · Drone Engineering · AI Engineering · Co
 | [🧭 DNS Trust & Propagation Studio](https://murtaza-omr.github.io/dns-trust-propagation-studio/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/dns-trust-propagation-studio?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/dns-trust-propagation-studio) |
 | [🖥️ CPU Scheduling Lab](https://murtaza-omr.github.io/cpu-scheduling-lab/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/cpu-scheduling-lab?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/cpu-scheduling-lab) |
 | [📜 Python OpenAPI Contract Studio](https://murtaza-omr.github.io/python-openapi-contract-studio/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/python-openapi-contract-studio?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/python-openapi-contract-studio) |
+| [🌦️ Drone Flight Weather Radar](https://murtaza-omr.github.io/drone-flight-weather-radar/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/drone-flight-weather-radar?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/drone-flight-weather-radar) |
 | [⚡ Zeus Sideloading Guide — دليل Zeus](https://murtaza-omr.github.io/zeus-sideloading-guide/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/zeus-sideloading-guide?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/zeus-sideloading-guide) |
 | [📷 Camera Radar](https://murtaza-omr.github.io/camera-radar/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/camera-radar?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/camera-radar) |
 | [🔴 Sabouna AI — صابونة](https://sabouna-ai-production.up.railway.app) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/Soap-ai?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/Soap-ai) |
@@ -383,7 +384,17 @@ Motor + propeller + battery = real computed thrust: hover throttle, flight time,
 🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/drone-propulsion-lab/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/drone-propulsion-lab)
 
 </td>
-<td width="50%" valign="top"></td>
+<td width="50%" valign="top">
+
+#### 🌦️ رادار طقس الطيران للمسيّرات
+#### Drone Flight Weather Radar
+
+قرار إقلاع Go/No-Go حقيقي من طقس حي: رياح ارتفاع طيرانك الفعلي من مستويات 10/80/120/180م، هبّات ومطر ورؤية وقاعدة غيوم، وأفضل نوافذ طيران في 7 أيام.
+A real Go/No-Go decision from live weather: wind at your actual flight altitude from 10/80/120/180 m levels, gusts, rain, visibility, cloud base, and the best flight windows in 7 days.
+
+🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/drone-flight-weather-radar/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/drone-flight-weather-radar)
+
+</td>
 </tr>
 </table>
 
