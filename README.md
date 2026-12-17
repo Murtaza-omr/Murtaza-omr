@@ -72,6 +72,7 @@ Cybersecurity · Python Programming · Drone Engineering · AI Engineering · Co
 | [📜 Python OpenAPI Contract Studio](https://murtaza-omr.github.io/python-openapi-contract-studio/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/python-openapi-contract-studio?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/python-openapi-contract-studio) |
 | [🌦️ Drone Flight Weather Radar](https://murtaza-omr.github.io/drone-flight-weather-radar/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/drone-flight-weather-radar?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/drone-flight-weather-radar) |
 | [👁️ Computer Vision Lab](https://murtaza-omr.github.io/computer-vision-lab/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/computer-vision-lab?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/computer-vision-lab) |
+| [🌐 Subnet VLSM & IPAM Planner](https://murtaza-omr.github.io/subnet-vlsm-ipam-planner/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/subnet-vlsm-ipam-planner?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/subnet-vlsm-ipam-planner) |
 | [⚡ Zeus Sideloading Guide — دليل Zeus](https://murtaza-omr.github.io/zeus-sideloading-guide/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/zeus-sideloading-guide?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/zeus-sideloading-guide) |
 | [📷 Camera Radar](https://murtaza-omr.github.io/camera-radar/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/camera-radar?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/camera-radar) |
 | [🔴 Sabouna AI — صابونة](https://sabouna-ai-production.up.railway.app) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/Soap-ai?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/Soap-ai) |
@@ -470,7 +471,17 @@ Enter your processes and compute seven scheduling algorithms (FCFS/SJF/SRTF/Prio
 🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/cpu-scheduling-lab/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/cpu-scheduling-lab)
 
 </td>
-<td width="50%" valign="top"></td>
+<td width="50%" valign="top">
+
+#### 🌐 مخطّط الشبكات الفرعية VLSM وIPAM
+#### Subnet VLSM & IPAM Planner
+
+خطّط عناوين IPv4 لأقسامك وVLANاتك: تخصيص VLSM من الأكبر للأصغر مع نمو وبوابات، مساحة حرة CIDR، كشف تداخل، وجرد IPAM يكشف التكرار — بلوحة تحكم حية ومساعد صابونة AI.
+Plan IPv4 addressing for your departments and VLANs: largest-first VLSM with growth and gateways, CIDR free space, overlap detection, and an IPAM inventory that flags duplicates — with a live dashboard and Sabouna AI assistant.
+
+🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/subnet-vlsm-ipam-planner/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/subnet-vlsm-ipam-planner)
+
+</td>
 </tr>
 </table>
 
