@@ -73,6 +73,7 @@ Cybersecurity · Python Programming · Drone Engineering · AI Engineering · Co
 | [🌦️ Drone Flight Weather Radar](https://murtaza-omr.github.io/drone-flight-weather-radar/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/drone-flight-weather-radar?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/drone-flight-weather-radar) |
 | [👁️ Computer Vision Lab](https://murtaza-omr.github.io/computer-vision-lab/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/computer-vision-lab?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/computer-vision-lab) |
 | [🌐 Subnet VLSM & IPAM Planner](https://murtaza-omr.github.io/subnet-vlsm-ipam-planner/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/subnet-vlsm-ipam-planner?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/subnet-vlsm-ipam-planner) |
+| [🛰️ Domain Impersonation Radar](https://murtaza-omr.github.io/domain-impersonation-radar/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/domain-impersonation-radar?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/domain-impersonation-radar) |
 | [⚡ Zeus Sideloading Guide — دليل Zeus](https://murtaza-omr.github.io/zeus-sideloading-guide/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/zeus-sideloading-guide?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/zeus-sideloading-guide) |
 | [📷 Camera Radar](https://murtaza-omr.github.io/camera-radar/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/camera-radar?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/camera-radar) |
 | [🔴 Sabouna AI — صابونة](https://sabouna-ai-production.up.railway.app) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/Soap-ai?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/Soap-ai) |
@@ -145,6 +146,15 @@ Real live DNS setup check across three public DoH resolvers (Cloudflare/Google/D
 
 </td>
 <td width="50%" valign="top">
+
+#### 🛰️ رادار انتحال النطاقات والعلامات
+#### Domain Impersonation Radar
+
+اكتشف النطاقات الشبيهة بعلامتك قبل أن تُستخدم ضدك: توليد بـ11 تقنية انتحال (أخطاء كتابة، حروف متشابهة، كلمات login/secure، تبديل امتداد) وفحص حي في DNS لأيّها نشط بموقع أو بريد، مع درجة خطورة وتعرّض شفافة وقائمة مراقبة وتنبيه جديد منذ آخر فحص ومساعد صابونة AI — لا تُفتح المواقع الشبيهة أبداً.
+Find lookalike domains of your brand before they are used against you: 11 impersonation techniques (typos, homoglyphs, login/secure keywords, TLD swaps) checked live in DNS for site/mail activity, with transparent risk and exposure scores, a watchlist, new-since-last-scan alerts and Sabouna AI assistant — lookalike sites are never opened.
+
+🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/domain-impersonation-radar/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/domain-impersonation-radar)
+
 </td>
 </tr>
 </table>
