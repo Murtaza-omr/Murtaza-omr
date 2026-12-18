@@ -75,6 +75,7 @@ Cybersecurity · Python Programming · Drone Engineering · AI Engineering · Co
 | [🌐 Subnet VLSM & IPAM Planner](https://murtaza-omr.github.io/subnet-vlsm-ipam-planner/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/subnet-vlsm-ipam-planner?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/subnet-vlsm-ipam-planner) |
 | [🛰️ Domain Impersonation Radar](https://murtaza-omr.github.io/domain-impersonation-radar/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/domain-impersonation-radar?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/domain-impersonation-radar) |
 | [⏰ Python Cron Studio](https://murtaza-omr.github.io/python-cron-studio/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/python-cron-studio?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/python-cron-studio) |
+| [📡 Drone Link Budget Lab](https://murtaza-omr.github.io/drone-link-budget-lab/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/drone-link-budget-lab?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/drone-link-budget-lab) |
 | [⚡ Zeus Sideloading Guide — دليل Zeus](https://murtaza-omr.github.io/zeus-sideloading-guide/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/zeus-sideloading-guide?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/zeus-sideloading-guide) |
 | [📷 Camera Radar](https://murtaza-omr.github.io/camera-radar/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/camera-radar?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/camera-radar) |
 | [🔴 Sabouna AI — صابونة](https://sabouna-ai-production.up.railway.app) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/Soap-ai?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/Soap-ai) |
@@ -428,6 +429,21 @@ A real Go/No-Go decision from live weather: wind at your actual flight altitude 
 
 🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/drone-flight-weather-radar/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/drone-flight-weather-radar)
 
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+#### 📡 مختبر ميزانية رابط المسيّرات
+#### Drone Link Budget Lab
+
+مدى رابط التحكم/الفيديو من أرقام جهازك الحقيقية: FSPL وEIRP وهامش الخبو ومنطقة فريسنل وخلوص العوائق وحكم Go/No-Go قبل الطيران.
+Control/video link range from your real hardware numbers: FSPL, EIRP, fade margin, Fresnel zone, obstacle clearance and a Go/No-Go verdict before you fly.
+
+🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/drone-link-budget-lab/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/drone-link-budget-lab)
+
+</td>
+<td width="50%" valign="top">
 </td>
 </tr>
 </table>
