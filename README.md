@@ -76,6 +76,7 @@ Cybersecurity · Python Programming · Drone Engineering · AI Engineering · Co
 | [🛰️ Domain Impersonation Radar](https://murtaza-omr.github.io/domain-impersonation-radar/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/domain-impersonation-radar?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/domain-impersonation-radar) |
 | [⏰ Python Cron Studio](https://murtaza-omr.github.io/python-cron-studio/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/python-cron-studio?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/python-cron-studio) |
 | [📡 Drone Link Budget Lab](https://murtaza-omr.github.io/drone-link-budget-lab/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/drone-link-budget-lab?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/drone-link-budget-lab) |
+| [💬 Text Intelligence & Sentiment Lab](https://murtaza-omr.github.io/text-intelligence-sentiment-lab/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/text-intelligence-sentiment-lab?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/text-intelligence-sentiment-lab) |
 | [⚡ Zeus Sideloading Guide — دليل Zeus](https://murtaza-omr.github.io/zeus-sideloading-guide/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/zeus-sideloading-guide?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/zeus-sideloading-guide) |
 | [📷 Camera Radar](https://murtaza-omr.github.io/camera-radar/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/camera-radar?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/camera-radar) |
 | [🔴 Sabouna AI — صابونة](https://sabouna-ai-production.up.railway.app) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/Soap-ai?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/Soap-ai) |
@@ -351,6 +352,19 @@ A real in-browser RAG lab: four chunking strategies, BM25/TF-IDF/Hybrid RRF sear
 A real in-browser computer vision lab: upload your image and run Sobel/Prewitt/Laplacian edges, automatic Otsu threshold, K-Means segmentation, Gaussian blur, histogram equalization and morphology, with a live dashboard and Sabouna AI assistant.
 
 🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/computer-vision-lab/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/computer-vision-lab)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+#### 💬 مختبر ذكاء النصوص والمشاعر
+#### Text Intelligence & Sentiment Lab
+
+تحليل مشاعر عربي/إنجليزي وعراقي بمعجم شفاف يفهم النفي والمكثّفات، كلمات مفتاحية TF-IDF، وتدريب مصنّف Naive Bayes على أمثلتك الموسومة، مع لوحة تحكم حية ومساعد صابونة AI.
+Arabic/English (incl. Iraqi dialect) sentiment analysis with a transparent lexicon handling negation and intensifiers, TF-IDF keywords, and a Naive Bayes classifier you train on your own labeled examples, with a live dashboard and Sabouna AI assistant.
+
+🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/text-intelligence-sentiment-lab/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/text-intelligence-sentiment-lab)
 
 </td>
 </tr>
