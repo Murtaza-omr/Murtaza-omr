@@ -81,6 +81,7 @@ Cybersecurity · Python Programming · Drone Engineering · AI Engineering · Co
 | [🔐 Password Strength & Breach Check Studio](https://murtaza-omr.github.io/password-strength-breach-studio/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/password-strength-breach-studio?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/password-strength-breach-studio) |
 | [🔀 CPU Pipeline Hazard Lab](https://murtaza-omr.github.io/cpu-pipeline-hazard-lab/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/cpu-pipeline-hazard-lab?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/cpu-pipeline-hazard-lab) |
 | [🚁 Drone Agri-Spray Planner](https://murtaza-omr.github.io/drone-agri-spray-planner/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/drone-agri-spray-planner?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/drone-agri-spray-planner) |
+| [📉 AI Model Drift Lab](https://murtaza-omr.github.io/ai-model-drift-lab/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/ai-model-drift-lab?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/ai-model-drift-lab) |
 | [⚡ Zeus Sideloading Guide — دليل Zeus](https://murtaza-omr.github.io/zeus-sideloading-guide/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/zeus-sideloading-guide?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/zeus-sideloading-guide) |
 | [📷 Camera Radar](https://murtaza-omr.github.io/camera-radar/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/camera-radar?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/camera-radar) |
 | [🔴 Sabouna AI — صابونة](https://sabouna-ai-production.up.railway.app) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/Soap-ai?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/Soap-ai) |
@@ -396,6 +397,17 @@ A real in-browser computer vision lab: upload your image and run Sobel/Prewitt/L
 Arabic/English (incl. Iraqi dialect) sentiment analysis with a transparent lexicon handling negation and intensifiers, TF-IDF keywords, and a Naive Bayes classifier you train on your own labeled examples, with a live dashboard and Sabouna AI assistant.
 
 🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/text-intelligence-sentiment-lab/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/text-intelligence-sentiment-lab)
+
+<tr>
+<td width="50%" valign="top">
+
+#### 📉 مختبر انحراف نماذج الذكاء الاصطناعي ومراقبتها
+#### AI Model Drift & Monitoring Lab
+
+قارن بيانات المرجع/التدريب بالبيانات الحالية واكتشف انحراف البيانات الحقيقي: PSI وKS وJensen–Shannon وWasserstein وانحراف الفئات، مع لوحة تحكم حية ومساعد صابونة AI — تحليل محلي كامل.
+Compare reference/training data with current data and detect real data drift: PSI, KS, Jensen–Shannon, Wasserstein and categorical drift, with a live dashboard and Sabouna AI assistant — fully local analysis.
+
+🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/ai-model-drift-lab/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/ai-model-drift-lab)
 
 </td>
 </tr>
