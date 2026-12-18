@@ -80,6 +80,7 @@ Cybersecurity · Python Programming · Drone Engineering · AI Engineering · Co
 | [🗄️ Python Schema & Migration Studio](https://murtaza-omr.github.io/python-schema-migration-studio/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/python-schema-migration-studio?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/python-schema-migration-studio) |
 | [🔐 Password Strength & Breach Check Studio](https://murtaza-omr.github.io/password-strength-breach-studio/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/password-strength-breach-studio?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/password-strength-breach-studio) |
 | [🔀 CPU Pipeline Hazard Lab](https://murtaza-omr.github.io/cpu-pipeline-hazard-lab/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/cpu-pipeline-hazard-lab?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/cpu-pipeline-hazard-lab) |
+| [🚁 Drone Agri-Spray Planner](https://murtaza-omr.github.io/drone-agri-spray-planner/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/drone-agri-spray-planner?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/drone-agri-spray-planner) |
 | [⚡ Zeus Sideloading Guide — دليل Zeus](https://murtaza-omr.github.io/zeus-sideloading-guide/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/zeus-sideloading-guide?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/zeus-sideloading-guide) |
 | [📷 Camera Radar](https://murtaza-omr.github.io/camera-radar/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/camera-radar?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/camera-radar) |
 | [🔴 Sabouna AI — صابونة](https://sabouna-ai-production.up.railway.app) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/Soap-ai?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/Soap-ai) |
@@ -488,6 +489,15 @@ Control/video link range from your real hardware numbers: FSPL, EIRP, fade margi
 
 </td>
 <td width="50%" valign="top">
+
+#### 🚁 مخطّط رشّ المسيّرات الزراعية والجرعات
+#### Drone Agri-Spray & Dosage Planner
+
+معدل رش وتدفق فوهات وحمولات خزان وخطر انجراف ومعايرة كأس وتكلفة لكل هكتار من أرقام حقلك وطائرتك الحقيقية.
+Application rate, nozzle flow, tank loads, drift risk, catch-test calibration and cost per hectare from your real field and aircraft numbers.
+
+🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/drone-agri-spray-planner/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/drone-agri-spray-planner)
+
 </td>
 </tr>
 </table>
