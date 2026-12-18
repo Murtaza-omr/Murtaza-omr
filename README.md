@@ -77,6 +77,7 @@ Cybersecurity · Python Programming · Drone Engineering · AI Engineering · Co
 | [⏰ Python Cron Studio](https://murtaza-omr.github.io/python-cron-studio/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/python-cron-studio?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/python-cron-studio) |
 | [📡 Drone Link Budget Lab](https://murtaza-omr.github.io/drone-link-budget-lab/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/drone-link-budget-lab?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/drone-link-budget-lab) |
 | [💬 Text Intelligence & Sentiment Lab](https://murtaza-omr.github.io/text-intelligence-sentiment-lab/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/text-intelligence-sentiment-lab?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/text-intelligence-sentiment-lab) |
+| [🔀 CPU Pipeline Hazard Lab](https://murtaza-omr.github.io/cpu-pipeline-hazard-lab/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/cpu-pipeline-hazard-lab?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/cpu-pipeline-hazard-lab) |
 | [⚡ Zeus Sideloading Guide — دليل Zeus](https://murtaza-omr.github.io/zeus-sideloading-guide/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/zeus-sideloading-guide?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/zeus-sideloading-guide) |
 | [📷 Camera Radar](https://murtaza-omr.github.io/camera-radar/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/camera-radar?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/camera-radar) |
 | [🔴 Sabouna AI — صابونة](https://sabouna-ai-production.up.railway.app) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/Soap-ai?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/Soap-ai) |
@@ -534,6 +535,17 @@ Enter your processes and compute seven scheduling algorithms (FCFS/SJF/SRTF/Prio
 Plan IPv4 addressing for your departments and VLANs: largest-first VLSM with growth and gateways, CIDR free space, overlap detection, and an IPAM inventory that flags duplicates — with a live dashboard and Sabouna AI assistant.
 
 🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/subnet-vlsm-ipam-planner/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/subnet-vlsm-ipam-planner)
+
+</td>
+<td width="50%" valign="top">
+
+#### 🔀 مختبر خط أنابيب المعالج ومخاطر البيانات
+#### CPU Pipeline Hazard Lab
+
+محاكاة حقيقية دورة بدورة لخط أنابيب RISC خماسي المراحل: مخاطر RAW والتمرير وLoad-Use وتوقّع الفروع 2-bit وmul/div متعددة الدورات، مع لوحة تحكم CPI/IPC ومخطط تفاعلي ومساعد صابونة AI.
+Real cycle-by-cycle 5-stage RISC pipeline simulation: RAW hazards, forwarding, load-use, 2-bit branch prediction and multi-cycle mul/div, with a CPI/IPC dashboard, interactive diagram and Sabouna AI assistant.
+
+🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/cpu-pipeline-hazard-lab/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/cpu-pipeline-hazard-lab)
 
 </td>
 </tr>
