@@ -74,6 +74,7 @@ Cybersecurity · Python Programming · Drone Engineering · AI Engineering · Co
 | [👁️ Computer Vision Lab](https://murtaza-omr.github.io/computer-vision-lab/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/computer-vision-lab?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/computer-vision-lab) |
 | [🌐 Subnet VLSM & IPAM Planner](https://murtaza-omr.github.io/subnet-vlsm-ipam-planner/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/subnet-vlsm-ipam-planner?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/subnet-vlsm-ipam-planner) |
 | [🛰️ Domain Impersonation Radar](https://murtaza-omr.github.io/domain-impersonation-radar/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/domain-impersonation-radar?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/domain-impersonation-radar) |
+| [⏰ Python Cron Studio](https://murtaza-omr.github.io/python-cron-studio/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/python-cron-studio?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/python-cron-studio) |
 | [⚡ Zeus Sideloading Guide — دليل Zeus](https://murtaza-omr.github.io/zeus-sideloading-guide/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/zeus-sideloading-guide?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/zeus-sideloading-guide) |
 | [📷 Camera Radar](https://murtaza-omr.github.io/camera-radar/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/camera-radar?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/camera-radar) |
 | [🔴 Sabouna AI — صابونة](https://sabouna-ai-production.up.railway.app) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/Soap-ai?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/Soap-ai) |
@@ -222,6 +223,19 @@ Test a Python regex for real on your text: token explanation, CSV/JSON extractio
 Paste a real OpenAPI/Swagger JSON spec: transparent contract health score, contract errors and broken refs, breaking-change diff between versions, and generated Python client, FastAPI stub and pytest tests + a CLI, with a live dashboard and Sabouna AI assistant.
 
 🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/python-openapi-contract-studio/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/python-openapi-contract-studio)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+#### ⏰ استوديو Cron ببايثون
+#### Python Cron Studio
+
+حلّل تعبير Cron حقيقياً: مواعيد تشغيل فعلية ووصف بشري بالعربي، إحصائيات 7/30/365 يوماً، كشف تعارض جدولين، وتوليد كود APScheduler وcroniter + سكربت CLI، بلوحة تحكم حية ومساعد صابونة AI.
+Analyze a real cron expression: actual upcoming runs with a human description, 7/30/365-day stats, two-schedule collision check, and generated APScheduler/croniter code + a CLI, with a live dashboard and Sabouna AI assistant.
+
+🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/python-cron-studio/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/python-cron-studio)
 
 </td>
 </tr>
