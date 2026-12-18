@@ -77,6 +77,7 @@ Cybersecurity · Python Programming · Drone Engineering · AI Engineering · Co
 | [⏰ Python Cron Studio](https://murtaza-omr.github.io/python-cron-studio/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/python-cron-studio?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/python-cron-studio) |
 | [📡 Drone Link Budget Lab](https://murtaza-omr.github.io/drone-link-budget-lab/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/drone-link-budget-lab?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/drone-link-budget-lab) |
 | [💬 Text Intelligence & Sentiment Lab](https://murtaza-omr.github.io/text-intelligence-sentiment-lab/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/text-intelligence-sentiment-lab?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/text-intelligence-sentiment-lab) |
+| [🗄️ Python Schema & Migration Studio](https://murtaza-omr.github.io/python-schema-migration-studio/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/python-schema-migration-studio?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/python-schema-migration-studio) |
 | [🔐 Password Strength & Breach Check Studio](https://murtaza-omr.github.io/password-strength-breach-studio/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/password-strength-breach-studio?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/password-strength-breach-studio) |
 | [🔀 CPU Pipeline Hazard Lab](https://murtaza-omr.github.io/cpu-pipeline-hazard-lab/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/cpu-pipeline-hazard-lab?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/cpu-pipeline-hazard-lab) |
 | [⚡ Zeus Sideloading Guide — دليل Zeus](https://murtaza-omr.github.io/zeus-sideloading-guide/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/zeus-sideloading-guide?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/zeus-sideloading-guide) |
@@ -254,6 +255,19 @@ Paste a real OpenAPI/Swagger JSON spec: transparent contract health score, contr
 Analyze a real cron expression: actual upcoming runs with a human description, 7/30/365-day stats, two-schedule collision check, and generated APScheduler/croniter code + a CLI, with a live dashboard and Sabouna AI assistant.
 
 🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/python-cron-studio/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/python-cron-studio)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+#### 🗄️ استوديو مخططات قواعد البيانات ببايثون
+#### Python Schema & Migration Studio
+
+صمّم جداول وعلاقات قاعدة بياناتك وافحص صحة المخطط بدرجة شفافة ومخطط ER متحرك، وولّد SQL بثلاث لهجات ونماذج SQLAlchemy وهجرات Alembic ومخططات Pydantic، مع استيراد CREATE TABLE وسكربت CLI، بلوحة تحكم حية ومساعد صابونة AI.
+Design your database tables and relations with a transparent schema health score and animated ER diagram, and generate SQL in three dialects plus SQLAlchemy models, Alembic migrations and Pydantic schemas, with CREATE TABLE import and a CLI, a live dashboard and Sabouna AI assistant.
+
+🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/python-schema-migration-studio/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/python-schema-migration-studio)
 
 </td>
 </tr>
