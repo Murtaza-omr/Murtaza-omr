@@ -77,6 +77,7 @@ Cybersecurity · Python Programming · Drone Engineering · AI Engineering · Co
 | [⏰ Python Cron Studio](https://murtaza-omr.github.io/python-cron-studio/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/python-cron-studio?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/python-cron-studio) |
 | [📡 Drone Link Budget Lab](https://murtaza-omr.github.io/drone-link-budget-lab/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/drone-link-budget-lab?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/drone-link-budget-lab) |
 | [💬 Text Intelligence & Sentiment Lab](https://murtaza-omr.github.io/text-intelligence-sentiment-lab/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/text-intelligence-sentiment-lab?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/text-intelligence-sentiment-lab) |
+| [🔐 Password Strength & Breach Check Studio](https://murtaza-omr.github.io/password-strength-breach-studio/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/password-strength-breach-studio?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/password-strength-breach-studio) |
 | [🔀 CPU Pipeline Hazard Lab](https://murtaza-omr.github.io/cpu-pipeline-hazard-lab/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/cpu-pipeline-hazard-lab?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/cpu-pipeline-hazard-lab) |
 | [⚡ Zeus Sideloading Guide — دليل Zeus](https://murtaza-omr.github.io/zeus-sideloading-guide/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/zeus-sideloading-guide?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/zeus-sideloading-guide) |
 | [📷 Camera Radar](https://murtaza-omr.github.io/camera-radar/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/camera-radar?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/camera-radar) |
@@ -160,6 +161,20 @@ Find lookalike domains of your brand before they are used against you: 11 impers
 🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/domain-impersonation-radar/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/domain-impersonation-radar)
 
 </td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+#### 🔐 استوديو قوة كلمات المرور وفحص التسريب
+#### Password Strength & Breach Check Studio
+
+حلّل كلمة مرورك محلياً بالكامل: إنتروبيا حقيقية وكشف أنماط وزمن كسر محسوب، وفحص تسريب حي بنموذج k-anonymity دون إرسال كلمتك أبداً، وسياسات NIST ومولّد عبارات مرور بعشوائية تشفيرية، بلوحة تحكم ومساعد صابونة AI.
+Analyze your password fully locally: real entropy, pattern detection and computed crack times, a live k-anonymity breach check that never sends your password, NIST policies and a cryptographic passphrase generator, with a dashboard and Sabouna AI assistant.
+
+🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/password-strength-breach-studio/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/password-strength-breach-studio)
+
+</td>
+<td width="50%" valign="top"></td>
 </tr>
 </table>
 
