@@ -82,6 +82,7 @@ Cybersecurity · Python Programming · Drone Engineering · AI Engineering · Co
 | [🔀 CPU Pipeline Hazard Lab](https://murtaza-omr.github.io/cpu-pipeline-hazard-lab/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/cpu-pipeline-hazard-lab?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/cpu-pipeline-hazard-lab) |
 | [🚁 Drone Agri-Spray Planner](https://murtaza-omr.github.io/drone-agri-spray-planner/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/drone-agri-spray-planner?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/drone-agri-spray-planner) |
 | [📉 AI Model Drift Lab](https://murtaza-omr.github.io/ai-model-drift-lab/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/ai-model-drift-lab?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/ai-model-drift-lab) |
+| [📄 Virtual Memory & Paging Lab](https://murtaza-omr.github.io/virtual-memory-paging-lab/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/virtual-memory-paging-lab?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/virtual-memory-paging-lab) |
 | [⚡ Zeus Sideloading Guide — دليل Zeus](https://murtaza-omr.github.io/zeus-sideloading-guide/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/zeus-sideloading-guide?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/zeus-sideloading-guide) |
 | [📷 Camera Radar](https://murtaza-omr.github.io/camera-radar/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/camera-radar?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/camera-radar) |
 | [🔴 Sabouna AI — صابونة](https://sabouna-ai-production.up.railway.app) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/Soap-ai?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/Soap-ai) |
@@ -597,6 +598,19 @@ Plan IPv4 addressing for your departments and VLANs: largest-first VLSM with gro
 Real cycle-by-cycle 5-stage RISC pipeline simulation: RAW hazards, forwarding, load-use, 2-bit branch prediction and multi-cycle mul/div, with a CPI/IPC dashboard, interactive diagram and Sabouna AI assistant.
 
 🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/cpu-pipeline-hazard-lab/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/cpu-pipeline-hazard-lab)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+#### 📄 مختبر الذاكرة الافتراضية وترحيل الصفحات
+#### Virtual Memory & Paging Lab
+
+خمس خوارزميات استبدال صفحات حقيقية (FIFO/LRU/OPT/Clock/LFU) على سلسلة مراجعك: TLB وزمن وصول فعّال EAT وكتابات راجعة للمتّسخة وكشف شذوذ Belady وترجمة عناوين، بلوحة تحكم حية ومساعد صابونة AI.
+Five real page-replacement algorithms (FIFO/LRU/OPT/Clock/LFU) on your reference string: TLB, effective access time, dirty write-backs, Belady's anomaly detection and address translation, with a live dashboard and Sabouna AI assistant.
+
+🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/virtual-memory-paging-lab/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/virtual-memory-paging-lab)
 
 </td>
 </tr>
