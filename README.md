@@ -84,6 +84,7 @@ Cybersecurity · Python Programming · Drone Engineering · AI Engineering · Co
 | [📉 AI Model Drift Lab](https://murtaza-omr.github.io/ai-model-drift-lab/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/ai-model-drift-lab?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/ai-model-drift-lab) |
 | [📄 Virtual Memory & Paging Lab](https://murtaza-omr.github.io/virtual-memory-paging-lab/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/virtual-memory-paging-lab?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/virtual-memory-paging-lab) |
 | [🛡️ Threat Intel IOC Studio](https://murtaza-omr.github.io/threat-intel-ioc-studio/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/threat-intel-ioc-studio?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/threat-intel-ioc-studio) |
+| [🗺️ Python GeoJSON & GIS Studio](https://murtaza-omr.github.io/python-geojson-gis-studio/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/python-geojson-gis-studio?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/python-geojson-gis-studio) |
 | [⚡ Zeus Sideloading Guide — دليل Zeus](https://murtaza-omr.github.io/zeus-sideloading-guide/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/zeus-sideloading-guide?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/zeus-sideloading-guide) |
 | [📷 Camera Radar](https://murtaza-omr.github.io/camera-radar/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/camera-radar?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/camera-radar) |
 | [🔴 Sabouna AI — صابونة](https://sabouna-ai-production.up.railway.app) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/Soap-ai?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/Soap-ai) |
@@ -282,6 +283,19 @@ Analyze a real cron expression: actual upcoming runs with a human description, 7
 Design your database tables and relations with a transparent schema health score and animated ER diagram, and generate SQL in three dialects plus SQLAlchemy models, Alembic migrations and Pydantic schemas, with CREATE TABLE import and a CLI, a live dashboard and Sabouna AI assistant.
 
 🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/python-schema-migration-studio/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/python-schema-migration-studio)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+#### 🗺️ استوديو GeoJSON وGIS ببايثون
+#### Python GeoJSON & GIS Studio
+
+تحقق GeoJSON وفق RFC 7946 ومساحات وأطوال كروية حقيقية وخريطة رسم وتبسيط Douglas–Peucker وفلترة ونقطة داخل مضلع وتوليد كود GeoPandas، مع سكربت CLI بالمكتبة القياسية، بلوحة تحكم حية ومساعد صابونة AI.
+RFC 7946 GeoJSON validation, real spherical area/length, geometry map, Douglas–Peucker simplification, filtering, point-in-polygon and GeoPandas code generation, plus a standard-library CLI, a live dashboard and Sabouna AI assistant.
+
+🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/python-geojson-gis-studio/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/python-geojson-gis-studio)
 
 </td>
 </tr>
