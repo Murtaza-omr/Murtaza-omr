@@ -85,6 +85,7 @@ Cybersecurity · Python Programming · Drone Engineering · AI Engineering · Co
 | [📄 Virtual Memory & Paging Lab](https://murtaza-omr.github.io/virtual-memory-paging-lab/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/virtual-memory-paging-lab?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/virtual-memory-paging-lab) |
 | [🛡️ Threat Intel IOC Studio](https://murtaza-omr.github.io/threat-intel-ioc-studio/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/threat-intel-ioc-studio?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/threat-intel-ioc-studio) |
 | [🗺️ Python GeoJSON & GIS Studio](https://murtaza-omr.github.io/python-geojson-gis-studio/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/python-geojson-gis-studio?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/python-geojson-gis-studio) |
+| [🧠 AI Clustering Lab](https://murtaza-omr.github.io/ai-clustering-lab/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/ai-clustering-lab?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/ai-clustering-lab) |
 | [🚁 Drone Terrain Route & Clearance Planner](https://murtaza-omr.github.io/drone-terrain-route-planner/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/drone-terrain-route-planner?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/drone-terrain-route-planner) |
 | [⚡ Zeus Sideloading Guide — دليل Zeus](https://murtaza-omr.github.io/zeus-sideloading-guide/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/zeus-sideloading-guide?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/zeus-sideloading-guide) |
 | [📷 Camera Radar](https://murtaza-omr.github.io/camera-radar/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/camera-radar?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/camera-radar) |
@@ -435,6 +436,19 @@ Arabic/English (incl. Iraqi dialect) sentiment analysis with a transparent lexic
 Compare reference/training data with current data and detect real data drift: PSI, KS, Jensen–Shannon, Wasserstein and categorical drift, with a live dashboard and Sabouna AI assistant — fully local analysis.
 
 🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/ai-model-drift-lab/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/ai-model-drift-lab)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+#### 🧠 مختبر التجميع والعنقدة الذكي
+#### AI Clustering Lab
+
+أربع خوارزميات تجميع حقيقية على بياناتك CSV: K-Means++ وDBSCAN وهرمي وGMM، مع Silhouette وDavies–Bouldin ومنحنى الكوع وإسقاط PCA ولوحة تحكم حية ومساعد صابونة AI — تحليل محلي كامل.
+Four real clustering algorithms on your CSV: K-Means++, DBSCAN, hierarchical and GMM, with silhouette, Davies–Bouldin, elbow curve, PCA projection, a live dashboard and Sabouna AI assistant — fully local.
+
+🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/ai-clustering-lab/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/ai-clustering-lab)
 
 </td>
 </tr>
