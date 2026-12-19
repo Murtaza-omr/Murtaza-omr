@@ -88,6 +88,7 @@ Cybersecurity · Python Programming · Drone Engineering · AI Engineering · Co
 | [🧠 AI Clustering Lab](https://murtaza-omr.github.io/ai-clustering-lab/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/ai-clustering-lab?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/ai-clustering-lab) |
 | [🔌 Logic Circuit & Karnaugh Lab](https://murtaza-omr.github.io/logic-karnaugh-lab/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/logic-karnaugh-lab?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/logic-karnaugh-lab) |
 | [📦 SBOM Risk & License Studio](https://murtaza-omr.github.io/sbom-risk-license-studio/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/sbom-risk-license-studio?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/sbom-risk-license-studio) |
+| [🕸️ Python Web Scraping Studio](https://murtaza-omr.github.io/python-web-scraping-studio/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/python-web-scraping-studio?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/python-web-scraping-studio) |
 | [🚁 Drone Terrain Route & Clearance Planner](https://murtaza-omr.github.io/drone-terrain-route-planner/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/drone-terrain-route-planner?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/drone-terrain-route-planner) |
 | [⚡ Zeus Sideloading Guide — دليل Zeus](https://murtaza-omr.github.io/zeus-sideloading-guide/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/zeus-sideloading-guide?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/zeus-sideloading-guide) |
 | [📷 Camera Radar](https://murtaza-omr.github.io/camera-radar/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/camera-radar?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/camera-radar) |
@@ -311,6 +312,19 @@ Design your database tables and relations with a transparent schema health score
 RFC 7946 GeoJSON validation, real spherical area/length, geometry map, Douglas–Peucker simplification, filtering, point-in-polygon and GeoPandas code generation, plus a standard-library CLI, a live dashboard and Sabouna AI assistant.
 
 🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/python-geojson-gis-studio/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/python-geojson-gis-studio)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+#### 🕸️ استوديو استخراج الويب ببايثون
+#### Python Web Scraping Studio
+
+اختبر محددات CSS على HTML حقيقي واستخرج جداول نظيفة: درجة متانة محددات، اكتمال ومكررات، فاحص robots.txt، مخطط صفحات، وتوليد كود BeautifulSoup وScrapy وstdlib مع CLI بايثون حقيقي، بلوحة تحكم حية ومساعد صابونة AI.
+Test CSS selectors on real HTML and extract clean tables: selector-robustness scoring, completeness and duplicates, a robots.txt checker, a pagination planner, and BeautifulSoup/Scrapy/stdlib code generation with a real Python CLI, live dashboard and Sabouna AI assistant.
+
+🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/python-web-scraping-studio/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/python-web-scraping-studio)
 
 </td>
 </tr>
