@@ -90,6 +90,7 @@ Cybersecurity · Python Programming · Drone Engineering · AI Engineering · Co
 | [📦 SBOM Risk & License Studio](https://murtaza-omr.github.io/sbom-risk-license-studio/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/sbom-risk-license-studio?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/sbom-risk-license-studio) |
 | [🕸️ Python Web Scraping Studio](https://murtaza-omr.github.io/python-web-scraping-studio/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/python-web-scraping-studio?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/python-web-scraping-studio) |
 | [🚁 Drone Terrain Route & Clearance Planner](https://murtaza-omr.github.io/drone-terrain-route-planner/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/drone-terrain-route-planner?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/drone-terrain-route-planner) |
+| [📡 Drone LiDAR Point Cloud Studio](https://murtaza-omr.github.io/drone-lidar-pointcloud-studio/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/drone-lidar-pointcloud-studio?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/drone-lidar-pointcloud-studio) |
 | [⚡ Zeus Sideloading Guide — دليل Zeus](https://murtaza-omr.github.io/zeus-sideloading-guide/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/zeus-sideloading-guide?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/zeus-sideloading-guide) |
 | [📷 Camera Radar](https://murtaza-omr.github.io/camera-radar/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/camera-radar?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/camera-radar) |
 | [🔴 Sabouna AI — صابونة](https://sabouna-ai-production.up.railway.app) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/Soap-ai?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/Soap-ai) |
@@ -593,6 +594,15 @@ Real Copernicus DEM ground elevations along your route: sampled clearance profil
 
 </td>
 <td width="50%" valign="top">
+
+#### 📡 استوديو سحابة نقاط ليدار المسيّرات
+#### Drone LiDAR Point Cloud Studio
+
+سحابة نقاط XYZ/CSV حقيقية: كثافة وتباعد، شبكات DTM/DSM/CHM، حجم فوق التضاريس، غطاء نباتي، ودقة نقاط تحقق RMSE.
+Real XYZ/CSV point cloud: density and spacing, DTM/DSM/CHM grids, volume above terrain, canopy cover, and checkpoint RMSE accuracy.
+
+🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/drone-lidar-pointcloud-studio/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/drone-lidar-pointcloud-studio)
+
 </td>
 </tr>
 </table>
