@@ -92,6 +92,7 @@ Cybersecurity · Python Programming · Drone Engineering · AI Engineering · Co
 | [🚁 Drone Terrain Route & Clearance Planner](https://murtaza-omr.github.io/drone-terrain-route-planner/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/drone-terrain-route-planner?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/drone-terrain-route-planner) |
 | [📡 Drone LiDAR Point Cloud Studio](https://murtaza-omr.github.io/drone-lidar-pointcloud-studio/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/drone-lidar-pointcloud-studio?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/drone-lidar-pointcloud-studio) |
 | [🧬 AI Genetic Optimization Lab](https://murtaza-omr.github.io/ai-genetic-optimization-lab/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/ai-genetic-optimization-lab?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/ai-genetic-optimization-lab) |
+| [🔒 Deadlock & Banker's Algorithm Lab](https://murtaza-omr.github.io/deadlock-bankers-lab/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/deadlock-bankers-lab?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/deadlock-bankers-lab) |
 | [⚡ Zeus Sideloading Guide — دليل Zeus](https://murtaza-omr.github.io/zeus-sideloading-guide/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/zeus-sideloading-guide?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/zeus-sideloading-guide) |
 | [📷 Camera Radar](https://murtaza-omr.github.io/camera-radar/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/camera-radar?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/camera-radar) |
 | [🔴 Sabouna AI — صابونة](https://sabouna-ai-production.up.railway.app) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/Soap-ai?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/Soap-ai) |
@@ -728,6 +729,19 @@ Five real page-replacement algorithms (FIFO/LRU/OPT/Clock/LFU) on your reference
 Exact Boolean minimization with Quine-McCluskey for 2–6 variables: prime and essential implicants, exhaustive minimal cover, SOP/POS forms, Gray-code Karnaugh map, gate diagram and Verilog/VHDL, with a live dashboard and Sabouna AI assistant.
 
 🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/logic-karnaugh-lab/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/logic-karnaugh-lab)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+#### 🔒 مختبر الجمود وخوارزمية المصرفي
+#### Deadlock & Banker's Algorithm Lab
+
+خوارزمية أمان المصرفي خطوة بخطوة على مصفوفاتك، كشف جمود فعلي بمصفوفة الطلبات، رسم تخصيص موارد ودورات انتظار، اختبار طلبات بمنح/رفض، وخطة استرداد بأقل كلفة بالبحث الشامل، بلوحة تحكم حية ومساعد صابونة AI.
+Banker's safety algorithm step by step on your matrices, true deadlock detection from the request matrix, resource-allocation graph with wait cycles, grant/deny request testing, and a minimum-cost recovery plan by exhaustive search, with a live dashboard and Sabouna AI assistant.
+
+🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/deadlock-bankers-lab/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/deadlock-bankers-lab)
 
 </td>
 </tr>
