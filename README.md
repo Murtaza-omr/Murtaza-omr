@@ -87,6 +87,7 @@ Cybersecurity · Python Programming · Drone Engineering · AI Engineering · Co
 | [🗺️ Python GeoJSON & GIS Studio](https://murtaza-omr.github.io/python-geojson-gis-studio/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/python-geojson-gis-studio?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/python-geojson-gis-studio) |
 | [🧠 AI Clustering Lab](https://murtaza-omr.github.io/ai-clustering-lab/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/ai-clustering-lab?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/ai-clustering-lab) |
 | [🔌 Logic Circuit & Karnaugh Lab](https://murtaza-omr.github.io/logic-karnaugh-lab/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/logic-karnaugh-lab?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/logic-karnaugh-lab) |
+| [📦 SBOM Risk & License Studio](https://murtaza-omr.github.io/sbom-risk-license-studio/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/sbom-risk-license-studio?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/sbom-risk-license-studio) |
 | [🚁 Drone Terrain Route & Clearance Planner](https://murtaza-omr.github.io/drone-terrain-route-planner/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/drone-terrain-route-planner?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/drone-terrain-route-planner) |
 | [⚡ Zeus Sideloading Guide — دليل Zeus](https://murtaza-omr.github.io/zeus-sideloading-guide/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/zeus-sideloading-guide?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/zeus-sideloading-guide) |
 | [📷 Camera Radar](https://murtaza-omr.github.io/camera-radar/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/camera-radar?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/camera-radar) |
@@ -192,6 +193,17 @@ Analyze your password fully locally: real entropy, pattern detection and compute
 Extract Indicators of Compromise from any report or log — even defanged ones — refang them, score risk transparently with reasons and points, check live DNS, and export STIX 2.1 and blocklists, with a live dashboard and Sabouna AI assistant — all analysis stays on your device.
 
 🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/threat-intel-ioc-studio/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/threat-intel-ioc-studio)
+
+<tr>
+<td width="50%" valign="top">
+
+#### 📦 استوديو مخاطر SBOM والتراخيص
+#### SBOM Risk & License Studio
+
+حلّل قائمة مكونات برمجياتك CycloneDX/SPDX: فحص ثغرات حي عبر OSV.dev بإصدارات الإصلاح، تصنيف مخاطر التراخيص، جودة وتبعيات ودرجة صحة شفافة وخطة إصلاح مرتبة، بلوحة تحكم ومساعد صابونة AI — التحليل محلي ولا يخرج إلا purls للفحص.
+Analyze your CycloneDX/SPDX software bill of materials: live OSV.dev vulnerability scanning with fixed versions, license-risk classification, quality and dependency analysis, a transparent health score and a prioritized remediation plan, with a live dashboard and Sabouna AI assistant — analysis is local, only purls leave for scanning.
+
+🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/sbom-risk-license-studio/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/sbom-risk-license-studio)
 
 </td>
 </tr>
