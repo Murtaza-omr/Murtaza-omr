@@ -83,6 +83,7 @@ Cybersecurity · Python Programming · Drone Engineering · AI Engineering · Co
 | [🚁 Drone Agri-Spray Planner](https://murtaza-omr.github.io/drone-agri-spray-planner/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/drone-agri-spray-planner?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/drone-agri-spray-planner) |
 | [📉 AI Model Drift Lab](https://murtaza-omr.github.io/ai-model-drift-lab/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/ai-model-drift-lab?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/ai-model-drift-lab) |
 | [📄 Virtual Memory & Paging Lab](https://murtaza-omr.github.io/virtual-memory-paging-lab/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/virtual-memory-paging-lab?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/virtual-memory-paging-lab) |
+| [🛡️ Threat Intel IOC Studio](https://murtaza-omr.github.io/threat-intel-ioc-studio/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/threat-intel-ioc-studio?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/threat-intel-ioc-studio) |
 | [⚡ Zeus Sideloading Guide — دليل Zeus](https://murtaza-omr.github.io/zeus-sideloading-guide/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/zeus-sideloading-guide?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/zeus-sideloading-guide) |
 | [📷 Camera Radar](https://murtaza-omr.github.io/camera-radar/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/camera-radar?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/camera-radar) |
 | [🔴 Sabouna AI — صابونة](https://sabouna-ai-production.up.railway.app) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/Soap-ai?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/Soap-ai) |
@@ -178,7 +179,17 @@ Analyze your password fully locally: real entropy, pattern detection and compute
 🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/password-strength-breach-studio/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/password-strength-breach-studio)
 
 </td>
-<td width="50%" valign="top"></td>
+<td width="50%" valign="top">
+
+#### 🛡️ استوديو استخبارات التهديدات ومؤشرات الاختراق
+#### Threat Intel IOC Studio
+
+استخرج مؤشرات الاختراق من أي تقرير أو سجل — حتى المموَّهة منها — وفكّ تمويهها وقيّم خطورتها بدرجة شفافة مع أسبابها ونقاطها، وافحص DNS مباشرةً، وصدّر STIX 2.1 وقوائم حظر، بلوحة تحكم حية ومساعد صابونة AI — كل التحليل محلي على جهازك.
+Extract Indicators of Compromise from any report or log — even defanged ones — refang them, score risk transparently with reasons and points, check live DNS, and export STIX 2.1 and blocklists, with a live dashboard and Sabouna AI assistant — all analysis stays on your device.
+
+🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/threat-intel-ioc-studio/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/threat-intel-ioc-studio)
+
+</td>
 </tr>
 </table>
 
