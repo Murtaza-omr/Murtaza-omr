@@ -86,6 +86,7 @@ Cybersecurity · Python Programming · Drone Engineering · AI Engineering · Co
 | [🛡️ Threat Intel IOC Studio](https://murtaza-omr.github.io/threat-intel-ioc-studio/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/threat-intel-ioc-studio?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/threat-intel-ioc-studio) |
 | [🗺️ Python GeoJSON & GIS Studio](https://murtaza-omr.github.io/python-geojson-gis-studio/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/python-geojson-gis-studio?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/python-geojson-gis-studio) |
 | [🧠 AI Clustering Lab](https://murtaza-omr.github.io/ai-clustering-lab/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/ai-clustering-lab?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/ai-clustering-lab) |
+| [🔌 Logic Circuit & Karnaugh Lab](https://murtaza-omr.github.io/logic-karnaugh-lab/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/logic-karnaugh-lab?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/logic-karnaugh-lab) |
 | [🚁 Drone Terrain Route & Clearance Planner](https://murtaza-omr.github.io/drone-terrain-route-planner/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/drone-terrain-route-planner?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/drone-terrain-route-planner) |
 | [⚡ Zeus Sideloading Guide — دليل Zeus](https://murtaza-omr.github.io/zeus-sideloading-guide/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/zeus-sideloading-guide?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/zeus-sideloading-guide) |
 | [📷 Camera Radar](https://murtaza-omr.github.io/camera-radar/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/camera-radar?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/camera-radar) |
@@ -666,6 +667,17 @@ Real cycle-by-cycle 5-stage RISC pipeline simulation: RAW hazards, forwarding, l
 Five real page-replacement algorithms (FIFO/LRU/OPT/Clock/LFU) on your reference string: TLB, effective access time, dirty write-backs, Belady's anomaly detection and address translation, with a live dashboard and Sabouna AI assistant.
 
 🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/virtual-memory-paging-lab/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/virtual-memory-paging-lab)
+
+</td>
+<td width="50%" valign="top">
+
+#### 🔌 مختبر الدوائر المنطقية وخرائط كارناف
+#### Logic Circuit & Karnaugh Lab
+
+تبسيط بولي دقيق بـQuine-McCluskey من 2 إلى 6 متغيرات: تضمينات أولية وأساسية وتغطية دنيا ببحث شامل، صيغتا SOP/POS، خريطة كارناف Gray، مخطط بوابات وكود Verilog/VHDL، بلوحة تحكم حية ومساعد صابونة AI.
+Exact Boolean minimization with Quine-McCluskey for 2–6 variables: prime and essential implicants, exhaustive minimal cover, SOP/POS forms, Gray-code Karnaugh map, gate diagram and Verilog/VHDL, with a live dashboard and Sabouna AI assistant.
+
+🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/logic-karnaugh-lab/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/logic-karnaugh-lab)
 
 </td>
 </tr>
