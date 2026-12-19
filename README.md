@@ -85,6 +85,7 @@ Cybersecurity · Python Programming · Drone Engineering · AI Engineering · Co
 | [📄 Virtual Memory & Paging Lab](https://murtaza-omr.github.io/virtual-memory-paging-lab/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/virtual-memory-paging-lab?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/virtual-memory-paging-lab) |
 | [🛡️ Threat Intel IOC Studio](https://murtaza-omr.github.io/threat-intel-ioc-studio/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/threat-intel-ioc-studio?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/threat-intel-ioc-studio) |
 | [🗺️ Python GeoJSON & GIS Studio](https://murtaza-omr.github.io/python-geojson-gis-studio/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/python-geojson-gis-studio?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/python-geojson-gis-studio) |
+| [🚁 Drone Terrain Route & Clearance Planner](https://murtaza-omr.github.io/drone-terrain-route-planner/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/drone-terrain-route-planner?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/drone-terrain-route-planner) |
 | [⚡ Zeus Sideloading Guide — دليل Zeus](https://murtaza-omr.github.io/zeus-sideloading-guide/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/zeus-sideloading-guide?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/zeus-sideloading-guide) |
 | [📷 Camera Radar](https://murtaza-omr.github.io/camera-radar/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/camera-radar?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/camera-radar) |
 | [🔴 Sabouna AI — صابونة](https://sabouna-ai-production.up.railway.app) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/Soap-ai?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/Soap-ai) |
@@ -536,6 +537,21 @@ Application rate, nozzle flow, tank loads, drift risk, catch-test calibration an
 
 🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/drone-agri-spray-planner/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/drone-agri-spray-planner)
 
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+#### 🚁 مخطّط مسار المسيّرة الواعي بالتضاريس والخلوص
+#### Drone Terrain Route & Clearance Planner
+
+ارتفاعات أرض حقيقية من Copernicus DEM على طول مسارك: ملف خلوص مُعيَّن وصعود وطاقة تقديرية وحكم Go/No-Go.
+Real Copernicus DEM ground elevations along your route: sampled clearance profile, climb, estimated energy and a Go/No-Go verdict.
+
+🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/drone-terrain-route-planner/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/drone-terrain-route-planner)
+
+</td>
+<td width="50%" valign="top">
 </td>
 </tr>
 </table>
