@@ -91,6 +91,7 @@ Cybersecurity · Python Programming · Drone Engineering · AI Engineering · Co
 | [🕸️ Python Web Scraping Studio](https://murtaza-omr.github.io/python-web-scraping-studio/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/python-web-scraping-studio?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/python-web-scraping-studio) |
 | [🚁 Drone Terrain Route & Clearance Planner](https://murtaza-omr.github.io/drone-terrain-route-planner/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/drone-terrain-route-planner?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/drone-terrain-route-planner) |
 | [📡 Drone LiDAR Point Cloud Studio](https://murtaza-omr.github.io/drone-lidar-pointcloud-studio/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/drone-lidar-pointcloud-studio?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/drone-lidar-pointcloud-studio) |
+| [🧬 AI Genetic Optimization Lab](https://murtaza-omr.github.io/ai-genetic-optimization-lab/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/ai-genetic-optimization-lab?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/ai-genetic-optimization-lab) |
 | [⚡ Zeus Sideloading Guide — دليل Zeus](https://murtaza-omr.github.io/zeus-sideloading-guide/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/zeus-sideloading-guide?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/zeus-sideloading-guide) |
 | [📷 Camera Radar](https://murtaza-omr.github.io/camera-radar/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/camera-radar?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/camera-radar) |
 | [🔴 Sabouna AI — صابونة](https://sabouna-ai-production.up.railway.app) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/Soap-ai?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/Soap-ai) |
@@ -480,6 +481,19 @@ Four real clustering algorithms on your CSV: K-Means++, DBSCAN, hierarchical and
 
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+
+#### 🧬 مختبر الخوارزميات الجينية والتحسين التطوري
+#### AI Genetic Optimization Lab
+
+خوارزمية جينية حقيقية ببذرة قابلة للتكرار على بياناتك: حقيبة ظهر، بائع متجول TSP، دوال Rastrigin/Ackley/Rosenbrock/Sphere، وN ملكة — لوحة تحكم حية بتنوّع وركود وتقييمات، رسم حي لأفضل حل، مقارنة خمس بذور، ومساعد صابونة AI.
+A real seeded genetic algorithm on your data: knapsack, travelling salesman, Rastrigin/Ackley/Rosenbrock/Sphere benchmarks and N-Queens — live dashboard with diversity, stagnation and evaluations, live best-solution drawing, five-seed comparison and Sabouna AI assistant.
+
+🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/ai-genetic-optimization-lab/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/ai-genetic-optimization-lab)
+
+</td>
+</tr>
 </table>
 
 ### 🚁 الطائرات المسيّرة والرصد | Drones & Detection
@@ -718,6 +732,21 @@ Exact Boolean minimization with Quine-McCluskey for 2–6 variables: prime and e
 </td>
 </tr>
 </table>
+
+## 📰 شبكة مرتضى الإعلامية | MURTAZA MEDIA NETWORK
+
+خمس منصات إخبارية تقنية بأخبار حقيقية من مصادر رسمية (Hacker News، GitHub، CISA، NVD، OpenAlex) وتغطية لمطورين ومتخصصين حول العالم.
+Five technology news platforms with real news from official sources (Hacker News, GitHub, CISA, NVD, OpenAlex), covering developers and specialists worldwide.
+
+| المنصة / Publication | التغطية / Coverage | المعاينة / Preview | الكود / Repo |
+|---|---|---|---|
+| **DEV PULSE** | أخبار البرمجة والمطورين / Programming & developers | [Preview](https://murtaza-omr.github.io/dev-pulse-news/) | [Repo](https://github.com/Murtaza-omr/dev-pulse-news) |
+| **CYBER FRONT** | الأمن السيبراني والثغرات CVE / Cybersecurity & CVEs | [Preview](https://murtaza-omr.github.io/cyber-front-news/) | [Repo](https://github.com/Murtaza-omr/cyber-front-news) |
+| **AI INSIDER** | الذكاء الاصطناعي والأبحاث / AI & research | [Preview](https://murtaza-omr.github.io/ai-insider-news/) | [Repo](https://github.com/Murtaza-omr/ai-insider-news) |
+| **DEV INDUSTRY** | صناعة التقنية والشركات والوظائف / Tech industry, companies & jobs | [Preview](https://murtaza-omr.github.io/dev-industry-news/) | [Repo](https://github.com/Murtaza-omr/dev-industry-news) |
+| **TECH RADAR** | مجتمع المطورين والمطورون العراقيون / Developer community & Iraqi developers | [Preview](https://murtaza-omr.github.io/tech-radar-news/) | [Repo](https://github.com/Murtaza-omr/tech-radar-news) |
+
+الملف المهني والصحفي | Professional profile & press kit: [Profile](https://murtaza-omr.github.io/tech-radar-news/#profile) · [Press Kit](https://murtaza-omr.github.io/tech-radar-news/#press-kit) · [PDF](https://murtaza-omr.github.io/tech-radar-news/assets/murtaza-press-kit.pdf)
 
 ## 🔴 صابونة AI | Sabouna AI
 
