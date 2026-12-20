@@ -100,6 +100,7 @@ Cybersecurity · Python Programming · Drone Engineering · AI Engineering · Co
 | [📶 Wi-Fi Coverage & Channel Planner](https://murtaza-omr.github.io/wifi-coverage-channel-planner/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/wifi-coverage-channel-planner?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/wifi-coverage-channel-planner) |
 | [📡 Attack Surface & Certificate Radar](https://murtaza-omr.github.io/attack-surface-cert-radar/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/attack-surface-cert-radar?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/attack-surface-cert-radar) |
 | [🚁 Drone FPV PID Tuning Lab](https://murtaza-omr.github.io/drone-fpv-pid-tuning-lab/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/drone-fpv-pid-tuning-lab?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/drone-fpv-pid-tuning-lab) |
+| [⚖️ Drone Payload & CG Balance Lab](https://murtaza-omr.github.io/drone-payload-cg-balance-lab/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/drone-payload-cg-balance-lab?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/drone-payload-cg-balance-lab) |
 | [⚡ Zeus Sideloading Guide — دليل Zeus](https://murtaza-omr.github.io/zeus-sideloading-guide/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/zeus-sideloading-guide?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/zeus-sideloading-guide) |
 | [📷 Camera Radar](https://murtaza-omr.github.io/camera-radar/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/camera-radar?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/camera-radar) |
 | [🔴 Sabouna AI — صابونة](https://sabouna-ai-production.up.railway.app) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/Soap-ai?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/Soap-ai) |
@@ -714,6 +715,17 @@ Real XYZ/CSV point cloud: density and spacing, DTM/DSM/CHM grids, volume above t
 Analyze a Betaflight Blackbox CSV locally: step response and overshoot, gyro-noise FFT, motor saturation, and transparent-rule PID recommendations with ready CLI and Sabouna AI assistant.
 
 🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/drone-fpv-pid-tuning-lab/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/drone-fpv-pid-tuning-lab)
+
+</td>
+<td width="50%" valign="top">
+
+#### ⚖️ مختبر حمولة المسيّرة واتزان مركز الثقل
+#### Drone Payload & CG Balance Lab
+
+من كتل مكوناتك ومواضعها الحقيقية: مركز الثقل، أحمال المحركات الأربعة، عزم القصور، هامش الحمولة، وحلّال موازنة بإزاحة البطارية مع مساعد صابونة AI.
+From your real component masses and positions: center of gravity, quad motor loads, inertia, payload margin, and a battery-shift balance solver with Sabouna AI assistant.
+
+🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/drone-payload-cg-balance-lab/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/drone-payload-cg-balance-lab)
 
 </td>
 </tr>
