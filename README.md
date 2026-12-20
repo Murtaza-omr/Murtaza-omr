@@ -102,6 +102,7 @@ Cybersecurity · Python Programming · Drone Engineering · AI Engineering · Co
 | [🚁 Drone FPV PID Tuning Lab](https://murtaza-omr.github.io/drone-fpv-pid-tuning-lab/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/drone-fpv-pid-tuning-lab?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/drone-fpv-pid-tuning-lab) |
 | [⚖️ Drone Payload & CG Balance Lab](https://murtaza-omr.github.io/drone-payload-cg-balance-lab/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/drone-payload-cg-balance-lab?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/drone-payload-cg-balance-lab) |
 | [🔎 RAG Retrieval Quality Lab](https://murtaza-omr.github.io/rag-retrieval-quality-lab/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/rag-retrieval-quality-lab?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/rag-retrieval-quality-lab) |
+| [💽 SMART & NVMe Drive Health Studio](https://murtaza-omr.github.io/smart-drive-health-studio/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/smart-drive-health-studio?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/smart-drive-health-studio) |
 | [⚡ Zeus Sideloading Guide — دليل Zeus](https://murtaza-omr.github.io/zeus-sideloading-guide/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/zeus-sideloading-guide?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/zeus-sideloading-guide) |
 | [📷 Camera Radar](https://murtaza-omr.github.io/camera-radar/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/camera-radar?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/camera-radar) |
 | [🔴 Sabouna AI — صابونة](https://sabouna-ai-production.up.railway.app) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/Soap-ai?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/Soap-ai) |
@@ -866,6 +867,22 @@ Banker's safety algorithm step by step on your matrices, true deadlock detection
 
 🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/deadlock-bankers-lab/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/deadlock-bankers-lab)
 
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+#### 💽 استوديو صحة أقراص SMART وNVMe
+#### SMART & NVMe Drive Health Studio
+
+الصق مخرجات smartctl الحقيقية لقرص HDD/SSD/NVMe فيحسب المتصفح محلياً درجة صحة من 100 بخصومات معلنة، مع تنبيهات قطاعات وتآكل وحرارة ومقارنة أقراص ولقطات تاريخية.
+Paste real smartctl output for an HDD/SSD/NVMe drive and the browser locally computes a health score out of 100 with disclosed deductions, sector/wear/temperature alerts, drive comparison and historical snapshots.
+
+🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/smart-drive-health-studio/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/smart-drive-health-studio)
+
+</td>
+<td width="50%" valign="top">
 </td>
 </tr>
 </table>
