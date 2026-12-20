@@ -97,6 +97,7 @@ Cybersecurity · Python Programming · Drone Engineering · AI Engineering · Co
 | [⚡ Python Performance Profiler Studio](https://murtaza-omr.github.io/python-performance-profiler-studio/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/python-performance-profiler-studio?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/python-performance-profiler-studio) |
 | [⚖️ AI Fairness & Bias Audit Lab](https://murtaza-omr.github.io/ai-fairness-bias-audit-lab/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/ai-fairness-bias-audit-lab?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/ai-fairness-bias-audit-lab) |
 | [📶 Wi-Fi Coverage & Channel Planner](https://murtaza-omr.github.io/wifi-coverage-channel-planner/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/wifi-coverage-channel-planner?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/wifi-coverage-channel-planner) |
+| [📡 Attack Surface & Certificate Radar](https://murtaza-omr.github.io/attack-surface-cert-radar/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/attack-surface-cert-radar?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/attack-surface-cert-radar) |
 | [🚁 Drone FPV PID Tuning Lab](https://murtaza-omr.github.io/drone-fpv-pid-tuning-lab/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/drone-fpv-pid-tuning-lab?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/drone-fpv-pid-tuning-lab) |
 | [⚡ Zeus Sideloading Guide — دليل Zeus](https://murtaza-omr.github.io/zeus-sideloading-guide/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/zeus-sideloading-guide?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/zeus-sideloading-guide) |
 | [📷 Camera Radar](https://murtaza-omr.github.io/camera-radar/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/camera-radar?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/camera-radar) |
@@ -230,6 +231,15 @@ Audit JWTs fully locally: real-rule auditing (alg=none, kid injection, jku/x5u, 
 
 </td>
 <td width="50%" valign="top">
+
+#### 📡 رادار سطح الهجوم والشهادات
+#### Attack Surface & Certificate Radar
+
+اكتشف النطاقات الفرعية الحقيقية لنطاقك من الشهادات غير المنتهية في سجلات شفافية الشهادات، افحصها حياً في DNS، واكشف المضيفين المعلّقين بخطر استيلاء وحسّاسي الاسم والشهادات القريبة من الانتهاء — بلوحة تحكم حية ومساعد صابونة AI، دفاعي وقراءة فقط.
+Discover your domain's real subdomains from non-expired certificates in Certificate Transparency logs, check them live in DNS, and flag dangling takeover-risk hosts, sensitive names and soon-expiring certificates — with a live dashboard and Sabouna AI assistant, defensive and read-only.
+
+🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/attack-surface-cert-radar/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/attack-surface-cert-radar)
+
 </td>
 </tr>
 <tr>
