@@ -96,6 +96,7 @@ Cybersecurity · Python Programming · Drone Engineering · AI Engineering · Co
 | [🔒 Deadlock & Banker's Algorithm Lab](https://murtaza-omr.github.io/deadlock-bankers-lab/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/deadlock-bankers-lab?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/deadlock-bankers-lab) |
 | [⚡ Python Performance Profiler Studio](https://murtaza-omr.github.io/python-performance-profiler-studio/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/python-performance-profiler-studio?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/python-performance-profiler-studio) |
 | [⚖️ AI Fairness & Bias Audit Lab](https://murtaza-omr.github.io/ai-fairness-bias-audit-lab/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/ai-fairness-bias-audit-lab?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/ai-fairness-bias-audit-lab) |
+| [📶 Wi-Fi Coverage & Channel Planner](https://murtaza-omr.github.io/wifi-coverage-channel-planner/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/wifi-coverage-channel-planner?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/wifi-coverage-channel-planner) |
 | [🚁 Drone FPV PID Tuning Lab](https://murtaza-omr.github.io/drone-fpv-pid-tuning-lab/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/drone-fpv-pid-tuning-lab?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/drone-fpv-pid-tuning-lab) |
 | [⚡ Zeus Sideloading Guide — دليل Zeus](https://murtaza-omr.github.io/zeus-sideloading-guide/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/zeus-sideloading-guide?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/zeus-sideloading-guide) |
 | [📷 Camera Radar](https://murtaza-omr.github.io/camera-radar/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/camera-radar?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/camera-radar) |
@@ -229,6 +230,19 @@ Audit JWTs fully locally: real-rule auditing (alg=none, kid injection, jku/x5u, 
 
 </td>
 <td width="50%" valign="top">
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+#### 📶 مخطّط تغطية الواي فاي والقنوات
+#### Wi-Fi Coverage & Channel Planner
+
+خريطة حرارة واي فاي حقيقية بفيزياء انتشار الإشارة وجدرانك التي ترسمها بموادها، لوحة تحكم حية بالتغطية والمناطق الميتة، وتحليل تداخل قنوات الجيران لتوصية بأهدأ قناة مع تحذير DFS، ومساعد صابونة AI.
+A real Wi-Fi heatmap from signal-propagation physics and your own drawn walls with materials, a live coverage/dead-zone dashboard, and neighbor channel-interference analysis recommending the quietest channel with DFS warnings, plus a Sabouna AI assistant.
+
+🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/wifi-coverage-channel-planner/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/wifi-coverage-channel-planner)
+
 </td>
 </tr>
 </table>
