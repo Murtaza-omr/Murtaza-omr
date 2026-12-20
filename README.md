@@ -94,6 +94,7 @@ Cybersecurity · Python Programming · Drone Engineering · AI Engineering · Co
 | [🧬 AI Genetic Optimization Lab](https://murtaza-omr.github.io/ai-genetic-optimization-lab/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/ai-genetic-optimization-lab?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/ai-genetic-optimization-lab) |
 | [🔑 JWT Security & Session Audit Studio](https://murtaza-omr.github.io/jwt-security-audit-studio/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/jwt-security-audit-studio?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/jwt-security-audit-studio) |
 | [🔒 Deadlock & Banker's Algorithm Lab](https://murtaza-omr.github.io/deadlock-bankers-lab/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/deadlock-bankers-lab?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/deadlock-bankers-lab) |
+| [⚡ Python Performance Profiler Studio](https://murtaza-omr.github.io/python-performance-profiler-studio/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/python-performance-profiler-studio?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/python-performance-profiler-studio) |
 | [⚡ Zeus Sideloading Guide — دليل Zeus](https://murtaza-omr.github.io/zeus-sideloading-guide/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/zeus-sideloading-guide?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/zeus-sideloading-guide) |
 | [📷 Camera Radar](https://murtaza-omr.github.io/camera-radar/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/camera-radar?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/camera-radar) |
 | [🔴 Sabouna AI — صابونة](https://sabouna-ai-production.up.railway.app) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/Soap-ai?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/Soap-ai) |
@@ -346,6 +347,19 @@ RFC 7946 GeoJSON validation, real spherical area/length, geometry map, Douglas�
 Test CSS selectors on real HTML and extract clean tables: selector-robustness scoring, completeness and duplicates, a robots.txt checker, a pagination planner, and BeautifulSoup/Scrapy/stdlib code generation with a real Python CLI, live dashboard and Sabouna AI assistant.
 
 🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/python-web-scraping-studio/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/python-web-scraping-studio)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+#### ⚡ استوديو أداء بايثون والبروفايلر
+#### Python Performance Profiler Studio
+
+حلّل مخرجات cProfile الحقيقية: نقاط ساخنة ذاتي مقابل تراكمي، درجة صحة أداء بخصومات معلنة، توزيع وقت كودك مقابل المكتبة، مقارنة قبل/بعد لكشف أي تراجع، وCLI بايثون حقيقي بالمكتبة القياسية — بلوحة تحكم حية ومساعد صابونة AI وتحليل محلي كامل.
+Analyze real cProfile output: self vs cumulative hotspots, a transparent performance health score, your-code vs stdlib time share, before/after regression compare, and a real stdlib Python CLI — with a live dashboard, Sabouna AI assistant, and fully local analysis.
+
+🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/python-performance-profiler-studio/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/python-performance-profiler-studio)
 
 </td>
 </tr>
