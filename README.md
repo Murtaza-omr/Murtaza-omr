@@ -92,6 +92,7 @@ Cybersecurity · Python Programming · Drone Engineering · AI Engineering · Co
 | [🚁 Drone Terrain Route & Clearance Planner](https://murtaza-omr.github.io/drone-terrain-route-planner/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/drone-terrain-route-planner?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/drone-terrain-route-planner) |
 | [📡 Drone LiDAR Point Cloud Studio](https://murtaza-omr.github.io/drone-lidar-pointcloud-studio/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/drone-lidar-pointcloud-studio?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/drone-lidar-pointcloud-studio) |
 | [🧬 AI Genetic Optimization Lab](https://murtaza-omr.github.io/ai-genetic-optimization-lab/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/ai-genetic-optimization-lab?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/ai-genetic-optimization-lab) |
+| [🔑 JWT Security & Session Audit Studio](https://murtaza-omr.github.io/jwt-security-audit-studio/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/jwt-security-audit-studio?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/jwt-security-audit-studio) |
 | [🔒 Deadlock & Banker's Algorithm Lab](https://murtaza-omr.github.io/deadlock-bankers-lab/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/deadlock-bankers-lab?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/deadlock-bankers-lab) |
 | [⚡ Zeus Sideloading Guide — دليل Zeus](https://murtaza-omr.github.io/zeus-sideloading-guide/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/zeus-sideloading-guide?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/zeus-sideloading-guide) |
 | [📷 Camera Radar](https://murtaza-omr.github.io/camera-radar/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/camera-radar?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/camera-radar) |
@@ -211,7 +212,24 @@ Analyze your CycloneDX/SPDX software bill of materials: live OSV.dev vulnerabili
 
 </td>
 </tr>
+
+<tr>
+<td width="50%" valign="top">
+
+#### 🔑 استوديو تدقيق JWT وأمان الجلسات
+#### JWT Security & Session Audit Studio
+
+دقّق توكنات JWT محلياً بالكامل: فكّ وتدقيق بقواعد حقيقية (alg=none وحقن kid وjku/x5u ومفاتيح مضمّنة وبيانات حساسة) ودرجة بخصومات معلنة وسقف عند الحرجة، تحقق توقيع فعلي HS/RS/ES، وفحص قاموس أسرار ضعيفة — التوكن لا يغادر جهازك أبداً، بلوحة تحكم حية ومساعد صابونة AI.
+Audit JWTs fully locally: real-rule auditing (alg=none, kid injection, jku/x5u, embedded keys, sensitive claims) with a transparent deduction score capped on critical findings, real HS/RS/ES signature verification, and a weak-secret dictionary test — the token never leaves your device, with a live dashboard and Sabouna AI assistant.
+
+🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/jwt-security-audit-studio/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/jwt-security-audit-studio)
+
+</td>
+<td width="50%" valign="top">
+</td>
+</tr>
 </table>
+
 
 ### 🐍 برمجة بايثون | Python Programming
 
