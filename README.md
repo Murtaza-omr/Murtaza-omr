@@ -95,6 +95,7 @@ Cybersecurity · Python Programming · Drone Engineering · AI Engineering · Co
 | [🔑 JWT Security & Session Audit Studio](https://murtaza-omr.github.io/jwt-security-audit-studio/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/jwt-security-audit-studio?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/jwt-security-audit-studio) |
 | [🔒 Deadlock & Banker's Algorithm Lab](https://murtaza-omr.github.io/deadlock-bankers-lab/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/deadlock-bankers-lab?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/deadlock-bankers-lab) |
 | [⚡ Python Performance Profiler Studio](https://murtaza-omr.github.io/python-performance-profiler-studio/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/python-performance-profiler-studio?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/python-performance-profiler-studio) |
+| [⚖️ AI Fairness & Bias Audit Lab](https://murtaza-omr.github.io/ai-fairness-bias-audit-lab/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/ai-fairness-bias-audit-lab?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/ai-fairness-bias-audit-lab) |
 | [🚁 Drone FPV PID Tuning Lab](https://murtaza-omr.github.io/drone-fpv-pid-tuning-lab/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/drone-fpv-pid-tuning-lab?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/drone-fpv-pid-tuning-lab) |
 | [⚡ Zeus Sideloading Guide — دليل Zeus](https://murtaza-omr.github.io/zeus-sideloading-guide/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/zeus-sideloading-guide?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/zeus-sideloading-guide) |
 | [📷 Camera Radar](https://murtaza-omr.github.io/camera-radar/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/camera-radar?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/camera-radar) |
@@ -525,6 +526,18 @@ Four real clustering algorithms on your CSV: K-Means++, DBSCAN, hierarchical and
 A real seeded genetic algorithm on your data: knapsack, travelling salesman, Rastrigin/Ackley/Rosenbrock/Sphere benchmarks and N-Queens — live dashboard with diversity, stagnation and evaluations, live best-solution drawing, five-seed comparison and Sabouna AI assistant.
 
 🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/ai-genetic-optimization-lab/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/ai-genetic-optimization-lab)
+
+
+<tr>
+<td width="50%" valign="top">
+
+#### ⚖️ مختبر عدالة نماذج الذكاء الاصطناعي وكشف التحيّز
+#### AI Fairness & Bias Audit Lab
+
+تدقيق تحيّز حقيقي على بياناتك محلياً: تكافؤ ديموغرافي، تكافؤ فرص، قاعدة 80٪ (EEOC)، معايرة ECE، فترات ثقة Bootstrap، ومعالجة محسوبة بعتبات مساوية وأوزان إعادة ترجيح — لوحة تحكم حية ومساعد صابونة AI.
+A real bias audit on your own data, fully local: demographic parity, equal opportunity, the EEOC 80% rule, ECE calibration, bootstrap confidence intervals, and computed mitigation with equalizing thresholds and reweighing weights — live dashboard and Sabouna AI assistant.
+
+🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/ai-fairness-bias-audit-lab/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/ai-fairness-bias-audit-lab)
 
 </td>
 </tr>
