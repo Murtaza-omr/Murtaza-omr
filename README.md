@@ -101,6 +101,7 @@ Cybersecurity · Python Programming · Drone Engineering · AI Engineering · Co
 | [📡 Attack Surface & Certificate Radar](https://murtaza-omr.github.io/attack-surface-cert-radar/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/attack-surface-cert-radar?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/attack-surface-cert-radar) |
 | [🚁 Drone FPV PID Tuning Lab](https://murtaza-omr.github.io/drone-fpv-pid-tuning-lab/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/drone-fpv-pid-tuning-lab?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/drone-fpv-pid-tuning-lab) |
 | [⚖️ Drone Payload & CG Balance Lab](https://murtaza-omr.github.io/drone-payload-cg-balance-lab/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/drone-payload-cg-balance-lab?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/drone-payload-cg-balance-lab) |
+| [🔎 RAG Retrieval Quality Lab](https://murtaza-omr.github.io/rag-retrieval-quality-lab/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/rag-retrieval-quality-lab?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/rag-retrieval-quality-lab) |
 | [⚡ Zeus Sideloading Guide — دليل Zeus](https://murtaza-omr.github.io/zeus-sideloading-guide/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/zeus-sideloading-guide?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/zeus-sideloading-guide) |
 | [📷 Camera Radar](https://murtaza-omr.github.io/camera-radar/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/camera-radar?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/camera-radar) |
 | [🔴 Sabouna AI — صابونة](https://sabouna-ai-production.up.railway.app) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/Soap-ai?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/Soap-ai) |
@@ -577,6 +578,19 @@ A real seeded genetic algorithm on your data: knapsack, travelling salesman, Ras
 A real bias audit on your own data, fully local: demographic parity, equal opportunity, the EEOC 80% rule, ECE calibration, bootstrap confidence intervals, and computed mitigation with equalizing thresholds and reweighing weights — live dashboard and Sabouna AI assistant.
 
 🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/ai-fairness-bias-audit-lab/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/ai-fairness-bias-audit-lab)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+#### 🔎 مختبر جودة الاسترجاع الدلالي RAG
+#### RAG Retrieval Quality Lab
+
+خط استرجاع حقيقي على مستنداتك داخل المتصفح: تقطيع Chunking، فهرسة TF-IDF بتطبيع عربي، بحث بجيب التمام، وتقييم Recall@k وMRR ومقارنة أحجام تقطيع بإعادة فهرسة فعلية — لوحة تحكم حية ومساعد صابونة AI.
+A real retrieval pipeline on your own documents in the browser: chunking, TF-IDF indexing with Arabic normalization, cosine search, Recall@k and MRR evaluation, and chunk-size comparison via true re-indexing — live dashboard and Sabouna AI assistant.
+
+🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/rag-retrieval-quality-lab/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/rag-retrieval-quality-lab)
 
 </td>
 </tr>
