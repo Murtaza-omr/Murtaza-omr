@@ -95,6 +95,7 @@ Cybersecurity · Python Programming · Drone Engineering · AI Engineering · Co
 | [🔑 JWT Security & Session Audit Studio](https://murtaza-omr.github.io/jwt-security-audit-studio/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/jwt-security-audit-studio?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/jwt-security-audit-studio) |
 | [🔒 Deadlock & Banker's Algorithm Lab](https://murtaza-omr.github.io/deadlock-bankers-lab/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/deadlock-bankers-lab?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/deadlock-bankers-lab) |
 | [⚡ Python Performance Profiler Studio](https://murtaza-omr.github.io/python-performance-profiler-studio/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/python-performance-profiler-studio?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/python-performance-profiler-studio) |
+| [✅ Python Test Coverage Studio](https://murtaza-omr.github.io/python-test-coverage-studio/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/python-test-coverage-studio?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/python-test-coverage-studio) |
 | [⚖️ AI Fairness & Bias Audit Lab](https://murtaza-omr.github.io/ai-fairness-bias-audit-lab/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/ai-fairness-bias-audit-lab?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/ai-fairness-bias-audit-lab) |
 | [📶 Wi-Fi Coverage & Channel Planner](https://murtaza-omr.github.io/wifi-coverage-channel-planner/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/wifi-coverage-channel-planner?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/wifi-coverage-channel-planner) |
 | [📡 Attack Surface & Certificate Radar](https://murtaza-omr.github.io/attack-surface-cert-radar/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/attack-surface-cert-radar?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/attack-surface-cert-radar) |
@@ -386,6 +387,19 @@ Test CSS selectors on real HTML and extract clean tables: selector-robustness sc
 Analyze real cProfile output: self vs cumulative hotspots, a transparent performance health score, your-code vs stdlib time share, before/after regression compare, and a real stdlib Python CLI — with a live dashboard, Sabouna AI assistant, and fully local analysis.
 
 🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/python-performance-profiler-studio/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/python-performance-profiler-studio)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+#### ✅ استوديو تغطية اختبارات بايثون
+#### Python Test Coverage Studio
+
+حلّل تقرير coverage.py أو Cobertura أو pytest-cov الحقيقي محلياً: تغطية أسطر وفروع مرجّحة، بوابة جودة، أولويات ملفات بالنطاقات الفائتة، مقارنة تقريرين لكشف التراجع، وتوليد CI وخطة اختبارات + CLI بايثون بالمكتبة القياسية — بلوحة تحكم حية ومساعد صابونة AI.
+Analyze a real coverage.py, Cobertura or pytest-cov report locally: weighted line/branch coverage, a quality gate, file priorities with missed ranges, two-report regression comparison, and CI + test-plan generation plus a stdlib Python CLI — with a live dashboard and Sabouna AI assistant.
+
+🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/python-test-coverage-studio/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/python-test-coverage-studio)
 
 </td>
 </tr>
