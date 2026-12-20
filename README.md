@@ -95,6 +95,7 @@ Cybersecurity · Python Programming · Drone Engineering · AI Engineering · Co
 | [🔑 JWT Security & Session Audit Studio](https://murtaza-omr.github.io/jwt-security-audit-studio/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/jwt-security-audit-studio?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/jwt-security-audit-studio) |
 | [🔒 Deadlock & Banker's Algorithm Lab](https://murtaza-omr.github.io/deadlock-bankers-lab/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/deadlock-bankers-lab?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/deadlock-bankers-lab) |
 | [⚡ Python Performance Profiler Studio](https://murtaza-omr.github.io/python-performance-profiler-studio/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/python-performance-profiler-studio?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/python-performance-profiler-studio) |
+| [🚁 Drone FPV PID Tuning Lab](https://murtaza-omr.github.io/drone-fpv-pid-tuning-lab/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/drone-fpv-pid-tuning-lab?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/drone-fpv-pid-tuning-lab) |
 | [⚡ Zeus Sideloading Guide — دليل Zeus](https://murtaza-omr.github.io/zeus-sideloading-guide/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/zeus-sideloading-guide?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/zeus-sideloading-guide) |
 | [📷 Camera Radar](https://murtaza-omr.github.io/camera-radar/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/camera-radar?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/camera-radar) |
 | [🔴 Sabouna AI — صابونة](https://sabouna-ai-production.up.railway.app) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/Soap-ai?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/Soap-ai) |
@@ -649,6 +650,19 @@ Real Copernicus DEM ground elevations along your route: sampled clearance profil
 Real XYZ/CSV point cloud: density and spacing, DTM/DSM/CHM grids, volume above terrain, canopy cover, and checkpoint RMSE accuracy.
 
 🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/drone-lidar-pointcloud-studio/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/drone-lidar-pointcloud-studio)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+#### 🚁 مختبر ضبط PID لمسيّرات FPV
+#### Drone FPV PID Tuning Lab
+
+حلّل سجل Betaflight Blackbox CSV محلياً: استجابة خطوة وتجاوز، طيف ضوضاء FFT، تشبّع محركات، وتوصيات PID بقواعد شفافة مع CLI جاهز ومساعد صابونة AI.
+Analyze a Betaflight Blackbox CSV locally: step response and overshoot, gyro-noise FFT, motor saturation, and transparent-rule PID recommendations with ready CLI and Sabouna AI assistant.
+
+🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/drone-fpv-pid-tuning-lab/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/drone-fpv-pid-tuning-lab)
 
 </td>
 </tr>
