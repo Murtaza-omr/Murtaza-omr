@@ -110,6 +110,7 @@ Cybersecurity · Python Programming · Drone Engineering · AI Engineering · Co
 | [🛡️ Security Headers & CSP Audit Studio](https://murtaza-omr.github.io/security-headers-csp-studio/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/security-headers-csp-studio?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/security-headers-csp-studio) |
 | [🔀 Python ETL Pipeline Studio](https://murtaza-omr.github.io/python-etl-pipeline-studio/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/python-etl-pipeline-studio?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/python-etl-pipeline-studio) |
 | [🛡️ Python Data Validation Studio](https://murtaza-omr.github.io/python-data-validation-studio/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/python-data-validation-studio?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/python-data-validation-studio) |
+| [🔧 Drone Fleet Maintenance & Airworthiness Studio](https://murtaza-omr.github.io/drone-fleet-maintenance-studio/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/drone-fleet-maintenance-studio?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/drone-fleet-maintenance-studio) |
 | [⚡ Zeus Sideloading Guide — دليل Zeus](https://murtaza-omr.github.io/zeus-sideloading-guide/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/zeus-sideloading-guide?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/zeus-sideloading-guide) |
 | [📷 Camera Radar](https://murtaza-omr.github.io/camera-radar/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/camera-radar?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/camera-radar) |
 | [🔴 Sabouna AI — صابونة](https://sabouna-ai-production.up.railway.app) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/Soap-ai?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/Soap-ai) |
@@ -827,6 +828,13 @@ From your real component masses and positions: center of gravity, quad motor loa
 Plan your aerial survey from your real camera sensor: GSD, photo footprint, flight lines, photo count, batteries, motion blur and estimated accuracy with disclosed formulas, plus live dashboard, top-down map, altitude solver and Sabouna AI assistant.
 
 🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/drone-photogrammetry-mission-planner/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/drone-photogrammetry-mission-planner)
+
+#### Drone Fleet Maintenance & Airworthiness Studio
+
+صيانة أسطولك الحقيقية: عمر المحركات والمراوح والبطاريات ومواعيد الفحص، جاهزية وصحة وتوقع صيانة وكلفة وقائمة فحص قبل الطيران، مع لوحة تحكم ومساعد صابونة AI.
+Real fleet maintenance: motor, propeller and battery life plus inspection due dates, readiness, health, service forecast and cost, and a pre-flight checklist — with live dashboard and Sabouna AI assistant.
+
+🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/drone-fleet-maintenance-studio/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/drone-fleet-maintenance-studio)
 
 </td>
 </tr>
