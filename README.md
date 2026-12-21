@@ -105,6 +105,7 @@ Cybersecurity · Python Programming · Drone Engineering · AI Engineering · Co
 | [💽 SMART & NVMe Drive Health Studio](https://murtaza-omr.github.io/smart-drive-health-studio/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/smart-drive-health-studio?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/smart-drive-health-studio) |
 | [🛡️ DNS Security Studio](https://murtaza-omr.github.io/dns-security-studio/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/dns-security-studio?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/dns-security-studio) |
 | [📸 Drone Photogrammetry Mission Planner](https://murtaza-omr.github.io/drone-photogrammetry-mission-planner/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/drone-photogrammetry-mission-planner?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/drone-photogrammetry-mission-planner) |
+| [🎯 AI Recommender System Lab](https://murtaza-omr.github.io/ai-recommender-system-lab/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/ai-recommender-system-lab?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/ai-recommender-system-lab) |
 | [🔀 Python ETL Pipeline Studio](https://murtaza-omr.github.io/python-etl-pipeline-studio/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/python-etl-pipeline-studio?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/python-etl-pipeline-studio) |
 | [⚡ Zeus Sideloading Guide — دليل Zeus](https://murtaza-omr.github.io/zeus-sideloading-guide/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/zeus-sideloading-guide?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/zeus-sideloading-guide) |
 | [📷 Camera Radar](https://murtaza-omr.github.io/camera-radar/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/camera-radar?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/camera-radar) |
@@ -623,6 +624,17 @@ A real bias audit on your own data, fully local: demographic parity, equal oppor
 A real retrieval pipeline on your own documents in the browser: chunking, TF-IDF indexing with Arabic normalization, cosine search, Recall@k and MRR evaluation, and chunk-size comparison via true re-indexing — live dashboard and Sabouna AI assistant.
 
 🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/rag-retrieval-quality-lab/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/rag-retrieval-quality-lab)
+
+<tr>
+<td width="50%" valign="top">
+
+#### 🎯 مختبر أنظمة التوصية الذكية
+#### AI Recommender System Lab
+
+نماذج توصية حقيقية بالمتصفح مثل Netflix وSpotify: تحليل مصفوفات SGD وتصفية تعاونية بجيب تمام معدّل وشعبية ومتوسط عام، تقييم صادق 80/20 بـRMSE وMAE وPrecision@5 على بيانات محتجزة، بياناتك CSV محلياً، بداية باردة صريحة ولوحة تحكم حية ومساعد صابونة AI.
+Real in-browser recommender models like Netflix and Spotify: SGD matrix factorization, adjusted-cosine item-item CF, popularity and global-mean baselines, honest 80/20 evaluation with RMSE, MAE and Precision@5 on held-out data, your own local CSV, explicit cold start, a live dashboard and Sabouna AI assistant.
+
+🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/ai-recommender-system-lab/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/ai-recommender-system-lab)
 
 </td>
 </tr>
