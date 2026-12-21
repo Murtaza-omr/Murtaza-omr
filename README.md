@@ -109,6 +109,7 @@ Cybersecurity · Python Programming · Drone Engineering · AI Engineering · Co
 | [🖥️ Display Bandwidth & Cable Lab](https://murtaza-omr.github.io/display-bandwidth-cable-lab/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/display-bandwidth-cable-lab?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/display-bandwidth-cable-lab) |
 | [🛡️ Security Headers & CSP Audit Studio](https://murtaza-omr.github.io/security-headers-csp-studio/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/security-headers-csp-studio?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/security-headers-csp-studio) |
 | [🔀 Python ETL Pipeline Studio](https://murtaza-omr.github.io/python-etl-pipeline-studio/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/python-etl-pipeline-studio?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/python-etl-pipeline-studio) |
+| [🛡️ Python Data Validation Studio](https://murtaza-omr.github.io/python-data-validation-studio/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/python-data-validation-studio?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/python-data-validation-studio) |
 | [⚡ Zeus Sideloading Guide — دليل Zeus](https://murtaza-omr.github.io/zeus-sideloading-guide/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/zeus-sideloading-guide?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/zeus-sideloading-guide) |
 | [📷 Camera Radar](https://murtaza-omr.github.io/camera-radar/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/camera-radar?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/camera-radar) |
 | [🔴 Sabouna AI — صابونة](https://sabouna-ai-production.up.railway.app) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/Soap-ai?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/Soap-ai) |
@@ -450,6 +451,19 @@ Analyze a real coverage.py, Cobertura or pytest-cov report locally: weighted lin
 Build a real data pipeline on CSV/JSON: filter, derive, cast, fill, dedupe, sort, join two sources, group-by and select columns, with per-step stats, a live dashboard and data-quality panel, then export the result and generate runnable Python code plus a stdlib CLI and Sabouna AI assistant.
 
 🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/python-etl-pipeline-studio/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/python-etl-pipeline-studio)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+#### 🛡️ استوديو التحقق من البيانات ببايثون
+#### Python Data Validation Studio
+
+تحقق حقيقي من سجلات JSON ضد مخطط تعرّفه (أنواع/إلزامي/حدود/أنماط/قيم مسموحة/تفرّد) مع استنتاج مخطط تلقائي ولوحة تحكم 8 مؤشرات، ثم ولّد نموذج Pydantic v2 وJSON Schema وكود Dataclass + CLI بالمكتبة القياسية ومساعد صابونة AI.
+Validate real JSON records against a schema you define (types/required/limits/patterns/allowed values/uniqueness) with automatic schema inference and an 8-indicator dashboard, then generate a Pydantic v2 model, JSON Schema and dataclass code plus a stdlib CLI and Sabouna AI assistant.
+
+🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/python-data-validation-studio/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/python-data-validation-studio)
 
 </td>
 </tr>
