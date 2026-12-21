@@ -106,6 +106,7 @@ Cybersecurity · Python Programming · Drone Engineering · AI Engineering · Co
 | [🛡️ DNS Security Studio](https://murtaza-omr.github.io/dns-security-studio/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/dns-security-studio?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/dns-security-studio) |
 | [📸 Drone Photogrammetry Mission Planner](https://murtaza-omr.github.io/drone-photogrammetry-mission-planner/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/drone-photogrammetry-mission-planner?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/drone-photogrammetry-mission-planner) |
 | [🎯 AI Recommender System Lab](https://murtaza-omr.github.io/ai-recommender-system-lab/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/ai-recommender-system-lab?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/ai-recommender-system-lab) |
+| [🖥️ Display Bandwidth & Cable Lab](https://murtaza-omr.github.io/display-bandwidth-cable-lab/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/display-bandwidth-cable-lab?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/display-bandwidth-cable-lab) |
 | [🔀 Python ETL Pipeline Studio](https://murtaza-omr.github.io/python-etl-pipeline-studio/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/python-etl-pipeline-studio?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/python-etl-pipeline-studio) |
 | [⚡ Zeus Sideloading Guide — دليل Zeus](https://murtaza-omr.github.io/zeus-sideloading-guide/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/zeus-sideloading-guide?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/zeus-sideloading-guide) |
 | [📷 Camera Radar](https://murtaza-omr.github.io/camera-radar/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/camera-radar?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/camera-radar) |
@@ -940,6 +941,15 @@ Paste real smartctl output for an HDD/SSD/NVMe drive and the browser locally com
 
 </td>
 <td width="50%" valign="top">
+
+#### 🖥️ مختبر عرض النطاق للشاشات والكابلات
+#### Display Bandwidth & Cable Lab
+
+هل يشيل كابلك دقتك ومعدل تحديثك فعلاً؟ حساب حقيقي لعرض نطاق الشاشة (دقة×تحديث×إطفاء×بت/بكسل مع Chroma وDSC) مقابل السعة القابلة للاستخدام لكل HDMI وDisplayPort بعد ترميز الخط، بلوحة تحكم حية وحكم صريح ومساعد صابونة AI.
+Can your cable really carry your resolution and refresh rate? Real display-bandwidth calculation (resolution×refresh×blanking×bits-per-pixel with chroma and DSC) against every HDMI and DisplayPort interface's usable capacity after line encoding, with a live dashboard, explicit verdict and Sabouna AI assistant.
+
+🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/display-bandwidth-cable-lab/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/display-bandwidth-cable-lab)
+
 </td>
 </tr>
 </table>
