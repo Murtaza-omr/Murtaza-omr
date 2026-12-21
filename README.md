@@ -104,6 +104,7 @@ Cybersecurity · Python Programming · Drone Engineering · AI Engineering · Co
 | [🔎 RAG Retrieval Quality Lab](https://murtaza-omr.github.io/rag-retrieval-quality-lab/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/rag-retrieval-quality-lab?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/rag-retrieval-quality-lab) |
 | [💽 SMART & NVMe Drive Health Studio](https://murtaza-omr.github.io/smart-drive-health-studio/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/smart-drive-health-studio?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/smart-drive-health-studio) |
 | [🛡️ DNS Security Studio](https://murtaza-omr.github.io/dns-security-studio/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/dns-security-studio?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/dns-security-studio) |
+| [📸 Drone Photogrammetry Mission Planner](https://murtaza-omr.github.io/drone-photogrammetry-mission-planner/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/drone-photogrammetry-mission-planner?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/drone-photogrammetry-mission-planner) |
 | [🔀 Python ETL Pipeline Studio](https://murtaza-omr.github.io/python-etl-pipeline-studio/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/python-etl-pipeline-studio?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/python-etl-pipeline-studio) |
 | [⚡ Zeus Sideloading Guide — دليل Zeus](https://murtaza-omr.github.io/zeus-sideloading-guide/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/zeus-sideloading-guide?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/zeus-sideloading-guide) |
 | [📷 Camera Radar](https://murtaza-omr.github.io/camera-radar/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/camera-radar?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/camera-radar) |
@@ -771,6 +772,20 @@ Analyze a Betaflight Blackbox CSV locally: step response and overshoot, gyro-noi
 From your real component masses and positions: center of gravity, quad motor loads, inertia, payload margin, and a battery-shift balance solver with Sabouna AI assistant.
 
 🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/drone-payload-cg-balance-lab/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/drone-payload-cg-balance-lab)
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+#### 📸 مخطّط مهمات التصوير المساحي بالمسيّرات
+#### Drone Photogrammetry Mission Planner
+
+خطّط مسحك الجوي من حساس كاميرتك الحقيقي: GSD وبصمة صورة وخطوط طيران وعدد صور وبطاريات وضبابية حركة ودقة تقديرية بمعادلات معلنة، مع لوحة تحكم وخريطة علوية وحلّال ارتفاع ومساعد صابونة AI.
+Plan your aerial survey from your real camera sensor: GSD, photo footprint, flight lines, photo count, batteries, motion blur and estimated accuracy with disclosed formulas, plus live dashboard, top-down map, altitude solver and Sabouna AI assistant.
+
+🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/drone-photogrammetry-mission-planner/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/drone-photogrammetry-mission-planner)
 
 </td>
 </tr>
