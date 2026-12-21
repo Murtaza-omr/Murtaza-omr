@@ -112,6 +112,7 @@ Cybersecurity · Python Programming · Drone Engineering · AI Engineering · Co
 | [🛡️ Python Data Validation Studio](https://murtaza-omr.github.io/python-data-validation-studio/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/python-data-validation-studio?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/python-data-validation-studio) |
 | [🚨 AI Anomaly Detection Lab](https://murtaza-omr.github.io/ai-anomaly-detection-lab/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/ai-anomaly-detection-lab?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/ai-anomaly-detection-lab) |
 | [🔧 Drone Fleet Maintenance & Airworthiness Studio](https://murtaza-omr.github.io/drone-fleet-maintenance-studio/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/drone-fleet-maintenance-studio?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/drone-fleet-maintenance-studio) |
+| [💾 Disk Scheduling & Seek Lab](https://murtaza-omr.github.io/disk-scheduling-seek-lab/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/disk-scheduling-seek-lab?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/disk-scheduling-seek-lab) |
 | [⚡ Zeus Sideloading Guide — دليل Zeus](https://murtaza-omr.github.io/zeus-sideloading-guide/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/zeus-sideloading-guide?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/zeus-sideloading-guide) |
 | [📷 Camera Radar](https://murtaza-omr.github.io/camera-radar/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/camera-radar?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/camera-radar) |
 | [🔴 Sabouna AI — صابونة](https://sabouna-ai-production.up.railway.app) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/Soap-ai?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/Soap-ai) |
@@ -1000,6 +1001,19 @@ Paste real smartctl output for an HDD/SSD/NVMe drive and the browser locally com
 Can your cable really carry your resolution and refresh rate? Real display-bandwidth calculation (resolution×refresh×blanking×bits-per-pixel with chroma and DSC) against every HDMI and DisplayPort interface's usable capacity after line encoding, with a live dashboard, explicit verdict and Sabouna AI assistant.
 
 🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/display-bandwidth-cable-lab/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/display-bandwidth-cable-lab)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+#### 💾 مختبر جدولة قرص التخزين وحركة رأس القراءة
+#### Disk Scheduling & Seek Lab
+
+جدولة قرص حقيقية مثل مختبرات أنظمة تشغيل الجامعات الأمريكية: ست خوارزميات FCFS/SSTF/SCAN/C-SCAN/LOOK/C-LOOK على طابور طلباتك، لوحة تحكم 8 مؤشرات ومسار رأس متحرك وكفاءة مقابل الأمثل النظري الدقيق ومساعد صابونة AI.
+Real disk scheduling like US university OS labs: six algorithms FCFS/SSTF/SCAN/C-SCAN/LOOK/C-LOOK on your own request queue, an 8-indicator dashboard, animated head path, efficiency vs the exact theoretical optimum, and the Sabouna AI assistant.
+
+🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/disk-scheduling-seek-lab/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/disk-scheduling-seek-lab)
 
 </td>
 </tr>
