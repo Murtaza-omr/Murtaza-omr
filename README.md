@@ -104,6 +104,7 @@ Cybersecurity · Python Programming · Drone Engineering · AI Engineering · Co
 | [🔎 RAG Retrieval Quality Lab](https://murtaza-omr.github.io/rag-retrieval-quality-lab/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/rag-retrieval-quality-lab?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/rag-retrieval-quality-lab) |
 | [💽 SMART & NVMe Drive Health Studio](https://murtaza-omr.github.io/smart-drive-health-studio/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/smart-drive-health-studio?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/smart-drive-health-studio) |
 | [🛡️ DNS Security Studio](https://murtaza-omr.github.io/dns-security-studio/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/dns-security-studio?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/dns-security-studio) |
+| [🔀 Python ETL Pipeline Studio](https://murtaza-omr.github.io/python-etl-pipeline-studio/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/python-etl-pipeline-studio?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/python-etl-pipeline-studio) |
 | [⚡ Zeus Sideloading Guide — دليل Zeus](https://murtaza-omr.github.io/zeus-sideloading-guide/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/zeus-sideloading-guide?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/zeus-sideloading-guide) |
 | [📷 Camera Radar](https://murtaza-omr.github.io/camera-radar/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/camera-radar?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/camera-radar) |
 | [🔴 Sabouna AI — صابونة](https://sabouna-ai-production.up.railway.app) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/Soap-ai?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/Soap-ai) |
@@ -419,6 +420,19 @@ Analyze real cProfile output: self vs cumulative hotspots, a transparent perform
 Analyze a real coverage.py, Cobertura or pytest-cov report locally: weighted line/branch coverage, a quality gate, file priorities with missed ranges, two-report regression comparison, and CI + test-plan generation plus a stdlib Python CLI — with a live dashboard and Sabouna AI assistant.
 
 🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/python-test-coverage-studio/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/python-test-coverage-studio)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+#### 🔀 استوديو خطوط بيانات ETL ببايثون
+#### Python ETL Pipeline Studio
+
+ابنِ خط بيانات حقيقياً على CSV/JSON: فلترة واشتقاق وتحويل نوع وملء مفقود وإزالة تكرار وفرز وربط مصدرين وتجميع واختيار أعمدة، بإحصائيات كل خطوة ولوحة تحكم حية وجودة بيانات، ثم صدّر النتيجة وولّد كود بايثون يعمل فعلاً + CLI بالمكتبة القياسية ومساعد صابونة AI.
+Build a real data pipeline on CSV/JSON: filter, derive, cast, fill, dedupe, sort, join two sources, group-by and select columns, with per-step stats, a live dashboard and data-quality panel, then export the result and generate runnable Python code plus a stdlib CLI and Sabouna AI assistant.
+
+🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/python-etl-pipeline-studio/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/python-etl-pipeline-studio)
 
 </td>
 </tr>
