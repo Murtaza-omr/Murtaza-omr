@@ -103,6 +103,7 @@ Cybersecurity · Python Programming · Drone Engineering · AI Engineering · Co
 | [⚖️ Drone Payload & CG Balance Lab](https://murtaza-omr.github.io/drone-payload-cg-balance-lab/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/drone-payload-cg-balance-lab?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/drone-payload-cg-balance-lab) |
 | [🔎 RAG Retrieval Quality Lab](https://murtaza-omr.github.io/rag-retrieval-quality-lab/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/rag-retrieval-quality-lab?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/rag-retrieval-quality-lab) |
 | [💽 SMART & NVMe Drive Health Studio](https://murtaza-omr.github.io/smart-drive-health-studio/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/smart-drive-health-studio?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/smart-drive-health-studio) |
+| [🛡️ DNS Security Studio](https://murtaza-omr.github.io/dns-security-studio/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/dns-security-studio?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/dns-security-studio) |
 | [⚡ Zeus Sideloading Guide — دليل Zeus](https://murtaza-omr.github.io/zeus-sideloading-guide/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/zeus-sideloading-guide?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/zeus-sideloading-guide) |
 | [📷 Camera Radar](https://murtaza-omr.github.io/camera-radar/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/camera-radar?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/camera-radar) |
 | [🔴 Sabouna AI — صابونة](https://sabouna-ai-production.up.railway.app) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/Soap-ai?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/Soap-ai) |
@@ -136,6 +137,21 @@ Real defensive log analyzer in the browser: SSH, Apache/Nginx, JSON/CSV logs rev
 
 🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/security-log-radar/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/security-log-radar)
 
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+#### 🛡️ استوديو أمن DNS الحي
+#### DNS Security Studio
+
+فحص حي حقيقي لأي نطاق عبر DNS-over-HTTPS: DNSSEC وCAA وDANE/TLSA وسجلات HTTPS ومرونة خوادم الأسماء وIPv6، بدرجة محسوبة من 100 ولوحة تحكم حية وكل السجلات ومنشئ CAA ومساعد صابونة AI.
+Real live audit of any domain via DNS-over-HTTPS: DNSSEC, CAA, DANE/TLSA, HTTPS records, nameserver resilience and IPv6, with a computed score /100, live dashboard, every record, a CAA builder and Sabouna AI assistant.
+
+🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/dns-security-studio/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/dns-security-studio)
+
+</td>
+<td width="50%" valign="top">
 </td>
 </tr>
 <tr>
