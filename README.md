@@ -107,6 +107,7 @@ Cybersecurity · Python Programming · Drone Engineering · AI Engineering · Co
 | [📸 Drone Photogrammetry Mission Planner](https://murtaza-omr.github.io/drone-photogrammetry-mission-planner/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/drone-photogrammetry-mission-planner?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/drone-photogrammetry-mission-planner) |
 | [🎯 AI Recommender System Lab](https://murtaza-omr.github.io/ai-recommender-system-lab/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/ai-recommender-system-lab?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/ai-recommender-system-lab) |
 | [🖥️ Display Bandwidth & Cable Lab](https://murtaza-omr.github.io/display-bandwidth-cable-lab/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/display-bandwidth-cable-lab?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/display-bandwidth-cable-lab) |
+| [🛡️ Security Headers & CSP Audit Studio](https://murtaza-omr.github.io/security-headers-csp-studio/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/security-headers-csp-studio?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/security-headers-csp-studio) |
 | [🔀 Python ETL Pipeline Studio](https://murtaza-omr.github.io/python-etl-pipeline-studio/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/python-etl-pipeline-studio?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/python-etl-pipeline-studio) |
 | [⚡ Zeus Sideloading Guide — دليل Zeus](https://murtaza-omr.github.io/zeus-sideloading-guide/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/zeus-sideloading-guide?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/zeus-sideloading-guide) |
 | [📷 Camera Radar](https://murtaza-omr.github.io/camera-radar/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/camera-radar?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/camera-radar) |
@@ -276,6 +277,19 @@ Discover your domain's real subdomains from non-expired certificates in Certific
 A real Wi-Fi heatmap from signal-propagation physics and your own drawn walls with materials, a live coverage/dead-zone dashboard, and neighbor channel-interference analysis recommending the quietest channel with DFS warnings, plus a Sabouna AI assistant.
 
 🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/wifi-coverage-channel-planner/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/wifi-coverage-channel-planner)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+#### 🛡️ استوديو تدقيق ترويسات الأمان وCSP
+#### Security Headers & CSP Audit Studio
+
+دقّق ترويسات موقعك الحقيقية (HSTS وCSP والكوكيز وCORS والعزل) بدرجة شفافة مثل Mozilla Observatory، مستكشف توجيهات CSP وتدقيق كوكيز ومولّد إعدادات تحصين لـ Nginx وApache وExpress وNext.js وCloudflare، تحليل محلي بالكامل ومساعد صابونة AI.
+Audit your site's real headers (HSTS, CSP, cookies, CORS, isolation) with a transparent Mozilla Observatory-style grade, a CSP directive explorer, cookie audit and a hardening config generator for Nginx, Apache, Express, Next.js and Cloudflare — fully local analysis with a Sabouna AI assistant.
+
+🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/security-headers-csp-studio/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/security-headers-csp-studio)
 
 </td>
 </tr>
