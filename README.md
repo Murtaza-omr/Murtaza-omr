@@ -110,6 +110,7 @@ Cybersecurity · Python Programming · Drone Engineering · AI Engineering · Co
 | [🛡️ Security Headers & CSP Audit Studio](https://murtaza-omr.github.io/security-headers-csp-studio/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/security-headers-csp-studio?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/security-headers-csp-studio) |
 | [🔀 Python ETL Pipeline Studio](https://murtaza-omr.github.io/python-etl-pipeline-studio/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/python-etl-pipeline-studio?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/python-etl-pipeline-studio) |
 | [🛡️ Python Data Validation Studio](https://murtaza-omr.github.io/python-data-validation-studio/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/python-data-validation-studio?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/python-data-validation-studio) |
+| [🚨 AI Anomaly Detection Lab](https://murtaza-omr.github.io/ai-anomaly-detection-lab/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/ai-anomaly-detection-lab?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/ai-anomaly-detection-lab) |
 | [🔧 Drone Fleet Maintenance & Airworthiness Studio](https://murtaza-omr.github.io/drone-fleet-maintenance-studio/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/drone-fleet-maintenance-studio?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/drone-fleet-maintenance-studio) |
 | [⚡ Zeus Sideloading Guide — دليل Zeus](https://murtaza-omr.github.io/zeus-sideloading-guide/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/zeus-sideloading-guide?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/zeus-sideloading-guide) |
 | [📷 Camera Radar](https://murtaza-omr.github.io/camera-radar/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/camera-radar?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/camera-radar) |
@@ -665,6 +666,20 @@ A real retrieval pipeline on your own documents in the browser: chunking, TF-IDF
 Real in-browser recommender models like Netflix and Spotify: SGD matrix factorization, adjusted-cosine item-item CF, popularity and global-mean baselines, honest 80/20 evaluation with RMSE, MAE and Precision@5 on held-out data, your own local CSV, explicit cold start, a live dashboard and Sabouna AI assistant.
 
 🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/ai-recommender-system-lab/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/ai-recommender-system-lab)
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+#### 🚨 مختبر كشف الشذوذ بالذكاء الاصطناعي
+#### AI Anomaly Detection Lab
+
+كشف شذوذ حقيقي على بياناتك بالمتصفح مثل منصات مراقبة المصانع والبنوك الأمريكية: Isolation Forest بـ120 شجرة وMahalanobis وkNN وRobust Z وتجميع Ensemble، لوحة تحكم 8 مؤشرات ورسوم حية وتفسير محسوب لكل سجل شاذ وتقييم Precision/Recall/F1/AUC على تسمياتك — بياناتك على جهازك ومساعد صابونة AI.
+Real anomaly detection on your own data in the browser, like US factory and banking monitoring platforms: Isolation Forest with 120 trees, Mahalanobis, kNN, Robust Z and an Ensemble, an 8-indicator dashboard, live charts, a computed explanation per anomaly, and Precision/Recall/F1/AUC on your labels — your data stays on your device, with the Sabouna AI assistant.
+
+🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/ai-anomaly-detection-lab/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/ai-anomaly-detection-lab)
 
 </td>
 </tr>
