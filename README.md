@@ -119,6 +119,7 @@ Cybersecurity · Python Programming · Drone Engineering · AI Engineering · Co
 | [🧪 LLM Prompt Evaluation Lab](https://murtaza-omr.github.io/llm-prompt-evaluation-lab/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/llm-prompt-evaluation-lab?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/llm-prompt-evaluation-lab) |
 | [🔢 IEEE 754 Floating Point & Binary Lab](https://murtaza-omr.github.io/ieee754-floating-point-lab/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/ieee754-floating-point-lab?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/ieee754-floating-point-lab) |
 | [🔐 File Integrity & Hash Studio](https://murtaza-omr.github.io/file-integrity-hash-studio/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/file-integrity-hash-studio?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/file-integrity-hash-studio) |
+| [🗄️ Python SQLite Query Studio](https://murtaza-omr.github.io/python-sqlite-query-studio/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/python-sqlite-query-studio?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/python-sqlite-query-studio) |
 | [⚡ Zeus Sideloading Guide — دليل Zeus](https://murtaza-omr.github.io/zeus-sideloading-guide/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/zeus-sideloading-guide?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/zeus-sideloading-guide) |
 | [📷 Camera Radar](https://murtaza-omr.github.io/camera-radar/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/camera-radar?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/camera-radar) |
 | [🔴 Sabouna AI — صابونة](https://sabouna-ai-production.up.railway.app) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/Soap-ai?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/Soap-ai) |
@@ -519,6 +520,19 @@ Run real async tasks with actual timers: Semaphore concurrency limit, priorities
 Analyze a real radiometric thermal matrix from a FLIR camera on your drone: interactive heatmap, truly computed hotspots and clusters, physics-based emissivity correction, a live dashboard, with Sabouna AI assistant.
 
 🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/drone-thermal-inspection-studio/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/drone-thermal-inspection-studio)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+#### 🗄️ استوديو استعلامات SQLite ببايثون
+#### Python SQLite Query Studio
+
+محرك SQL علائقي حقيقي في متصفحك مثل DB Fiddle الأمريكي: استورد جداولك CSV/JSON واكتب SELECT مع JOIN وGROUP BY وHAVING وتجميعات وCASE بدلالات SQLite الحقيقية، خطة تنفيذ بأعداد صفوف فعلية ولوحة تحكم حية ومساعد صابونة AI، وسكربت sqlite_studio.py حقيقي لقواعد .db — بياناتك لا تغادر جهازك.
+A real relational SQL engine in your browser like US DB Fiddle: import your CSV/JSON tables and run SELECT with JOIN, GROUP BY, HAVING, aggregates and CASE in true SQLite semantics, an execution plan with real row counts, a live dashboard and Sabouna AI assistant, plus a real sqlite_studio.py CLI for .db files — your data never leaves your device.
+
+🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/python-sqlite-query-studio/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/python-sqlite-query-studio)
 
 </td>
 </tr>
