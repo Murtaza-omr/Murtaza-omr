@@ -122,6 +122,7 @@ Cybersecurity · Python Programming · Drone Engineering · AI Engineering · Co
 | [🔐 File Integrity & Hash Studio](https://murtaza-omr.github.io/file-integrity-hash-studio/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/file-integrity-hash-studio?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/file-integrity-hash-studio) |
 | [🗄️ Python SQLite Query Studio](https://murtaza-omr.github.io/python-sqlite-query-studio/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/python-sqlite-query-studio?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/python-sqlite-query-studio) |
 | [🧠 Reinforcement Learning Q-Learning Lab](https://murtaza-omr.github.io/ai-reinforcement-learning-lab/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/ai-reinforcement-learning-lab?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/ai-reinforcement-learning-lab) |
+| [🔀 Branch Predictor Lab](https://murtaza-omr.github.io/branch-predictor-lab/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/branch-predictor-lab?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/branch-predictor-lab) |
 | [⚡ Zeus Sideloading Guide — دليل Zeus](https://murtaza-omr.github.io/zeus-sideloading-guide/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/zeus-sideloading-guide?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/zeus-sideloading-guide) |
 | [📷 Camera Radar](https://murtaza-omr.github.io/camera-radar/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/camera-radar?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/camera-radar) |
 | [🔴 Sabouna AI — صابونة](https://sabouna-ai-production.up.railway.app) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/Soap-ai?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/Soap-ai) |
@@ -326,7 +327,21 @@ Audit your site's real headers (HSTS, CSP, cookies, CORS, isolation) with a tran
 
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+
+#### 🔀 مختبر تنبؤ الفروع في المعالج
+#### Branch Predictor Lab
+
+ثمانية متنبئات فروع حقيقية (Bimodal وGshare ومحلي مستويان وTournament وPerceptron وغيرها) على أثر فروع تستورده أو تولّده، مع لوحة 10 مؤشرات وMPKI ودورات عقوبة ومفتش خطوة بخطوة ومساعد صابونة AI، مثل مختبرات معمارية الحاسوب في الجامعات الأمريكية/الأوروبية بالعربي.
+Eight real branch predictors (bimodal, gshare, local two-level, tournament, perceptron and more) on a branch trace you import or generate, with a 10-indicator dashboard, MPKI, penalty cycles, a step inspector and the Sabouna AI assistant — like US/European computer-architecture labs, in Arabic and English.
+
+🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/branch-predictor-lab/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/branch-predictor-lab)
+
+</td>
+</tr>
 </table>
+
 
 
 ### 🐍 برمجة بايثون | Python Programming
