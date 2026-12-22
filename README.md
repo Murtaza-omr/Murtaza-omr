@@ -116,6 +116,7 @@ Cybersecurity · Python Programming · Drone Engineering · AI Engineering · Co
 | [🛰️ Phishing Link Radar](https://murtaza-omr.github.io/phishing-link-radar/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/phishing-link-radar?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/phishing-link-radar) |
 | [⚡ Python Async Scheduler Studio](https://murtaza-omr.github.io/python-async-scheduler-studio/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/python-async-scheduler-studio?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/python-async-scheduler-studio) |
 | [🌡️ Drone Thermal Inspection Studio](https://murtaza-omr.github.io/drone-thermal-inspection-studio/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/drone-thermal-inspection-studio?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/drone-thermal-inspection-studio) |
+| [📡 Drone Remote ID Broadcast Decoder Studio](https://murtaza-omr.github.io/drone-remote-id-decoder/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/drone-remote-id-decoder?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/drone-remote-id-decoder) |
 | [🧪 LLM Prompt Evaluation Lab](https://murtaza-omr.github.io/llm-prompt-evaluation-lab/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/llm-prompt-evaluation-lab?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/llm-prompt-evaluation-lab) |
 | [🔢 IEEE 754 Floating Point & Binary Lab](https://murtaza-omr.github.io/ieee754-floating-point-lab/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/ieee754-floating-point-lab?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/ieee754-floating-point-lab) |
 | [🔐 File Integrity & Hash Studio](https://murtaza-omr.github.io/file-integrity-hash-studio/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/file-integrity-hash-studio?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/file-integrity-hash-studio) |
@@ -931,6 +932,20 @@ Plan your aerial survey from your real camera sensor: GSD, photo footprint, flig
 Real fleet maintenance: motor, propeller and battery life plus inspection due dates, readiness, health, service forecast and cost, and a pre-flight checklist — with live dashboard and Sabouna AI assistant.
 
 🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/drone-fleet-maintenance-studio/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/drone-fleet-maintenance-studio)
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+#### 📡 استوديو فكّ بثّ هوية المسيّرات Remote ID
+#### Drone Remote ID Broadcast Decoder Studio
+
+فكّ رسائل بثّ هوية المسيّرات ASTM F3411 الحقيقية من Hex أو Base64 أو ملف: هوية وموقع وسرعة ومشغّل وحزم مضمّنة، لوحة تحكم ورسوم وخريطة مواضع وفحص اكتمال بثّ ومساعد صابونة AI — فكّ محلي فقط، بلا إرسال.
+Decode real ASTM F3411 drone Remote ID broadcasts from hex, base64 or a file: identity, position, speed, operator and embedded packs, with live dashboard, charts, position plot, completeness checks and Sabouna AI assistant — local decoding only, no transmission.
+
+🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/drone-remote-id-decoder/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/drone-remote-id-decoder)
 
 </td>
 </tr>
