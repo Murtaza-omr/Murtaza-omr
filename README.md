@@ -116,6 +116,7 @@ Cybersecurity · Python Programming · Drone Engineering · AI Engineering · Co
 | [🛰️ Phishing Link Radar](https://murtaza-omr.github.io/phishing-link-radar/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/phishing-link-radar?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/phishing-link-radar) |
 | [⚡ Python Async Scheduler Studio](https://murtaza-omr.github.io/python-async-scheduler-studio/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/python-async-scheduler-studio?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/python-async-scheduler-studio) |
 | [🌡️ Drone Thermal Inspection Studio](https://murtaza-omr.github.io/drone-thermal-inspection-studio/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/drone-thermal-inspection-studio?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/drone-thermal-inspection-studio) |
+| [🧪 LLM Prompt Evaluation Lab](https://murtaza-omr.github.io/llm-prompt-evaluation-lab/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/llm-prompt-evaluation-lab?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/llm-prompt-evaluation-lab) |
 | [⚡ Zeus Sideloading Guide — دليل Zeus](https://murtaza-omr.github.io/zeus-sideloading-guide/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/zeus-sideloading-guide?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/zeus-sideloading-guide) |
 | [📷 Camera Radar](https://murtaza-omr.github.io/camera-radar/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/camera-radar?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/camera-radar) |
 | [🔴 Sabouna AI — صابونة](https://sabouna-ai-production.up.railway.app) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/Soap-ai?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/Soap-ai) |
@@ -719,6 +720,20 @@ Real in-browser recommender models like Netflix and Spotify: SGD matrix factoriz
 Real anomaly detection on your own data in the browser, like US factory and banking monitoring platforms: Isolation Forest with 120 trees, Mahalanobis, kNN, Robust Z and an Ensemble, an 8-indicator dashboard, live charts, a computed explanation per anomaly, and Precision/Recall/F1/AUC on your labels — your data stays on your device, with the Sabouna AI assistant.
 
 🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/ai-anomaly-detection-lab/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/ai-anomaly-detection-lab)
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+#### 🧪 مختبر تقييم نماذج اللغة والبرومبتات
+#### LLM Prompt Evaluation Lab
+
+تقييم A/B حقيقي لمخرجات نماذج اللغة على حالاتك محلياً مثل Promptfoo الأمريكي: Exact وF1 وROUGE-1/2/L وBLEU وLevenshtein بتطبيع عربي، لوحة تحكم 10 مؤشرات وبوابة انحدار ومختبر قالب برومبت ومقدّر كلفة ومساعد صابونة AI.
+Real A/B evaluation of LLM outputs on your own cases, locally, like the US Promptfoo: Exact, F1, ROUGE-1/2/L, BLEU and Levenshtein with Arabic normalization, a 10-indicator dashboard, regression gate, prompt-template tester and cost estimator, with Sabouna AI assistant.
+
+🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/llm-prompt-evaluation-lab/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/llm-prompt-evaluation-lab)
 
 </td>
 </tr>
