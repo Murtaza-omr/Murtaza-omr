@@ -117,6 +117,7 @@ Cybersecurity · Python Programming · Drone Engineering · AI Engineering · Co
 | [⚡ Python Async Scheduler Studio](https://murtaza-omr.github.io/python-async-scheduler-studio/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/python-async-scheduler-studio?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/python-async-scheduler-studio) |
 | [🌡️ Drone Thermal Inspection Studio](https://murtaza-omr.github.io/drone-thermal-inspection-studio/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/drone-thermal-inspection-studio?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/drone-thermal-inspection-studio) |
 | [🧪 LLM Prompt Evaluation Lab](https://murtaza-omr.github.io/llm-prompt-evaluation-lab/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/llm-prompt-evaluation-lab?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/llm-prompt-evaluation-lab) |
+| [🔢 IEEE 754 Floating Point & Binary Lab](https://murtaza-omr.github.io/ieee754-floating-point-lab/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/ieee754-floating-point-lab?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/ieee754-floating-point-lab) |
 | [⚡ Zeus Sideloading Guide — دليل Zeus](https://murtaza-omr.github.io/zeus-sideloading-guide/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/zeus-sideloading-guide?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/zeus-sideloading-guide) |
 | [📷 Camera Radar](https://murtaza-omr.github.io/camera-radar/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/camera-radar?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/camera-radar) |
 | [🔴 Sabouna AI — صابونة](https://sabouna-ai-production.up.railway.app) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/Soap-ai?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/Soap-ai) |
@@ -1067,6 +1068,16 @@ Can your cable really carry your resolution and refresh rate? Real display-bandw
 Real disk scheduling like US university OS labs: six algorithms FCFS/SSTF/SCAN/C-SCAN/LOOK/C-LOOK on your own request queue, an 8-indicator dashboard, animated head path, efficiency vs the exact theoretical optimum, and the Sabouna AI assistant.
 
 🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/disk-scheduling-seek-lab/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/disk-scheduling-seek-lab)
+
+<td width="50%" valign="top">
+
+#### 🔢 مختبر الفاصلة العائمة IEEE 754 والتمثيل الثنائي
+#### IEEE 754 Floating Point & Binary Lab
+
+لماذا 0.1 لا تُخزَّن بدقة؟ ترميز دقيق بـBigInt لأربع صيغ float16/bfloat16/float32/float64 مع بتات قابلة للقلب وقيمة مخزنة دقيقة تماماً وخطأ تقريب وULP وعمليات ومكمّل اثنين ونقطة ثابتة Q وترتيب بايتات، بلوحة تحكم حية ومساعد صابونة AI.
+Why is 0.1 never stored exactly? Exact BigInt encoding for float16/bfloat16/float32/float64 with flippable bits, the full exact stored value, rounding error and ULP, arithmetic, two's complement, Q fixed-point and endianness, with a live dashboard and the Sabouna AI assistant.
+
+🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/ieee754-floating-point-lab/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/ieee754-floating-point-lab)
 
 </td>
 </tr>
