@@ -113,6 +113,7 @@ Cybersecurity · Python Programming · Drone Engineering · AI Engineering · Co
 | [🚨 AI Anomaly Detection Lab](https://murtaza-omr.github.io/ai-anomaly-detection-lab/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/ai-anomaly-detection-lab?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/ai-anomaly-detection-lab) |
 | [🔧 Drone Fleet Maintenance & Airworthiness Studio](https://murtaza-omr.github.io/drone-fleet-maintenance-studio/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/drone-fleet-maintenance-studio?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/drone-fleet-maintenance-studio) |
 | [💾 Disk Scheduling & Seek Lab](https://murtaza-omr.github.io/disk-scheduling-seek-lab/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/disk-scheduling-seek-lab?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/disk-scheduling-seek-lab) |
+| [🛰️ Phishing Link Radar](https://murtaza-omr.github.io/phishing-link-radar/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/phishing-link-radar?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/phishing-link-radar) |
 | [⚡ Zeus Sideloading Guide — دليل Zeus](https://murtaza-omr.github.io/zeus-sideloading-guide/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/zeus-sideloading-guide?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/zeus-sideloading-guide) |
 | [📷 Camera Radar](https://murtaza-omr.github.io/camera-radar/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/camera-radar?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/camera-radar) |
 | [🔴 Sabouna AI — صابونة](https://sabouna-ai-production.up.railway.app) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/Soap-ai?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/Soap-ai) |
@@ -161,6 +162,15 @@ Real live audit of any domain via DNS-over-HTTPS: DNSSEC, CAA, DANE/TLSA, HTTPS 
 
 </td>
 <td width="50%" valign="top">
+
+#### 🛰️ رادار روابط التصيّد
+#### Phishing Link Radar
+
+افحص أي رابط مشبوه محلياً قبل ضغطه: انتحال العلامات العالمية والحروف المتشابهة وخدعة @ وعناوين IP والمختصرات والنطاقات المشبوهة، بدرجة خطر شفافة 0–100 وأدلة معلنة ولوحة تحكم حية ومساعد صابونة AI — الرابط لا يغادر جهازك.
+Check any suspicious link locally before you tap it: global brand impersonation, lookalike letters, the @ trick, IP hosts, shorteners and risky domains, with a transparent 0–100 risk score, announced evidence, a live dashboard and Sabouna AI assistant — the link never leaves your device.
+
+🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/phishing-link-radar/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/phishing-link-radar)
+
 </td>
 </tr>
 <tr>
