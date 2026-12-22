@@ -118,6 +118,7 @@ Cybersecurity · Python Programming · Drone Engineering · AI Engineering · Co
 | [🌡️ Drone Thermal Inspection Studio](https://murtaza-omr.github.io/drone-thermal-inspection-studio/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/drone-thermal-inspection-studio?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/drone-thermal-inspection-studio) |
 | [🧪 LLM Prompt Evaluation Lab](https://murtaza-omr.github.io/llm-prompt-evaluation-lab/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/llm-prompt-evaluation-lab?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/llm-prompt-evaluation-lab) |
 | [🔢 IEEE 754 Floating Point & Binary Lab](https://murtaza-omr.github.io/ieee754-floating-point-lab/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/ieee754-floating-point-lab?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/ieee754-floating-point-lab) |
+| [🔐 File Integrity & Hash Studio](https://murtaza-omr.github.io/file-integrity-hash-studio/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/file-integrity-hash-studio?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/file-integrity-hash-studio) |
 | [⚡ Zeus Sideloading Guide — دليل Zeus](https://murtaza-omr.github.io/zeus-sideloading-guide/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/zeus-sideloading-guide?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/zeus-sideloading-guide) |
 | [📷 Camera Radar](https://murtaza-omr.github.io/camera-radar/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/camera-radar?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/camera-radar) |
 | [🔴 Sabouna AI — صابونة](https://sabouna-ai-production.up.railway.app) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/Soap-ai?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/Soap-ai) |
@@ -130,6 +131,17 @@ Cybersecurity · Python Programming · Drone Engineering · AI Engineering · Co
 
 <table>
 <tr>
+<td width="50%" valign="top">
+
+#### 🔐 استوديو سلامة الملفات وبصمات الهاش
+#### File Integrity & Hash Studio
+
+احسب بصمة SHA-1/256/384/512 لأي ملف محلياً بالكامل وتحقق أن التنزيل لم يُعبث به: تحقق فوري من البصمة المتوقعة، تصدير واستيراد مانيفست JSON ونصي، كشف الملفات المكررة والمهدر، فحص جنائي (النوع الحقيقي من البايتات السحرية، إنتروبيا شانون، عارض Hex)، ولوحة تحكم حية ومساعد صابونة AI — ملفاتك لا تغادر جهازك.
+Hash any file locally with SHA-1/256/384/512 and prove a download was not tampered with: instant expected-hash verification, JSON and sha256sum manifest export/import, duplicate and wasted-space detection, forensics (real type from magic bytes, Shannon entropy, hex viewer), a live dashboard and Sabouna AI assistant — your files never leave your device.
+
+🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/file-integrity-hash-studio/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/file-integrity-hash-studio)
+
+</td>
 <td width="50%" valign="top">
 
 #### 🛡️ حارس مصادقة البريد الإلكتروني
