@@ -121,6 +121,7 @@ Cybersecurity · Python Programming · Drone Engineering · AI Engineering · Co
 | [🔢 IEEE 754 Floating Point & Binary Lab](https://murtaza-omr.github.io/ieee754-floating-point-lab/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/ieee754-floating-point-lab?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/ieee754-floating-point-lab) |
 | [🔐 File Integrity & Hash Studio](https://murtaza-omr.github.io/file-integrity-hash-studio/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/file-integrity-hash-studio?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/file-integrity-hash-studio) |
 | [🗄️ Python SQLite Query Studio](https://murtaza-omr.github.io/python-sqlite-query-studio/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/python-sqlite-query-studio?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/python-sqlite-query-studio) |
+| [🧠 Reinforcement Learning Q-Learning Lab](https://murtaza-omr.github.io/ai-reinforcement-learning-lab/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/ai-reinforcement-learning-lab?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/ai-reinforcement-learning-lab) |
 | [⚡ Zeus Sideloading Guide — دليل Zeus](https://murtaza-omr.github.io/zeus-sideloading-guide/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/zeus-sideloading-guide?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/zeus-sideloading-guide) |
 | [📷 Camera Radar](https://murtaza-omr.github.io/camera-radar/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/camera-radar?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/camera-radar) |
 | [🔴 Sabouna AI — صابونة](https://sabouna-ai-production.up.railway.app) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/Soap-ai?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/Soap-ai) |
@@ -762,6 +763,18 @@ Real anomaly detection on your own data in the browser, like US factory and bank
 Real A/B evaluation of LLM outputs on your own cases, locally, like the US Promptfoo: Exact, F1, ROUGE-1/2/L, BLEU and Levenshtein with Arabic normalization, a 10-indicator dashboard, regression gate, prompt-template tester and cost estimator, with Sabouna AI assistant.
 
 🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/llm-prompt-evaluation-lab/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/llm-prompt-evaluation-lab)
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+#### 🧠 مختبر التعلّم المعزّز Q-Learning
+#### Reinforcement Learning Q-Learning Lab
+
+ابنِ بيئة شبكية بنفسك (هدف وفخاخ وجدران ومكافآت) ودرّب وكيلاً حقيقياً بـQ-Learning وSARSA وExpected SARSA، مع لوحة 10 مؤشرات ومنحنى تعلم وخريطة حرارة Q ومقارنة دقيقة بالسياسة المثلى (Value Iteration) والندم، ومساعد صابونة AI.
+Build your own grid world (goal, traps, walls, bonuses) and train a real agent with Q-Learning, SARSA and Expected SARSA, with a 10-indicator dashboard, learning curve, Q heat map, exact comparison against the optimal policy (Value Iteration) with regret, and the Sabouna AI assistant.
+
+🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/ai-reinforcement-learning-lab/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/ai-reinforcement-learning-lab)
 
 </td>
 </tr>
