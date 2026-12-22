@@ -114,6 +114,7 @@ Cybersecurity · Python Programming · Drone Engineering · AI Engineering · Co
 | [🔧 Drone Fleet Maintenance & Airworthiness Studio](https://murtaza-omr.github.io/drone-fleet-maintenance-studio/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/drone-fleet-maintenance-studio?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/drone-fleet-maintenance-studio) |
 | [💾 Disk Scheduling & Seek Lab](https://murtaza-omr.github.io/disk-scheduling-seek-lab/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/disk-scheduling-seek-lab?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/disk-scheduling-seek-lab) |
 | [🛰️ Phishing Link Radar](https://murtaza-omr.github.io/phishing-link-radar/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/phishing-link-radar?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/phishing-link-radar) |
+| [⚡ Python Async Scheduler Studio](https://murtaza-omr.github.io/python-async-scheduler-studio/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/python-async-scheduler-studio?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/python-async-scheduler-studio) |
 | [⚡ Zeus Sideloading Guide — دليل Zeus](https://murtaza-omr.github.io/zeus-sideloading-guide/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/zeus-sideloading-guide?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/zeus-sideloading-guide) |
 | [📷 Camera Radar](https://murtaza-omr.github.io/camera-radar/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/camera-radar?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/camera-radar) |
 | [🔴 Sabouna AI — صابونة](https://sabouna-ai-production.up.railway.app) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/Soap-ai?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/Soap-ai) |
@@ -477,6 +478,19 @@ Build a real data pipeline on CSV/JSON: filter, derive, cast, fill, dedupe, sort
 Validate real JSON records against a schema you define (types/required/limits/patterns/allowed values/uniqueness) with automatic schema inference and an 8-indicator dashboard, then generate a Pydantic v2 model, JSON Schema and dataclass code plus a stdlib CLI and Sabouna AI assistant.
 
 🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/python-data-validation-studio/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/python-data-validation-studio)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+#### ⚡ استوديو جدولة مهام بايثون غير المتزامنة
+#### Python Async Scheduler Studio
+
+شغّل مهام غير متزامنة حقيقية بمؤقّتات فعلية: حدّ تزامن Semaphore وأولويات ومهلة Timeout وإعادة محاولة مع Backoff، لوحة تحكم حية 10 مؤشرات ومخطط Gantt ومنحنى تزامن مقاس وتسريع عادل مقابل التسلسلي، ثم ولّد كود asyncio بايثون حقيقياً ومساعد صابونة AI.
+Run real async tasks with actual timers: Semaphore concurrency limit, priorities, timeout and retries with backoff, a live 10-indicator dashboard, Gantt chart, measured concurrency curve and fair speedup vs sequential, then generate real Python asyncio code, with Sabouna AI assistant.
+
+🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/python-async-scheduler-studio/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/python-async-scheduler-studio)
 
 </td>
 </tr>
