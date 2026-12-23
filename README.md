@@ -123,6 +123,7 @@ Cybersecurity · Python Programming · Drone Engineering · AI Engineering · Co
 | [🗄️ Python SQLite Query Studio](https://murtaza-omr.github.io/python-sqlite-query-studio/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/python-sqlite-query-studio?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/python-sqlite-query-studio) |
 | [🧠 Reinforcement Learning Q-Learning Lab](https://murtaza-omr.github.io/ai-reinforcement-learning-lab/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/ai-reinforcement-learning-lab?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/ai-reinforcement-learning-lab) |
 | [🔀 Branch Predictor Lab](https://murtaza-omr.github.io/branch-predictor-lab/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/branch-predictor-lab?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/branch-predictor-lab) |
+| [🛡️ Code Secrets Leak Scanner Studio](https://murtaza-omr.github.io/code-secrets-leak-scanner/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/code-secrets-leak-scanner?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/code-secrets-leak-scanner) |
 | [⚡ Zeus Sideloading Guide — دليل Zeus](https://murtaza-omr.github.io/zeus-sideloading-guide/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/zeus-sideloading-guide?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/zeus-sideloading-guide) |
 | [📷 Camera Radar](https://murtaza-omr.github.io/camera-radar/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/camera-radar?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/camera-radar) |
 | [🔴 Sabouna AI — صابونة](https://sabouna-ai-production.up.railway.app) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/Soap-ai?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/Soap-ai) |
@@ -135,6 +136,17 @@ Cybersecurity · Python Programming · Drone Engineering · AI Engineering · Co
 
 <table>
 <tr>
+<td width="50%" valign="top">
+
+#### 🛡️ استوديو كشف الأسرار المسرّبة في الكود
+#### Code Secrets Leak Scanner Studio
+
+افحص كودك وملفات .env محلياً بالكامل عن مفاتيح API وتوكنات ومفاتيح خاصة وكلمات مرور مسرّبة: 27 قاعدة بتحقق حقيقي (CRC32 وLuhn وMod-97 وإنتروبيا) ولوحة تحكم حية وتقارير منقّحة JSON/CSV/SARIF ومساعد صابونة AI، مثل GitGuardian وGitleaks الأمريكية بالعربي.
+Scan your code and .env files fully locally for leaked API keys, tokens, private keys and passwords: 27 rules with real validation (CRC32, Luhn, Mod-97, entropy), a live dashboard, redacted JSON/CSV/SARIF reports and the Sabouna AI assistant — like US GitGuardian/Gitleaks, in Arabic and English.
+
+🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/code-secrets-leak-scanner/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/code-secrets-leak-scanner)
+
+</td>
 <td width="50%" valign="top">
 
 #### 🔐 استوديو سلامة الملفات وبصمات الهاش
