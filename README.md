@@ -130,6 +130,7 @@ Cybersecurity · Python Programming · Drone Engineering · AI Engineering · Co
 | [🛰️ LAB 02 — GNSS Precision Research Lab](https://murtaza-omr.github.io/lab-gnss-precision/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-gnss-precision?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-gnss-precision) |
 | [🛸 LAB 01 — UAV Flight Dynamics Simulator](https://murtaza-omr.github.io/lab-uav-flight-dynamics/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-uav-flight-dynamics?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-uav-flight-dynamics) |
 | [🛡️ LAB 03 — Cyber Range University](https://murtaza-omr.github.io/lab-cyber-range/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-cyber-range?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-cyber-range) |
+| [🧠 LAB 04 — AI Neural Network Visual Lab](https://murtaza-omr.github.io/lab-ai-neural-network/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-ai-neural-network?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-ai-neural-network) |
 | [🧪 MURTAZA ENGINEERING & TECHNOLOGY LABS](https://murtaza-omr.github.io/murtaza-engineering-labs/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/murtaza-engineering-labs?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/murtaza-engineering-labs) |
 | [⚡ Zeus Sideloading Guide — دليل Zeus](https://murtaza-omr.github.io/zeus-sideloading-guide/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/zeus-sideloading-guide?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/zeus-sideloading-guide) |
 | [📷 Camera Radar](https://murtaza-omr.github.io/camera-radar/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/camera-radar?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/camera-radar) |
@@ -603,6 +604,19 @@ Two Python programming projects every day in the daily program — watch for new
 ### 🧠 الذكاء الاصطناعي | AI
 
 <table>
+<tr>
+<td width="50%" valign="top">
+
+#### 🧠 LAB 04 — مختبر الشبكات العصبية البصري
+#### LAB 04 — AI Neural Network Visual Lab
+
+مختبر جامعي تفاعلي ضمن MURTAZA ENGINEERING & TECHNOLOGY LABS: شبكة عصبية تُدرَّب فعلياً في المتصفح بانتشار أمامي/خلفي حقيقي ونزول تدرّجي بزخم ودفعات، لوحة تحكم حية وحدّ قرار، انحدار Ridge وأشجار قرار CART وK-means، استيراد CSV حقيقي، تصنيف صور بملامح لونية، فرط/نقص ملاءمة ومقارنة دوال تنشيط — عيّنات اصطناعية موسومة بصدق.
+An interactive university lab in MURTAZA ENGINEERING & TECHNOLOGY LABS: a neural network really trained in the browser with true forward/backpropagation and momentum mini-batch gradient descent, live dashboard and decision boundary, Ridge regression, CART decision trees, K-means, real CSV import, colour-feature image classification, over/underfitting and activation comparison — synthetic samples honestly labelled.
+
+🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/lab-ai-neural-network/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/lab-ai-neural-network)
+
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 
