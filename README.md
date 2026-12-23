@@ -129,6 +129,7 @@ Cybersecurity · Python Programming · Drone Engineering · AI Engineering · Co
 | [🔍 Explainable AI Lab](https://murtaza-omr.github.io/ai-explainability-lab/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/ai-explainability-lab?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/ai-explainability-lab) |
 | [🛰️ LAB 02 — GNSS Precision Research Lab](https://murtaza-omr.github.io/lab-gnss-precision/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-gnss-precision?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-gnss-precision) |
 | [🛸 LAB 01 — UAV Flight Dynamics Simulator](https://murtaza-omr.github.io/lab-uav-flight-dynamics/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-uav-flight-dynamics?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-uav-flight-dynamics) |
+| [🛡️ LAB 03 — Cyber Range University](https://murtaza-omr.github.io/lab-cyber-range/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-cyber-range?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-cyber-range) |
 | [🧪 MURTAZA ENGINEERING & TECHNOLOGY LABS](https://murtaza-omr.github.io/murtaza-engineering-labs/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/murtaza-engineering-labs?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/murtaza-engineering-labs) |
 | [⚡ Zeus Sideloading Guide — دليل Zeus](https://murtaza-omr.github.io/zeus-sideloading-guide/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/zeus-sideloading-guide?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/zeus-sideloading-guide) |
 | [📷 Camera Radar](https://murtaza-omr.github.io/camera-radar/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/camera-radar?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/camera-radar) |
@@ -1042,6 +1043,20 @@ Decode real ASTM F3411 drone Remote ID broadcasts from hex, base64 or a file: id
 ### 💻 هندسة الكمبيوتر | Computer Engineering
 
 <table>
+<tr>
+<td width="50%" valign="top">
+
+#### 🛡️ LAB 03 — مختبر الأمن السيبراني الجامعي
+#### LAB 03 — Cyber Range University
+
+مختبر جامعي دفاعي تعليمي معزول ضمن MURTAZA ENGINEERING & TECHNOLOGY LABS: شبكات فرعية وطبولوجيا، فحص حزم وPCAP حقيقي، DNS/HTTP وترويسات أمان، تشفير وصلاحيات لينكس وجنائيات رقمية، تحليل سجلات وكشف تخمين وشذوذ، وCTF تعليمي بتقدم محفوظ.
+An isolated defensive university lab in MURTAZA ENGINEERING & TECHNOLOGY LABS: subnetting and topology, real packet/PCAP inspection, DNS/HTTP security headers, cryptography, Linux permissions, digital forensics, log brute-force and anomaly detection, and an educational CTF with saved progress.
+
+🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/lab-cyber-range/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/lab-cyber-range)
+
+</td>
+</tr>
+
 <tr>
 <td width="50%" valign="top">
 
