@@ -124,6 +124,7 @@ Cybersecurity · Python Programming · Drone Engineering · AI Engineering · Co
 | [🧠 Reinforcement Learning Q-Learning Lab](https://murtaza-omr.github.io/ai-reinforcement-learning-lab/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/ai-reinforcement-learning-lab?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/ai-reinforcement-learning-lab) |
 | [🔀 Branch Predictor Lab](https://murtaza-omr.github.io/branch-predictor-lab/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/branch-predictor-lab?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/branch-predictor-lab) |
 | [🛡️ Code Secrets Leak Scanner Studio](https://murtaza-omr.github.io/code-secrets-leak-scanner/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/code-secrets-leak-scanner?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/code-secrets-leak-scanner) |
+| [🎲 Python Test Data Generator Studio](https://murtaza-omr.github.io/python-test-data-studio/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/python-test-data-studio?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/python-test-data-studio) |
 | [⚡ Zeus Sideloading Guide — دليل Zeus](https://murtaza-omr.github.io/zeus-sideloading-guide/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/zeus-sideloading-guide?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/zeus-sideloading-guide) |
 | [📷 Camera Radar](https://murtaza-omr.github.io/camera-radar/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/camera-radar?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/camera-radar) |
 | [🔴 Sabouna AI — صابونة](https://sabouna-ai-production.up.railway.app) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/Soap-ai?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/Soap-ai) |
@@ -549,6 +550,19 @@ Run real async tasks with actual timers: Semaphore concurrency limit, priorities
 Analyze a real radiometric thermal matrix from a FLIR camera on your drone: interactive heatmap, truly computed hotspots and clusters, physics-based emissivity correction, a live dashboard, with Sabouna AI assistant.
 
 🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/drone-thermal-inspection-studio/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/drone-thermal-inspection-studio)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+#### 🎲 استوديو توليد بيانات الاختبار ببايثون
+#### Python Test Data Generator Studio
+
+ولّد بيانات اختبار واقعية وقابلة للتكرار مثل Mockaroo وFaker الأمريكية: مخطط حقول 26 نوعاً بأسماء ومدن وهواتف عراقية، بذرة حتمية، تفرّد مضمون، لوحة تحكم 9 مؤشرات وفحص جودة، وتصدير CSV/JSON/SQL مع سكربت بايثون يولّد نفس الصفوف بالضبط — بياناتك لا تغادر جهازك.
+Generate realistic, reproducible test data like US Mockaroo and Faker: a 26-type schema builder with Iraqi names, cities and phones, a deterministic seed, guaranteed uniqueness, a 9-indicator dashboard with quality checks, and CSV/JSON/SQL export plus a Python CLI that generates the exact same rows — your data never leaves your device.
+
+🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/python-test-data-studio/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/python-test-data-studio)
 
 </td>
 </tr>
