@@ -127,6 +127,7 @@ Cybersecurity · Python Programming · Drone Engineering · AI Engineering · Co
 | [🎲 Python Test Data Generator Studio](https://murtaza-omr.github.io/python-test-data-studio/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/python-test-data-studio?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/python-test-data-studio) |
 | [🛰️ Drone RTK GNSS Accuracy Lab](https://murtaza-omr.github.io/drone-rtk-gnss-accuracy-lab/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/drone-rtk-gnss-accuracy-lab?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/drone-rtk-gnss-accuracy-lab) |
 | [🔍 Explainable AI Lab](https://murtaza-omr.github.io/ai-explainability-lab/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/ai-explainability-lab?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/ai-explainability-lab) |
+| [🧪 MURTAZA ENGINEERING & TECHNOLOGY LABS](https://murtaza-omr.github.io/murtaza-engineering-labs/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/murtaza-engineering-labs?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/murtaza-engineering-labs) |
 | [⚡ Zeus Sideloading Guide — دليل Zeus](https://murtaza-omr.github.io/zeus-sideloading-guide/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/zeus-sideloading-guide?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/zeus-sideloading-guide) |
 | [📷 Camera Radar](https://murtaza-omr.github.io/camera-radar/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/camera-radar?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/camera-radar) |
 | [🔴 Sabouna AI — صابونة](https://sabouna-ai-production.up.railway.app) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/Soap-ai?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/Soap-ai) |
@@ -1039,6 +1040,20 @@ Decode real ASTM F3411 drone Remote ID broadcasts from hex, base64 or a file: id
 ### 💻 هندسة الكمبيوتر | Computer Engineering
 
 <table>
+<tr>
+<td width="50%" valign="top">
+
+#### 🧪 منصة MURTAZA ENGINEERING & TECHNOLOGY LABS
+#### MURTAZA ENGINEERING & TECHNOLOGY LABS Platform
+
+المنصة الموحدة لعشرة مختبرات هندسية جامعية تفاعلية: لوحة تحكم محسوبة من حالة المختبرات الحقيقية، بحث وفلترة، تفاصيل ومعادلات وحدود نموذج لكل مختبر، عدّاد حي للمختبر التالي، تصدير CSV/JSON ومساعد صابونة AI.
+The unified platform for ten interactive university engineering labs: a dashboard computed from the labs' real status, search and filtering, per-lab details with equations and model limits, a live next-lab countdown, CSV/JSON export and the Sabouna AI assistant.
+
+🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/murtaza-engineering-labs/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/murtaza-engineering-labs)
+
+</td>
+</tr>
+
 <tr>
 <td width="50%" valign="top">
 
