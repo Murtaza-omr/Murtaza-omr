@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Programmer Mortada — المبرمج مرتضى">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Developer Mortada — المطور مرتضى">
   <defs>
     <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#0b1026">
@@ -86,8 +86,8 @@
   </g>
 
   <!-- titles -->
-  <text x="270" y="128" font-family="Segoe UI, Tahoma, Arial, sans-serif" font-size="54" font-weight="800" fill="#ffffff">المبرمج مرتضى</text>
-  <text x="272" y="172" font-family="Segoe UI, Tahoma, Arial, sans-serif" font-size="30" font-weight="600" fill="#fca5a5" letter-spacing="1">Programmer Mortada</text>
+  <text x="270" y="128" font-family="Segoe UI, Tahoma, Arial, sans-serif" font-size="54" font-weight="800" fill="#ffffff">المطور مرتضى</text>
+  <text x="272" y="172" font-family="Segoe UI, Tahoma, Arial, sans-serif" font-size="30" font-weight="600" fill="#fca5a5" letter-spacing="1">Developer Mortada</text>
   <text x="272" y="212" font-family="Segoe UI, Tahoma, Arial, sans-serif" font-size="20" fill="#cbd5e1">10 real projects every day · tested by 20 AI agents · صابونة AI</text>
 
   <!-- five field chips -->
