@@ -125,6 +125,7 @@ Cybersecurity · Python Programming · Drone Engineering · AI Engineering · Co
 | [🔀 Branch Predictor Lab](https://murtaza-omr.github.io/branch-predictor-lab/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/branch-predictor-lab?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/branch-predictor-lab) |
 | [🛡️ Code Secrets Leak Scanner Studio](https://murtaza-omr.github.io/code-secrets-leak-scanner/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/code-secrets-leak-scanner?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/code-secrets-leak-scanner) |
 | [🎲 Python Test Data Generator Studio](https://murtaza-omr.github.io/python-test-data-studio/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/python-test-data-studio?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/python-test-data-studio) |
+| [🛰️ Drone RTK GNSS Accuracy Lab](https://murtaza-omr.github.io/drone-rtk-gnss-accuracy-lab/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/drone-rtk-gnss-accuracy-lab?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/drone-rtk-gnss-accuracy-lab) |
 | [⚡ Zeus Sideloading Guide — دليل Zeus](https://murtaza-omr.github.io/zeus-sideloading-guide/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/zeus-sideloading-guide?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/zeus-sideloading-guide) |
 | [📷 Camera Radar](https://murtaza-omr.github.io/camera-radar/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/camera-radar?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/camera-radar) |
 | [🔴 Sabouna AI — صابونة](https://sabouna-ai-production.up.railway.app) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/Soap-ai?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/Soap-ai) |
@@ -986,6 +987,20 @@ Plan your aerial survey from your real camera sensor: GSD, photo footprint, flig
 Real fleet maintenance: motor, propeller and battery life plus inspection due dates, readiness, health, service forecast and cost, and a pre-flight checklist — with live dashboard and Sabouna AI assistant.
 
 🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/drone-fleet-maintenance-studio/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/drone-fleet-maintenance-studio)
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+#### 🛰️ مختبر دقة RTK وGNSS للمسيّرات
+#### Drone RTK GNSS Accuracy Lab
+
+احسب DOP الحقيقي من سمت وارتفاع أقمار مستقبِلك بعكس مصفوفة الهندسة، وميزانية خطأ RTK بخط الأساس وppm، وحكم Go/No-Go شفاف قبل طيران المسح — لوحة تحكم 9 مؤشرات ومخطط سماء ومساعد صابونة AI.
+Compute real DOP from your receiver satellites' azimuth/elevation by inverting the geometry matrix, plus an RTK baseline ppm error budget and a transparent Go/No-Go verdict before your survey flight — 9-indicator dashboard, sky plot and Sabouna AI assistant.
+
+🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/drone-rtk-gnss-accuracy-lab/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/drone-rtk-gnss-accuracy-lab)
 
 </td>
 </tr>
