@@ -128,6 +128,7 @@ Cybersecurity · Python Programming · Drone Engineering · AI Engineering · Co
 | [🛰️ Drone RTK GNSS Accuracy Lab](https://murtaza-omr.github.io/drone-rtk-gnss-accuracy-lab/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/drone-rtk-gnss-accuracy-lab?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/drone-rtk-gnss-accuracy-lab) |
 | [🔍 Explainable AI Lab](https://murtaza-omr.github.io/ai-explainability-lab/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/ai-explainability-lab?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/ai-explainability-lab) |
 | [🛰️ LAB 02 — GNSS Precision Research Lab](https://murtaza-omr.github.io/lab-gnss-precision/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-gnss-precision?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-gnss-precision) |
+| [🛸 LAB 01 — UAV Flight Dynamics Simulator](https://murtaza-omr.github.io/lab-uav-flight-dynamics/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-uav-flight-dynamics?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-uav-flight-dynamics) |
 | [🧪 MURTAZA ENGINEERING & TECHNOLOGY LABS](https://murtaza-omr.github.io/murtaza-engineering-labs/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/murtaza-engineering-labs?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/murtaza-engineering-labs) |
 | [⚡ Zeus Sideloading Guide — دليل Zeus](https://murtaza-omr.github.io/zeus-sideloading-guide/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/zeus-sideloading-guide?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/zeus-sideloading-guide) |
 | [📷 Camera Radar](https://murtaza-omr.github.io/camera-radar/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/camera-radar?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/camera-radar) |
@@ -1041,6 +1042,20 @@ Decode real ASTM F3411 drone Remote ID broadcasts from hex, base64 or a file: id
 ### 💻 هندسة الكمبيوتر | Computer Engineering
 
 <table>
+<tr>
+<td width="50%" valign="top">
+
+#### 🛸 LAB 01 — محاكي ديناميكا طيران المسيّرة
+#### LAB 01 — UAV Flight Dynamics Simulator
+
+مختبر جامعي ضمن MURTAZA ENGINEERING & TECHNOLOGY LABS: نموذج جسم صلب 6DOF بتكامل RK4، تحكم PID متسلسل، خلط محركات X مع إزالة تشبع، رياح وهبّات موسومة، مركز ثقل وتصدير قياسات CSV/JSON.
+A university lab in MURTAZA ENGINEERING & TECHNOLOGY LABS: 6DOF rigid-body model with RK4, cascaded PID, X motor mixing with desaturation, labelled wind/gusts, centre of gravity and CSV/JSON telemetry export.
+
+🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/lab-uav-flight-dynamics/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/lab-uav-flight-dynamics)
+
+</td>
+</tr>
+
 <tr>
 <td width="50%" valign="top">
 
