@@ -126,6 +126,7 @@ Cybersecurity · Python Programming · Drone Engineering · AI Engineering · Co
 | [🛡️ Code Secrets Leak Scanner Studio](https://murtaza-omr.github.io/code-secrets-leak-scanner/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/code-secrets-leak-scanner?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/code-secrets-leak-scanner) |
 | [🎲 Python Test Data Generator Studio](https://murtaza-omr.github.io/python-test-data-studio/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/python-test-data-studio?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/python-test-data-studio) |
 | [🛰️ Drone RTK GNSS Accuracy Lab](https://murtaza-omr.github.io/drone-rtk-gnss-accuracy-lab/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/drone-rtk-gnss-accuracy-lab?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/drone-rtk-gnss-accuracy-lab) |
+| [🔍 Explainable AI Lab](https://murtaza-omr.github.io/ai-explainability-lab/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/ai-explainability-lab?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/ai-explainability-lab) |
 | [⚡ Zeus Sideloading Guide — دليل Zeus](https://murtaza-omr.github.io/zeus-sideloading-guide/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/zeus-sideloading-guide?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/zeus-sideloading-guide) |
 | [📷 Camera Radar](https://murtaza-omr.github.io/camera-radar/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/camera-radar?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/camera-radar) |
 | [🔴 Sabouna AI — صابونة](https://sabouna-ai-production.up.railway.app) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/Soap-ai?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/Soap-ai) |
@@ -1004,6 +1005,21 @@ Compute real DOP from your receiver satellites' azimuth/elevation by inverting t
 
 </td>
 </tr>
+
+<tr>
+<td width="50%" valign="top">
+
+#### 🔍 مختبر تفسير نماذج الذكاء الاصطناعي
+#### Explainable AI Lab
+
+درّب 3 نماذج حقيقية على CSV بياناتك وفسّر قراراتها: أهمية تبديل بتكرارات، اعتماد جزئي PDP/ICE، تفسير محلي، وأرخص مثال مضاد يقلب القرار — لوحة تحكم 9 مؤشرات ومساعد صابونة AI.
+Train 3 real models on your CSV and explain their decisions: repeated permutation importance, partial dependence PDP/ICE, local occlusion and the cheapest counterfactual that flips a decision — 9-indicator dashboard and Sabouna AI assistant.
+
+🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/ai-explainability-lab/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/ai-explainability-lab)
+
+</td>
+</tr>
+
 
 <tr>
 <td width="50%" valign="top">
