@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="المبرمج مرتضى | Programmer Mortada" width="100%"/>
+<img src="assets/banner.svg" alt="المطور مرتضى | Developer Mortada" width="100%"/>
 
 <img src="assets/sabouna.svg" alt="صابونة AI | Sabouna AI" width="150"/>
 
-# المبرمج مرتضى | Programmer Mortada
+# المطور مرتضى | Developer Mortada
 
 **أبني مشاريع حقيقية كل يوم — لا محاكاة، لا بيانات وهمية، كل شي يشتغل فعلياً.**
 **I build real projects every day — no simulations, no fake data, everything actually works.**
@@ -1262,13 +1262,13 @@ Five technology news platforms with real news from official sources (Hacker News
 
 <div align="center">
 
-**المبرمج مرتضى | Programmer Mortada** 🔴 صابونة AI
+**المطور مرتضى | Developer Mortada** 🔴 صابونة AI
 
 </div>
 
 <!-- keywords-v1 -->
 ## 🔎 كلمات بحث | Keywords
 
-**English:** cybersecurity tools, Python projects, drone engineering, AI engineering, computer engineering, Arabic RTL web apps, real dashboards, open source, Sabouna AI, Programmer Mortada, Iraq developer.
+**English:** cybersecurity tools, Python projects, drone engineering, AI engineering, computer engineering, Arabic RTL web apps, real dashboards, open source, Sabouna AI, Developer Mortada, Iraq developer.
 
-**بالعربي:** أمن سيبراني، مشاريع بايثون، هندسة طائرات مسيّرة، هندسة ذكاء اصطناعي، هندسة كمبيوتر، تطبيقات عربية، لوحات تحكم حقيقية، صابونة AI، المبرمج مرتضى.
+**بالعربي:** أمن سيبراني، مشاريع بايثون، هندسة طائرات مسيّرة، هندسة ذكاء اصطناعي، هندسة كمبيوتر، تطبيقات عربية، لوحات تحكم حقيقية، صابونة AI، المطور مرتضى.
