@@ -131,6 +131,7 @@ Cybersecurity · Python Programming · Drone Engineering · AI Engineering · Co
 | [🛸 LAB 01 — UAV Flight Dynamics Simulator](https://murtaza-omr.github.io/lab-uav-flight-dynamics/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-uav-flight-dynamics?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-uav-flight-dynamics) |
 | [🛡️ LAB 03 — Cyber Range University](https://murtaza-omr.github.io/lab-cyber-range/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-cyber-range?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-cyber-range) |
 | [🧠 LAB 04 — AI Neural Network Visual Lab](https://murtaza-omr.github.io/lab-ai-neural-network/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-ai-neural-network?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-ai-neural-network) |
+| [💻 LAB 05 — Computer Architecture Simulator](https://murtaza-omr.github.io/lab-computer-architecture/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-computer-architecture?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-computer-architecture) |
 | [🧪 MURTAZA ENGINEERING & TECHNOLOGY LABS](https://murtaza-omr.github.io/murtaza-engineering-labs/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/murtaza-engineering-labs?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/murtaza-engineering-labs) |
 | [⚡ Zeus Sideloading Guide — دليل Zeus](https://murtaza-omr.github.io/zeus-sideloading-guide/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/zeus-sideloading-guide?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/zeus-sideloading-guide) |
 | [📷 Camera Radar](https://murtaza-omr.github.io/camera-radar/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/camera-radar?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/camera-radar) |
@@ -1057,6 +1058,19 @@ Decode real ASTM F3411 drone Remote ID broadcasts from hex, base64 or a file: id
 ### 💻 هندسة الكمبيوتر | Computer Engineering
 
 <table>
+<tr>
+<td width="50%" valign="top">
+
+#### 💻 LAB 05 — محاكي معمارية الحاسوب
+#### LAB 05 — Computer Architecture Simulator
+
+مختبر جامعي تفاعلي ضمن MURTAZA ENGINEERING & TECHNOLOGY LABS: معالج تعليمي 16-bit بمجمّع Assembly حقيقي وتنفيذ Fetch/Decode/Execute خطوة بخطوة، كاش بسياسات LRU/FIFO/Random وAMAT، خط أنابيب 5 مراحل بمخاطر حقيقية، متنبئات تفرع static/1-bit/2-bit/gshare، منطق بولي وكارنوف وبوابات حية، IEEE 754 وأمدال — عيّنات اصطناعية موسومة وحدود نموذج موثقة.
+An interactive university lab in MURTAZA ENGINEERING & TECHNOLOGY LABS: a 16-bit educational CPU with a real assembler and step-by-step Fetch/Decode/Execute, cache with LRU/FIFO/Random and AMAT, a 5-stage pipeline with real hazards, static/1-bit/2-bit/gshare branch predictors, Boolean logic, Karnaugh and live gates, IEEE 754 and Amdahl — synthetic samples labelled, model limits documented.
+
+🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/lab-computer-architecture/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/lab-computer-architecture)
+
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 
