@@ -136,6 +136,7 @@ Cybersecurity · Python Programming · Drone Engineering · AI Engineering · Co
 | [📡 LAB 07 — Digital Signal Processing Lab](https://murtaza-omr.github.io/lab-dsp/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-dsp?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-dsp) |
 | [🔌 LAB 08 — Electronics Circuit Simulator](https://murtaza-omr.github.io/lab-electronics-circuit/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-electronics-circuit?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-electronics-circuit) |
 | [👁️ LAB 09 — Computer Vision Research Lab](https://murtaza-omr.github.io/lab-computer-vision/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-computer-vision?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-computer-vision) |
+| [🌊 LAB 13 — Fluid Mechanics & Hydraulics Lab](https://murtaza-omr.github.io/lab-fluid-mechanics/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-fluid-mechanics?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-fluid-mechanics) |
 | [🔥 LAB 12 — Thermodynamics & Heat Transfer Lab](https://murtaza-omr.github.io/lab-thermodynamics-heat/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-thermodynamics-heat?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-thermodynamics-heat) |
 | [🏗️ LAB 11 — Structural Mechanics & FEA Lab](https://murtaza-omr.github.io/lab-structural-fea/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-structural-fea?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-structural-fea) |
 | [✈️ LAB 10 — Aerospace Aerodynamics Research Lab](https://murtaza-omr.github.io/lab-aerodynamics/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-aerodynamics?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-aerodynamics) |
@@ -1065,6 +1066,19 @@ Decode real ASTM F3411 drone Remote ID broadcasts from hex, base64 or a file: id
 ### 💻 هندسة الكمبيوتر | Computer Engineering
 
 <table>
+<tr>
+<td width="50%" valign="top">
+
+#### 🌊 LAB 13 — مختبر ميكانيكا الموائع والهيدروليك
+#### LAB 13 — Fluid Mechanics & Hydraulics Lab
+
+مختبر جامعي تفاعلي ضمن MURTAZA ENGINEERING & TECHNOLOGY LABS: جريان أنابيب برينولدز وكولبروك التكراري وفقد دارسي-فايسباخ، فنتوري برنولي بتحذير تكهف، نقطة تشغيل مضخة وقدرة وNPSH، قناة مانينغ بعمقين حرج وطبيعي وفرويد، استيراد CSV وتصدير — حدود نموذج موثقة.
+An interactive university lab in MURTAZA ENGINEERING & TECHNOLOGY LABS: pipe flow with Reynolds and iterative Colebrook friction, Darcy-Weisbach losses, Bernoulli venturi with cavitation warning, pump operating point with power and NPSH, Manning channel with critical/normal depth and Froude, CSV import and export — documented model limits.
+
+🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/lab-fluid-mechanics/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/lab-fluid-mechanics)
+
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 
