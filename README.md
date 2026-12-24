@@ -136,6 +136,7 @@ Cybersecurity · Python Programming · Drone Engineering · AI Engineering · Co
 | [📡 LAB 07 — Digital Signal Processing Lab](https://murtaza-omr.github.io/lab-dsp/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-dsp?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-dsp) |
 | [🔌 LAB 08 — Electronics Circuit Simulator](https://murtaza-omr.github.io/lab-electronics-circuit/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-electronics-circuit?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-electronics-circuit) |
 | [👁️ LAB 09 — Computer Vision Research Lab](https://murtaza-omr.github.io/lab-computer-vision/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-computer-vision?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-computer-vision) |
+| [🔥 LAB 12 — Thermodynamics & Heat Transfer Lab](https://murtaza-omr.github.io/lab-thermodynamics-heat/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-thermodynamics-heat?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-thermodynamics-heat) |
 | [🏗️ LAB 11 — Structural Mechanics & FEA Lab](https://murtaza-omr.github.io/lab-structural-fea/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-structural-fea?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-structural-fea) |
 | [✈️ LAB 10 — Aerospace Aerodynamics Research Lab](https://murtaza-omr.github.io/lab-aerodynamics/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-aerodynamics?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-aerodynamics) |
 | [🧪 MURTAZA ENGINEERING & TECHNOLOGY LABS](https://murtaza-omr.github.io/murtaza-engineering-labs/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/murtaza-engineering-labs?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/murtaza-engineering-labs) |
@@ -1064,6 +1065,19 @@ Decode real ASTM F3411 drone Remote ID broadcasts from hex, base64 or a file: id
 ### 💻 هندسة الكمبيوتر | Computer Engineering
 
 <table>
+<tr>
+<td width="50%" valign="top">
+
+#### 🔥 LAB 12 — مختبر الديناميكا الحرارية وانتقال الحرارة
+#### LAB 12 — Thermodynamics & Heat Transfer Lab
+
+مختبر جامعي تفاعلي ضمن MURTAZA ENGINEERING & TECHNOLOGY LABS: دورات أوتو/ديزل/برايتون هوائية قياسية بمخططي P-v وT-s وحد كارنو، جدار متعدد الطبقات بحمل وإشعاع وزعنفة، مبادل حراري ε-NTU/LMTD، عملية بوليتروبية واستيراد CSV — حدود نموذج موثقة.
+An interactive university lab in MURTAZA ENGINEERING & TECHNOLOGY LABS: air-standard Otto/Diesel/Brayton cycles with P-v/T-s diagrams and Carnot limit, multilayer wall with convection, radiation and a fin, ε-NTU/LMTD heat exchanger, polytropic process and CSV import — documented model limits.
+
+🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/lab-thermodynamics-heat/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/lab-thermodynamics-heat)
+
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 
