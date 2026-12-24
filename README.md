@@ -136,6 +136,7 @@ Cybersecurity · Python Programming · Drone Engineering · AI Engineering · Co
 | [📡 LAB 07 — Digital Signal Processing Lab](https://murtaza-omr.github.io/lab-dsp/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-dsp?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-dsp) |
 | [🔌 LAB 08 — Electronics Circuit Simulator](https://murtaza-omr.github.io/lab-electronics-circuit/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-electronics-circuit?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-electronics-circuit) |
 | [👁️ LAB 09 — Computer Vision Research Lab](https://murtaza-omr.github.io/lab-computer-vision/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-computer-vision?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-computer-vision) |
+| [⚡ LAB 14 — Power Systems & Electrical Machines Lab](https://murtaza-omr.github.io/lab-power-systems/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-power-systems?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-power-systems) |
 | [🌊 LAB 13 — Fluid Mechanics & Hydraulics Lab](https://murtaza-omr.github.io/lab-fluid-mechanics/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-fluid-mechanics?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-fluid-mechanics) |
 | [🔥 LAB 12 — Thermodynamics & Heat Transfer Lab](https://murtaza-omr.github.io/lab-thermodynamics-heat/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-thermodynamics-heat?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-thermodynamics-heat) |
 | [🏗️ LAB 11 — Structural Mechanics & FEA Lab](https://murtaza-omr.github.io/lab-structural-fea/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-structural-fea?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-structural-fea) |
@@ -1066,6 +1067,19 @@ Decode real ASTM F3411 drone Remote ID broadcasts from hex, base64 or a file: id
 ### 💻 هندسة الكمبيوتر | Computer Engineering
 
 <table>
+<tr>
+<td width="50%" valign="top">
+
+#### ⚡ LAB 14 — مختبر أنظمة القدرة والآلات الكهربائية
+#### LAB 14 — Power Systems & Electrical Machines Lab
+
+مختبر جامعي تفاعلي ضمن MURTAZA ENGINEERING & TECHNOLOGY LABS: حمل ثلاثي الطور Y/Δ وتصحيح معامل قدرة بالمكثفات، محوّل بتنظيم جهد طوري وكفاءة، محرك حثي بمنحنى عزم-انزلاق كلوس الموسوم، خط نقل R-X بحل جهد الاستقبال وكشف انهيار الجهد، تيار قصر قضبان وفحص قاطع، استيراد CSV وتصدير — حدود نموذج موثقة.
+An interactive university lab in MURTAZA ENGINEERING & TECHNOLOGY LABS: three-phase Y/Δ load with capacitor power-factor correction, transformer phasor regulation and efficiency, induction motor with a labelled Kloss torque-slip curve, R-X line receiving-voltage solution with voltage-collapse detection, bus fault current with breaker check, CSV import and export — documented model limits.
+
+🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/lab-power-systems/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/lab-power-systems)
+
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 
