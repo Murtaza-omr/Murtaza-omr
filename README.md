@@ -135,6 +135,7 @@ Cybersecurity · Python Programming · Drone Engineering · AI Engineering · Co
 | [🦾 LAB 06 — Robotics Engineering Lab](https://murtaza-omr.github.io/lab-robotics/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-robotics?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-robotics) |
 | [📡 LAB 07 — Digital Signal Processing Lab](https://murtaza-omr.github.io/lab-dsp/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-dsp?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-dsp) |
 | [🔌 LAB 08 — Electronics Circuit Simulator](https://murtaza-omr.github.io/lab-electronics-circuit/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-electronics-circuit?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-electronics-circuit) |
+| [👁️ LAB 09 — Computer Vision Research Lab](https://murtaza-omr.github.io/lab-computer-vision/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-computer-vision?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-computer-vision) |
 | [🧪 MURTAZA ENGINEERING & TECHNOLOGY LABS](https://murtaza-omr.github.io/murtaza-engineering-labs/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/murtaza-engineering-labs?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/murtaza-engineering-labs) |
 | [⚡ Zeus Sideloading Guide — دليل Zeus](https://murtaza-omr.github.io/zeus-sideloading-guide/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/zeus-sideloading-guide?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/zeus-sideloading-guide) |
 | [📷 Camera Radar](https://murtaza-omr.github.io/camera-radar/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/camera-radar?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/camera-radar) |
@@ -1061,6 +1062,19 @@ Decode real ASTM F3411 drone Remote ID broadcasts from hex, base64 or a file: id
 ### 💻 هندسة الكمبيوتر | Computer Engineering
 
 <table>
+<tr>
+<td width="50%" valign="top">
+
+#### 👁️ LAB 09 — مختبر أبحاث الرؤية الحاسوبية
+#### LAB 09 — Computer Vision Research Lab
+
+مختبر جامعي تفاعلي ضمن MURTAZA ENGINEERING & TECHNOLOGY LABS: قنوات RGB/HSV ورمادي BT.601 وهيستوغرام وOtsu وSobel وCanny كاملة ومورفولوجيا وتجزئة بمكونات متصلة مع صناديق وملامح أجسام وتدفق بصري Lucas–Kanade هرمي ومصنّف kNN قابل للتدريب وخرائط ملامح CNN تعليمية، رفع صورة وكاميرا وتصدير CSV/JSON/PNG — اصطناعي موسوم وحدود نموذج موثقة.
+An interactive university lab in MURTAZA ENGINEERING & TECHNOLOGY LABS: RGB/HSV channels, BT.601 grayscale, histogram, Otsu, Sobel, full Canny, morphology, connected-component segmentation with boxes and object features, pyramidal Lucas–Kanade optical flow, a trainable kNN classifier and educational CNN feature maps, image upload, camera and CSV/JSON/PNG export — synthetic labelled, model limits documented.
+
+🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/lab-computer-vision/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/lab-computer-vision)
+
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 
