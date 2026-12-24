@@ -134,6 +134,7 @@ Cybersecurity · Python Programming · Drone Engineering · AI Engineering · Co
 | [💻 LAB 05 — Computer Architecture Simulator](https://murtaza-omr.github.io/lab-computer-architecture/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-computer-architecture?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-computer-architecture) |
 | [🦾 LAB 06 — Robotics Engineering Lab](https://murtaza-omr.github.io/lab-robotics/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-robotics?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-robotics) |
 | [📡 LAB 07 — Digital Signal Processing Lab](https://murtaza-omr.github.io/lab-dsp/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-dsp?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-dsp) |
+| [🔌 LAB 08 — Electronics Circuit Simulator](https://murtaza-omr.github.io/lab-electronics-circuit/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-electronics-circuit?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-electronics-circuit) |
 | [🧪 MURTAZA ENGINEERING & TECHNOLOGY LABS](https://murtaza-omr.github.io/murtaza-engineering-labs/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/murtaza-engineering-labs?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/murtaza-engineering-labs) |
 | [⚡ Zeus Sideloading Guide — دليل Zeus](https://murtaza-omr.github.io/zeus-sideloading-guide/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/zeus-sideloading-guide?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/zeus-sideloading-guide) |
 | [📷 Camera Radar](https://murtaza-omr.github.io/camera-radar/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/camera-radar?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/camera-radar) |
@@ -1060,6 +1061,19 @@ Decode real ASTM F3411 drone Remote ID broadcasts from hex, base64 or a file: id
 ### 💻 هندسة الكمبيوتر | Computer Engineering
 
 <table>
+<tr>
+<td width="50%" valign="top">
+
+#### 🔌 LAB 08 — محاكي الدوائر الإلكترونية
+#### LAB 08 — Electronics Circuit Simulator
+
+مختبر جامعي تفاعلي ضمن MURTAZA ENGINEERING & TECHNOLOGY LABS: 8 طوبولوجيات R/C/L وثنائي Shockley وLED وBJT بطوريات DC/AC، مخطط SVG حي، جدول V/I/P وبقايا Kirchhoff، أوسيلوسكوب وعابرة تحليلية وBode، تحذيرات تصنيفات وكود ألوان واستيراد CSV — نماذج مبسطة موسومة وحدود موثقة.
+An interactive university lab in MURTAZA ENGINEERING & TECHNOLOGY LABS: 8 R/C/L, Shockley diode, LED and BJT topologies with DC/AC phasors, a live SVG schematic, V/I/P table with Kirchhoff residuals, oscilloscope, analytic transient and Bode, rating warnings, colour code and CSV import — simplified models labelled, limits documented.
+
+🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/lab-electronics-circuit/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/lab-electronics-circuit)
+
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 
