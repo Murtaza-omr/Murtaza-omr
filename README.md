@@ -136,6 +136,7 @@ Cybersecurity · Python Programming · Drone Engineering · AI Engineering · Co
 | [📡 LAB 07 — Digital Signal Processing Lab](https://murtaza-omr.github.io/lab-dsp/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-dsp?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-dsp) |
 | [🔌 LAB 08 — Electronics Circuit Simulator](https://murtaza-omr.github.io/lab-electronics-circuit/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-electronics-circuit?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-electronics-circuit) |
 | [👁️ LAB 09 — Computer Vision Research Lab](https://murtaza-omr.github.io/lab-computer-vision/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-computer-vision?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-computer-vision) |
+| [⚗️ LAB 18 — Chemical Process Engineering Lab](https://murtaza-omr.github.io/lab-chemical-process/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-chemical-process?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-chemical-process) |
 | [☀️ LAB 17 — Renewable Energy & Energy Storage Lab](https://murtaza-omr.github.io/lab-renewable-energy/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-renewable-energy?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-renewable-energy) |
 | [🎛️ LAB 16 — Control Systems & Feedback Lab](https://murtaza-omr.github.io/lab-control-systems/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-control-systems?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-control-systems) |
 | [🧪 LAB 15 — Materials Science & Mechanics of Materials Lab](https://murtaza-omr.github.io/lab-materials-mechanics/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-materials-mechanics?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-materials-mechanics) |
@@ -1070,6 +1071,19 @@ Decode real ASTM F3411 drone Remote ID broadcasts from hex, base64 or a file: id
 ### 💻 هندسة الكمبيوتر | Computer Engineering
 
 <table>
+<tr>
+<td width="50%" valign="top">
+
+#### ⚗️ LAB 18 — مختبر هندسة العمليات الكيميائية
+#### LAB 18 — Chemical Process Engineering Lab
+
+مختبر جامعي تفاعلي ضمن MURTAZA ENGINEERING & TECHNOLOGY LABS: حركية مفاعلات أرينيوس PFR/CSTR، وميض بنزين/تولوين براؤول، تقطير McCabe–Thiele، إعادة تدوير مع تطهير، سرير محشو إرغون، وانحدار أرينيوس من CSV — نماذج مثالية موسومة وحدود موثقة.
+An interactive university lab in MURTAZA ENGINEERING & TECHNOLOGY LABS: Arrhenius PFR/CSTR reactor kinetics, benzene/toluene Raoult flash, McCabe–Thiele distillation, recycle with purge, Ergun packed bed, and Arrhenius CSV regression — labelled ideal models with documented limits.
+
+🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/lab-chemical-process/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/lab-chemical-process)
+
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 
