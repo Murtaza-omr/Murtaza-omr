@@ -136,6 +136,7 @@ Cybersecurity · Python Programming · Drone Engineering · AI Engineering · Co
 | [📡 LAB 07 — Digital Signal Processing Lab](https://murtaza-omr.github.io/lab-dsp/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-dsp?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-dsp) |
 | [🔌 LAB 08 — Electronics Circuit Simulator](https://murtaza-omr.github.io/lab-electronics-circuit/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-electronics-circuit?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-electronics-circuit) |
 | [👁️ LAB 09 — Computer Vision Research Lab](https://murtaza-omr.github.io/lab-computer-vision/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-computer-vision?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-computer-vision) |
+| [🎛️ LAB 16 — Control Systems & Feedback Lab](https://murtaza-omr.github.io/lab-control-systems/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-control-systems?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-control-systems) |
 | [🧪 LAB 15 — Materials Science & Mechanics of Materials Lab](https://murtaza-omr.github.io/lab-materials-mechanics/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-materials-mechanics?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-materials-mechanics) |
 | [⚡ LAB 14 — Power Systems & Electrical Machines Lab](https://murtaza-omr.github.io/lab-power-systems/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-power-systems?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-power-systems) |
 | [🌊 LAB 13 — Fluid Mechanics & Hydraulics Lab](https://murtaza-omr.github.io/lab-fluid-mechanics/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-fluid-mechanics?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-fluid-mechanics) |
@@ -1068,6 +1069,19 @@ Decode real ASTM F3411 drone Remote ID broadcasts from hex, base64 or a file: id
 ### 💻 هندسة الكمبيوتر | Computer Engineering
 
 <table>
+<tr>
+<td width="50%" valign="top">
+
+#### 🎛️ LAB 16 — مختبر أنظمة التحكم والتغذية الراجعة
+#### LAB 16 — Control Systems & Feedback Lab
+
+مختبر جامعي تفاعلي ضمن MURTAZA ENGINEERING & TECHNOLOGY LABS: استجابة خطوة مع قياس CSV وRMSE، دالة تحويل وRouth، Bode وNyquist وهوامش استقرار، محلّ جذور، PID مع تأخير وتشبع وضبط FOPDT، وفضاء حالة وAckermann، استيراد CSV وتصدير — حدود LTI موثقة.
+An interactive university lab in MURTAZA ENGINEERING & TECHNOLOGY LABS: step response with CSV measurement and RMSE, transfer functions and Routh, Bode/Nyquist stability margins, root locus, PID with delay, saturation and FOPDT tuning, and state space with Ackermann, CSV import and export — documented LTI limits.
+
+🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/lab-control-systems/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/lab-control-systems)
+
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 
