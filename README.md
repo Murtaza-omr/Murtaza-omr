@@ -136,6 +136,7 @@ Cybersecurity · Python Programming · Drone Engineering · AI Engineering · Co
 | [📡 LAB 07 — Digital Signal Processing Lab](https://murtaza-omr.github.io/lab-dsp/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-dsp?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-dsp) |
 | [🔌 LAB 08 — Electronics Circuit Simulator](https://murtaza-omr.github.io/lab-electronics-circuit/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-electronics-circuit?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-electronics-circuit) |
 | [👁️ LAB 09 — Computer Vision Research Lab](https://murtaza-omr.github.io/lab-computer-vision/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-computer-vision?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-computer-vision) |
+| [☀️ LAB 17 — Renewable Energy & Energy Storage Lab](https://murtaza-omr.github.io/lab-renewable-energy/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-renewable-energy?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-renewable-energy) |
 | [🎛️ LAB 16 — Control Systems & Feedback Lab](https://murtaza-omr.github.io/lab-control-systems/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-control-systems?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-control-systems) |
 | [🧪 LAB 15 — Materials Science & Mechanics of Materials Lab](https://murtaza-omr.github.io/lab-materials-mechanics/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-materials-mechanics?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-materials-mechanics) |
 | [⚡ LAB 14 — Power Systems & Electrical Machines Lab](https://murtaza-omr.github.io/lab-power-systems/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-power-systems?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-power-systems) |
@@ -1069,6 +1070,19 @@ Decode real ASTM F3411 drone Remote ID broadcasts from hex, base64 or a file: id
 ### 💻 هندسة الكمبيوتر | Computer Engineering
 
 <table>
+<tr>
+<td width="50%" valign="top">
+
+#### ☀️ LAB 17 — مختبر الطاقة المتجددة وتخزين الطاقة
+#### LAB 17 — Renewable Energy & Energy Storage Lab
+
+مختبر جامعي تفاعلي ضمن MURTAZA ENGINEERING & TECHNOLOGY LABS: خلية شمسية أحادية الصمام بمنحنيي I-V وP-V ونقطة قدرة قصوى، هندسة شمسية وكتلة هواء، توربين رياح بسقف Betz ومتوسط Weibull، بطارية بتكامل حالة شحن، استيراد CSV واقتصاد LCOE — حدود نموذج موثقة ونماذج تجريبية موسومة.
+An interactive university lab in MURTAZA ENGINEERING & TECHNOLOGY LABS: single-diode PV with I-V/P-V curves and MPP, solar geometry and air mass, Betz-capped wind turbine with Weibull mean, SOC battery integration, CSV import and LCOE economics — documented model limits and labelled empirical models.
+
+🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/lab-renewable-energy/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/lab-renewable-energy)
+
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 
