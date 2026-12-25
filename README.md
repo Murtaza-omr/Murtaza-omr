@@ -136,6 +136,7 @@ Cybersecurity · Python Programming · Drone Engineering · AI Engineering · Co
 | [📡 LAB 07 — Digital Signal Processing Lab](https://murtaza-omr.github.io/lab-dsp/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-dsp?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-dsp) |
 | [🔌 LAB 08 — Electronics Circuit Simulator](https://murtaza-omr.github.io/lab-electronics-circuit/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-electronics-circuit?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-electronics-circuit) |
 | [👁️ LAB 09 — Computer Vision Research Lab](https://murtaza-omr.github.io/lab-computer-vision/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-computer-vision?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-computer-vision) |
+| [🧪 LAB 15 — Materials Science & Mechanics of Materials Lab](https://murtaza-omr.github.io/lab-materials-mechanics/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-materials-mechanics?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-materials-mechanics) |
 | [⚡ LAB 14 — Power Systems & Electrical Machines Lab](https://murtaza-omr.github.io/lab-power-systems/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-power-systems?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-power-systems) |
 | [🌊 LAB 13 — Fluid Mechanics & Hydraulics Lab](https://murtaza-omr.github.io/lab-fluid-mechanics/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-fluid-mechanics?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-fluid-mechanics) |
 | [🔥 LAB 12 — Thermodynamics & Heat Transfer Lab](https://murtaza-omr.github.io/lab-thermodynamics-heat/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-thermodynamics-heat?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-thermodynamics-heat) |
@@ -1067,6 +1068,19 @@ Decode real ASTM F3411 drone Remote ID broadcasts from hex, base64 or a file: id
 ### 💻 هندسة الكمبيوتر | Computer Engineering
 
 <table>
+<tr>
+<td width="50%" valign="top">
+
+#### 🧪 LAB 15 — مختبر علم المواد وميكانيكا المواد
+#### LAB 15 — Materials Science & Mechanics of Materials Lab
+
+مختبر جامعي تفاعلي ضمن MURTAZA ENGINEERING & TECHNOLOGY LABS: اختبار شدّ بتحليل CSV فعلي وخضوع إزاحة 0.2% ومرونة ومتانة، دائرة مور وvon Mises وTresca، انحناء عوارض بمخططي قصّ وعزم، التواء أعمدة، كلال Basquin وGoodman وضرر Miner، واختيار مواد بمخطط Ashby، استيراد CSV وتصدير — حدود نموذج موثقة وقيم نموذجية موسومة.
+An interactive university lab in MURTAZA ENGINEERING & TECHNOLOGY LABS: tensile testing with genuine CSV analysis, 0.2% offset yield, resilience and toughness, Mohr's circle with von Mises and Tresca, beam bending with shear/moment diagrams, shaft torsion, Basquin/Goodman fatigue with Miner damage, and Ashby materials selection, CSV import and export — documented model limits and labelled typical values.
+
+🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/lab-materials-mechanics/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/lab-materials-mechanics)
+
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 
