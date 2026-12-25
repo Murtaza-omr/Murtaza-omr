@@ -136,6 +136,7 @@ Cybersecurity · Python Programming · Drone Engineering · AI Engineering · Co
 | [📡 LAB 07 — Digital Signal Processing Lab](https://murtaza-omr.github.io/lab-dsp/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-dsp?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-dsp) |
 | [🔌 LAB 08 — Electronics Circuit Simulator](https://murtaza-omr.github.io/lab-electronics-circuit/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-electronics-circuit?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-electronics-circuit) |
 | [👁️ LAB 09 — Computer Vision Research Lab](https://murtaza-omr.github.io/lab-computer-vision/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-computer-vision?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-computer-vision) |
+| [☢️ LAB 24 — Nuclear Engineering & Radiation Lab](https://murtaza-omr.github.io/lab-nuclear-radiation/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-nuclear-radiation?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-nuclear-radiation) |
 | [🩺 LAB 23 — Biomedical Engineering & Bioinstrumentation Lab](https://murtaza-omr.github.io/lab-biomedical-bioinstrumentation/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-biomedical-bioinstrumentation?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-biomedical-bioinstrumentation) |
 | [🔭 LAB 22 — Optical Engineering & Photonics Lab](https://murtaza-omr.github.io/lab-optics-photonics/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-optics-photonics?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-optics-photonics) |
 | [💧 LAB 21 — Environmental Engineering & Water Treatment Lab](https://murtaza-omr.github.io/lab-environmental-water/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-environmental-water?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-environmental-water) |
@@ -1076,6 +1077,19 @@ Decode real ASTM F3411 drone Remote ID broadcasts from hex, base64 or a file: id
 ### 💻 هندسة الكمبيوتر | Computer Engineering
 
 <table>
+<tr>
+<td width="50%" valign="top">
+
+#### ☢️ LAB 24 — مختبر الهندسة النووية والإشعاع
+#### LAB 24 — Nuclear Engineering & Radiation Lab
+
+مختبر جامعي تفاعلي ضمن MURTAZA ENGINEERING & TECHNOLOGY LABS: اضمحلال وسلاسل باتمان، تدريع وتوهين بتراكم مبسط موسوم، حركية نقطة إنهور تعليمية، انتشار نيوتروني أحادي المجموعة، جرعة وحماية ALARA، إحصاء عدّ وكوري، وملاءمة اضمحلال CSV — نماذج تعليمية موسومة وحدود موثقة.
+An interactive university lab in MURTAZA ENGINEERING & TECHNOLOGY LABS: decay and Bateman chains, shielding with labelled simplified buildup, educational inhour point kinetics, one-group neutron diffusion, dose and ALARA protection, counting statistics and Currie limits, and decay CSV fitting — labelled educational models with documented limits.
+
+🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/lab-nuclear-radiation/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/lab-nuclear-radiation)
+
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 
