@@ -136,6 +136,7 @@ Cybersecurity · Python Programming · Drone Engineering · AI Engineering · Co
 | [📡 LAB 07 — Digital Signal Processing Lab](https://murtaza-omr.github.io/lab-dsp/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-dsp?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-dsp) |
 | [🔌 LAB 08 — Electronics Circuit Simulator](https://murtaza-omr.github.io/lab-electronics-circuit/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-electronics-circuit?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-electronics-circuit) |
 | [👁️ LAB 09 — Computer Vision Research Lab](https://murtaza-omr.github.io/lab-computer-vision/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-computer-vision?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-computer-vision) |
+| [📡 LAB 20 — Telecommunications & Antenna Engineering Lab](https://murtaza-omr.github.io/lab-telecom-antennas/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-telecom-antennas?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-telecom-antennas) |
 | [🧱 LAB 19 — Geotechnical Engineering & Foundation Lab](https://murtaza-omr.github.io/lab-geotechnical-foundations/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-geotechnical-foundations?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-geotechnical-foundations) |
 | [⚗️ LAB 18 — Chemical Process Engineering Lab](https://murtaza-omr.github.io/lab-chemical-process/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-chemical-process?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-chemical-process) |
 | [☀️ LAB 17 — Renewable Energy & Energy Storage Lab](https://murtaza-omr.github.io/lab-renewable-energy/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-renewable-energy?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-renewable-energy) |
@@ -1072,6 +1073,19 @@ Decode real ASTM F3411 drone Remote ID broadcasts from hex, base64 or a file: id
 ### 💻 هندسة الكمبيوتر | Computer Engineering
 
 <table>
+<tr>
+<td width="50%" valign="top">
+
+#### 📡 LAB 20 — مختبر هندسة الاتصالات والهوائيات
+#### LAB 20 — Telecommunications & Antenna Engineering Lab
+
+مختبر جامعي تفاعلي ضمن MURTAZA ENGINEERING & TECHNOLOGY LABS: ميزانية رابط فرايس وخسارة فضاء حر وضوضاء حرارية، هوائيات ثنائي/أحادي قطب وطبق مكافئ ورقعة ونمط إشعاع، تعديل وBER بقناة AWGN وسعة شانون، انتشار لوغاريتمي وهاتا وخفوت رايلي ودوبلر، خط نقل ومطابقة VSWR، وانحدار قياسات RSSI من CSV — نماذج تقريبية موسومة وحدود موثقة.
+An interactive university lab in MURTAZA ENGINEERING & TECHNOLOGY LABS: Friis link budget with free-space loss and thermal noise, dipole/monopole/parabolic/patch antennas and radiation pattern, modulation BER over AWGN with Shannon capacity, log-distance and Hata propagation, Rayleigh fading and Doppler, transmission-line VSWR matching, and RSSI CSV regression — labelled approximate models with documented limits.
+
+🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/lab-telecom-antennas/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/lab-telecom-antennas)
+
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 
