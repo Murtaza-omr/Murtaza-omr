@@ -136,6 +136,7 @@ Cybersecurity · Python Programming · Drone Engineering · AI Engineering · Co
 | [📡 LAB 07 — Digital Signal Processing Lab](https://murtaza-omr.github.io/lab-dsp/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-dsp?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-dsp) |
 | [🔌 LAB 08 — Electronics Circuit Simulator](https://murtaza-omr.github.io/lab-electronics-circuit/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-electronics-circuit?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-electronics-circuit) |
 | [👁️ LAB 09 — Computer Vision Research Lab](https://murtaza-omr.github.io/lab-computer-vision/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-computer-vision?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-computer-vision) |
+| [🔭 LAB 22 — Optical Engineering & Photonics Lab](https://murtaza-omr.github.io/lab-optics-photonics/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-optics-photonics?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-optics-photonics) |
 | [💧 LAB 21 — Environmental Engineering & Water Treatment Lab](https://murtaza-omr.github.io/lab-environmental-water/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-environmental-water?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-environmental-water) |
 | [📡 LAB 20 — Telecommunications & Antenna Engineering Lab](https://murtaza-omr.github.io/lab-telecom-antennas/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-telecom-antennas?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-telecom-antennas) |
 | [🧱 LAB 19 — Geotechnical Engineering & Foundation Lab](https://murtaza-omr.github.io/lab-geotechnical-foundations/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-geotechnical-foundations?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-geotechnical-foundations) |
@@ -1074,6 +1075,19 @@ Decode real ASTM F3411 drone Remote ID broadcasts from hex, base64 or a file: id
 ### 💻 هندسة الكمبيوتر | Computer Engineering
 
 <table>
+<tr>
+<td width="50%" valign="top">
+
+#### 🔭 LAB 22 — مختبر الهندسة البصرية والفوتونيات
+#### LAB 22 — Optical Engineering & Photonics Lab
+
+مختبر جامعي تفاعلي ضمن MURTAZA ENGINEERING & TECHNOLOGY LABS: انكسار سنيل وفريسنل وبروستر وانعكاس كلي، عدسة رقيقة وAiry وعمق مجال مبسط موسوم، حيود sinc²·cos² ومحززة وقدرة فصل، حزمة غاوسية ورايلي، ليف بصري NA/V وخسارة dB، غشاء رقيق وتماسك ومايكلسون، إشعاعية وكاشف واستجابية وضوضاء طلقة وSNR، وطيف CSV بذروة وFWHM ومركز ثقل — نماذج مبسطة موسومة وحدود موثقة.
+An interactive university lab in MURTAZA ENGINEERING & TECHNOLOGY LABS: Snell refraction, Fresnel, Brewster and total internal reflection, thin lens, Airy disc and labelled simplified depth of field, sinc²·cos² diffraction, grating and resolving power, Gaussian beam and Rayleigh range, optical fibre NA/V and dB loss, thin film, coherence and Michelson, radiometry, detector responsivity, shot noise and SNR, and spectrum CSV with peak, FWHM and centroid — labelled simplified models with documented limits.
+
+🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/lab-optics-photonics/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/lab-optics-photonics)
+
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 
