@@ -136,6 +136,7 @@ Cybersecurity · Python Programming · Drone Engineering · AI Engineering · Co
 | [📡 LAB 07 — Digital Signal Processing Lab](https://murtaza-omr.github.io/lab-dsp/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-dsp?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-dsp) |
 | [🔌 LAB 08 — Electronics Circuit Simulator](https://murtaza-omr.github.io/lab-electronics-circuit/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-electronics-circuit?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-electronics-circuit) |
 | [👁️ LAB 09 — Computer Vision Research Lab](https://murtaza-omr.github.io/lab-computer-vision/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-computer-vision?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-computer-vision) |
+| [🧱 LAB 19 — Geotechnical Engineering & Foundation Lab](https://murtaza-omr.github.io/lab-geotechnical-foundations/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-geotechnical-foundations?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-geotechnical-foundations) |
 | [⚗️ LAB 18 — Chemical Process Engineering Lab](https://murtaza-omr.github.io/lab-chemical-process/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-chemical-process?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-chemical-process) |
 | [☀️ LAB 17 — Renewable Energy & Energy Storage Lab](https://murtaza-omr.github.io/lab-renewable-energy/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-renewable-energy?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-renewable-energy) |
 | [🎛️ LAB 16 — Control Systems & Feedback Lab](https://murtaza-omr.github.io/lab-control-systems/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-control-systems?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-control-systems) |
@@ -1071,6 +1072,19 @@ Decode real ASTM F3411 drone Remote ID broadcasts from hex, base64 or a file: id
 ### 💻 هندسة الكمبيوتر | Computer Engineering
 
 <table>
+<tr>
+<td width="50%" valign="top">
+
+#### 🧱 LAB 19 — مختبر الهندسة الجيوتقنية والأساسات
+#### LAB 19 — Geotechnical Engineering & Foundation Lab
+
+مختبر جامعي تفاعلي ضمن MURTAZA ENGINEERING & TECHNOLOGY LABS: علاقات طور وتصنيف USCS مبسط موسوم، دمك ونفاذية دارسي وإجهاد فعال، هبوط انضغاط تيرزاغي، قص مور–كولومب، قدرة تحمل ميرهوف وضغط رانكين وثبات منحدر، وانحدار قص مباشر/بروكتور من CSV — حدود نموذج موثقة.
+An interactive university lab in MURTAZA ENGINEERING & TECHNOLOGY LABS: phase relations and labelled simplified USCS, compaction, Darcy permeability and effective stress, Terzaghi consolidation, Mohr-Coulomb shear, Meyerhof bearing capacity, Rankine pressure and slope stability, and direct-shear/Proctor CSV regression — documented model limits.
+
+🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/lab-geotechnical-foundations/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/lab-geotechnical-foundations)
+
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 
