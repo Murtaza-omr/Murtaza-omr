@@ -136,6 +136,7 @@ Cybersecurity · Python Programming · Drone Engineering · AI Engineering · Co
 | [📡 LAB 07 — Digital Signal Processing Lab](https://murtaza-omr.github.io/lab-dsp/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-dsp?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-dsp) |
 | [🔌 LAB 08 — Electronics Circuit Simulator](https://murtaza-omr.github.io/lab-electronics-circuit/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-electronics-circuit?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-electronics-circuit) |
 | [👁️ LAB 09 — Computer Vision Research Lab](https://murtaza-omr.github.io/lab-computer-vision/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-computer-vision?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-computer-vision) |
+| [🛰️ LAB 25 — Orbital Mechanics & Space Systems Lab](https://murtaza-omr.github.io/lab-orbital-mechanics/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-orbital-mechanics?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-orbital-mechanics) |
 | [☢️ LAB 24 — Nuclear Engineering & Radiation Lab](https://murtaza-omr.github.io/lab-nuclear-radiation/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-nuclear-radiation?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-nuclear-radiation) |
 | [🩺 LAB 23 — Biomedical Engineering & Bioinstrumentation Lab](https://murtaza-omr.github.io/lab-biomedical-bioinstrumentation/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-biomedical-bioinstrumentation?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-biomedical-bioinstrumentation) |
 | [🔭 LAB 22 — Optical Engineering & Photonics Lab](https://murtaza-omr.github.io/lab-optics-photonics/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-optics-photonics?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-optics-photonics) |
@@ -1077,6 +1078,19 @@ Decode real ASTM F3411 drone Remote ID broadcasts from hex, base64 or a file: id
 ### 💻 هندسة الكمبيوتر | Computer Engineering
 
 <table>
+<tr>
+<td width="50%" valign="top">
+
+#### 🛰️ LAB 25 — مختبر ميكانيكا المدارات وأنظمة الفضاء
+#### LAB 25 — Orbital Mechanics & Space Systems Lab
+
+مختبر جامعي تفاعلي ضمن MURTAZA ENGINEERING & TECHNOLOGY LABS: مدار كبلر بحلّال نيوتن، انتقال هوهمان مقابل ثنائي القطع الناقص، معادلة الصاروخ والتدرج المرحلي، متجه حالة إلى عناصر مدارية، اضطراب J2 واضمحلال سحب، رؤية محطة أرضية ودوبلر، وإفيميرس CSV — نماذج تعليمية موسومة وحدود موثقة، تعليمي فقط لا تصميم مهمات.
+An interactive university lab in MURTAZA ENGINEERING & TECHNOLOGY LABS: Kepler orbit with Newton solver, Hohmann vs bi-elliptic transfer, rocket equation and staging, state-vector to elements, J2 perturbation and drag decay, ground-station visibility and Doppler, and CSV ephemeris — labelled educational models with documented limits, educational only not mission design.
+
+🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/lab-orbital-mechanics/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/lab-orbital-mechanics)
+
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 
