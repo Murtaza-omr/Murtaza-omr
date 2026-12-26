@@ -136,6 +136,7 @@ Cybersecurity · Python Programming · Drone Engineering · AI Engineering · Co
 | [📡 LAB 07 — Digital Signal Processing Lab](https://murtaza-omr.github.io/lab-dsp/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-dsp?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-dsp) |
 | [🔌 LAB 08 — Electronics Circuit Simulator](https://murtaza-omr.github.io/lab-electronics-circuit/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-electronics-circuit?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-electronics-circuit) |
 | [👁️ LAB 09 — Computer Vision Research Lab](https://murtaza-omr.github.io/lab-computer-vision/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-computer-vision?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-computer-vision) |
+| [⚓ LAB 30 — Marine Engineering & Naval Architecture Lab](https://murtaza-omr.github.io/lab-marine-naval/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-marine-naval?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-marine-naval) |
 | [🚆 LAB 29 — Railway Engineering & Train Dynamics Lab](https://murtaza-omr.github.io/lab-railway-dynamics/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-railway-dynamics?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-railway-dynamics) |
 | [🔊 LAB 28 — Acoustics Engineering & Noise Control Lab](https://murtaza-omr.github.io/lab-acoustics-noise/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-acoustics-noise?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-acoustics-noise) |
 | [🚗 LAB 27 — Vehicle Dynamics & Automotive Engineering Lab](https://murtaza-omr.github.io/lab-vehicle-dynamics/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-vehicle-dynamics?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-vehicle-dynamics) |
@@ -1082,6 +1083,19 @@ Decode real ASTM F3411 drone Remote ID broadcasts from hex, base64 or a file: id
 ### 💻 هندسة الكمبيوتر | Computer Engineering
 
 <table>
+<tr>
+<td width="50%" valign="top">
+
+#### ⚓ LAB 30 — مختبر الهندسة البحرية ومعمارية السفن
+#### LAB 30 — Marine Engineering & Naval Architecture Lab
+
+مختبر جامعي تفاعلي ضمن MURTAZA ENGINEERING & TECHNOLOGY LABS: هيدروستاتيكا واستقرار ابتدائي GM، مقاومة وقدرة بخط احتكاك ITTC-57، معاملات رفّاص وفحص تكهف موسوم، أمواج مياه عميقة واستجابة مبسطة، قوة دفة وطاقة رسو، وانحدار سرعة–قدرة من تجارب بحرية CSV — نماذج تعليمية موسومة وحدود موثقة، تعليمي فقط لا تصميم سفن ولا تصنيف ولا سلامة.
+An interactive university lab in MURTAZA ENGINEERING & TECHNOLOGY LABS: hydrostatics and initial stability GM, resistance and powering with the ITTC-57 friction line, propeller coefficients with labelled cavitation screening, deep-water waves with simplified response, rudder force and berthing energy, and sea-trial speed–power CSV regression — labelled educational models with documented limits, educational only not ship design, classification or safety certification.
+
+🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/lab-marine-naval/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/lab-marine-naval)
+
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 
