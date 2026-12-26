@@ -136,6 +136,7 @@ Cybersecurity · Python Programming · Drone Engineering · AI Engineering · Co
 | [📡 LAB 07 — Digital Signal Processing Lab](https://murtaza-omr.github.io/lab-dsp/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-dsp?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-dsp) |
 | [🔌 LAB 08 — Electronics Circuit Simulator](https://murtaza-omr.github.io/lab-electronics-circuit/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-electronics-circuit?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-electronics-circuit) |
 | [👁️ LAB 09 — Computer Vision Research Lab](https://murtaza-omr.github.io/lab-computer-vision/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-computer-vision?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-computer-vision) |
+| [🛢️ LAB 32 — Petroleum & Reservoir Engineering Lab](https://murtaza-omr.github.io/lab-petroleum-reservoir/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-petroleum-reservoir?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-petroleum-reservoir) |
 | [🏭 LAB 31 — Industrial Engineering & Operations Research Lab](https://murtaza-omr.github.io/lab-industrial-operations/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-industrial-operations?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-industrial-operations) |
 | [⚓ LAB 30 — Marine Engineering & Naval Architecture Lab](https://murtaza-omr.github.io/lab-marine-naval/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-marine-naval?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-marine-naval) |
 | [🚆 LAB 29 — Railway Engineering & Train Dynamics Lab](https://murtaza-omr.github.io/lab-railway-dynamics/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-railway-dynamics?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-railway-dynamics) |
@@ -1084,6 +1085,19 @@ Decode real ASTM F3411 drone Remote ID broadcasts from hex, base64 or a file: id
 ### 💻 هندسة الكمبيوتر | Computer Engineering
 
 <table>
+<tr>
+<td width="50%" valign="top">
+
+#### 🛢️ LAB 32 — مختبر هندسة النفط والمكامن
+#### LAB 32 — Petroleum & Reservoir Engineering Lab
+
+مختبر جامعي تفاعلي ضمن MURTAZA ENGINEERING & TECHNOLOGY LABS: تدفق دارسي شعاعي وIPR فوغل مركّب موسوم، OOIP حجمي وعامل استخلاص، انحدار Arps وEUR، اختبار بئر Horner، نفاذية نسبية Corey وكسر تدفق، وتحليل إنتاج CSV صارم — نماذج تعليمية موسومة وحدود موثقة، تعليمي فقط لا تصميم آبار ولا تقييم احتياطي رسمي.
+An interactive university lab in MURTAZA ENGINEERING & TECHNOLOGY LABS: radial Darcy flow and labelled composite Vogel IPR, volumetric OOIP and recovery factor, Arps decline and EUR, Horner well test, Corey relative permeability and fractional flow, and strict CSV production analysis — labelled educational models with documented limits, educational only not well design or official reserves evaluation.
+
+🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/lab-petroleum-reservoir/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/lab-petroleum-reservoir)
+
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 
