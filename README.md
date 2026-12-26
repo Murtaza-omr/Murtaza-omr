@@ -136,6 +136,7 @@ Cybersecurity · Python Programming · Drone Engineering · AI Engineering · Co
 | [📡 LAB 07 — Digital Signal Processing Lab](https://murtaza-omr.github.io/lab-dsp/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-dsp?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-dsp) |
 | [🔌 LAB 08 — Electronics Circuit Simulator](https://murtaza-omr.github.io/lab-electronics-circuit/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-electronics-circuit?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-electronics-circuit) |
 | [👁️ LAB 09 — Computer Vision Research Lab](https://murtaza-omr.github.io/lab-computer-vision/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-computer-vision?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-computer-vision) |
+| [🔊 LAB 28 — Acoustics Engineering & Noise Control Lab](https://murtaza-omr.github.io/lab-acoustics-noise/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-acoustics-noise?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-acoustics-noise) |
 | [🚗 LAB 27 — Vehicle Dynamics & Automotive Engineering Lab](https://murtaza-omr.github.io/lab-vehicle-dynamics/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-vehicle-dynamics?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-vehicle-dynamics) |
 | [〰️ LAB 26 — Mechanical Vibrations & Rotordynamics Lab](https://murtaza-omr.github.io/lab-mechanical-vibrations/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-mechanical-vibrations?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-mechanical-vibrations) |
 | [🛰️ LAB 25 — Orbital Mechanics & Space Systems Lab](https://murtaza-omr.github.io/lab-orbital-mechanics/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-orbital-mechanics?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-orbital-mechanics) |
@@ -1080,6 +1081,19 @@ Decode real ASTM F3411 drone Remote ID broadcasts from hex, base64 or a file: id
 ### 💻 هندسة الكمبيوتر | Computer Engineering
 
 <table>
+<tr>
+<td width="50%" valign="top">
+
+#### 🔊 LAB 28 — مختبر هندسة الصوتيات والتحكم بالضوضاء
+#### LAB 28 — Acoustics Engineering & Noise Control Lab
+
+مختبر جامعي تفاعلي ضمن MURTAZA ENGINEERING & TECHNOLOGY LABS: صوتيات غرف بزمن ارتداد RT60 بسابين وإيرينغ وامتصاص مواد، انتشار SPL، تحكم بالضوضاء وحواجز، جرعة سمع وLeq، وتحليل طيف CSV — نماذج تعليمية موسومة وحدود موثقة، تعليمي فقط لا تصميم صوتي.
+An interactive university lab in MURTAZA ENGINEERING & TECHNOLOGY LABS: room acoustics with Sabine and Eyring RT60 and material absorption, SPL propagation, noise control and barriers, hearing dose and Leq, and CSV spectrum analysis — labelled educational models with documented limits, educational only not acoustic design.
+
+🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/lab-acoustics-noise/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/lab-acoustics-noise)
+
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 
