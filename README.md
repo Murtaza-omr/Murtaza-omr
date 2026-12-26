@@ -136,6 +136,7 @@ Cybersecurity · Python Programming · Drone Engineering · AI Engineering · Co
 | [📡 LAB 07 — Digital Signal Processing Lab](https://murtaza-omr.github.io/lab-dsp/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-dsp?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-dsp) |
 | [🔌 LAB 08 — Electronics Circuit Simulator](https://murtaza-omr.github.io/lab-electronics-circuit/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-electronics-circuit?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-electronics-circuit) |
 | [👁️ LAB 09 — Computer Vision Research Lab](https://murtaza-omr.github.io/lab-computer-vision/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-computer-vision?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-computer-vision) |
+| [🏭 LAB 31 — Industrial Engineering & Operations Research Lab](https://murtaza-omr.github.io/lab-industrial-operations/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-industrial-operations?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-industrial-operations) |
 | [⚓ LAB 30 — Marine Engineering & Naval Architecture Lab](https://murtaza-omr.github.io/lab-marine-naval/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-marine-naval?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-marine-naval) |
 | [🚆 LAB 29 — Railway Engineering & Train Dynamics Lab](https://murtaza-omr.github.io/lab-railway-dynamics/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-railway-dynamics?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-railway-dynamics) |
 | [🔊 LAB 28 — Acoustics Engineering & Noise Control Lab](https://murtaza-omr.github.io/lab-acoustics-noise/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-acoustics-noise?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-acoustics-noise) |
@@ -1083,6 +1084,19 @@ Decode real ASTM F3411 drone Remote ID broadcasts from hex, base64 or a file: id
 ### 💻 هندسة الكمبيوتر | Computer Engineering
 
 <table>
+<tr>
+<td width="50%" valign="top">
+
+#### 🏭 LAB 31 — مختبر الهندسة الصناعية وبحوث العمليات
+#### LAB 31 — Industrial Engineering & Operations Research Lab
+
+مختبر جامعي تفاعلي ضمن MURTAZA ENGINEERING & TECHNOLOGY LABS: طوابير M/M/c بإرلانغ-C، مخزون EOQ/EPQ وبائع صحف، ضبط جودة SPC بـCp/Cpk، موازنة خط وOEE، برمجة خطية بمتغيرين، وتنبؤ طلب CSV صارم — نماذج تعليمية موسومة وحدود موثقة، تعليمي فقط لا اعتماد إنتاج أو جودة أو استثمار.
+An interactive university lab in MURTAZA ENGINEERING & TECHNOLOGY LABS: M/M/c Erlang-C queues, EOQ/EPQ and newsvendor inventory, SPC Cp/Cpk quality, line balancing and OEE, two-variable linear programming, and strict CSV demand forecasting — labelled educational models with documented limits, educational only not production, quality or investment certification.
+
+🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/lab-industrial-operations/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/lab-industrial-operations)
+
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 
