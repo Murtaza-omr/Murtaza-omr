@@ -136,6 +136,7 @@ Cybersecurity · Python Programming · Drone Engineering · AI Engineering · Co
 | [📡 LAB 07 — Digital Signal Processing Lab](https://murtaza-omr.github.io/lab-dsp/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-dsp?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-dsp) |
 | [🔌 LAB 08 — Electronics Circuit Simulator](https://murtaza-omr.github.io/lab-electronics-circuit/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-electronics-circuit?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-electronics-circuit) |
 | [👁️ LAB 09 — Computer Vision Research Lab](https://murtaza-omr.github.io/lab-computer-vision/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-computer-vision?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-computer-vision) |
+| [〰️ LAB 26 — Mechanical Vibrations & Rotordynamics Lab](https://murtaza-omr.github.io/lab-mechanical-vibrations/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-mechanical-vibrations?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-mechanical-vibrations) |
 | [🛰️ LAB 25 — Orbital Mechanics & Space Systems Lab](https://murtaza-omr.github.io/lab-orbital-mechanics/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-orbital-mechanics?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-orbital-mechanics) |
 | [☢️ LAB 24 — Nuclear Engineering & Radiation Lab](https://murtaza-omr.github.io/lab-nuclear-radiation/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-nuclear-radiation?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-nuclear-radiation) |
 | [🩺 LAB 23 — Biomedical Engineering & Bioinstrumentation Lab](https://murtaza-omr.github.io/lab-biomedical-bioinstrumentation/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-biomedical-bioinstrumentation?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-biomedical-bioinstrumentation) |
@@ -1078,6 +1079,19 @@ Decode real ASTM F3411 drone Remote ID broadcasts from hex, base64 or a file: id
 ### 💻 هندسة الكمبيوتر | Computer Engineering
 
 <table>
+<tr>
+<td width="50%" valign="top">
+
+#### 〰️ LAB 26 — مختبر الاهتزازات الميكانيكية وديناميكا الدوّارات
+#### LAB 26 — Mechanical Vibrations & Rotordynamics Lab
+
+مختبر جامعي تفاعلي ضمن MURTAZA ENGINEERING & TECHNOLOGY LABS: درجة حرية واحدة ودرجتان، إثارة توافقية وعزل اهتزاز، عوارض وأشكال أنماط، دوّار Jeffcott وسرعة حرجة، موازنة أحادية وثنائية المستوى، وتحليل قياس CSV — نماذج تعليمية موسومة وحدود موثقة.
+An interactive university lab in MURTAZA ENGINEERING & TECHNOLOGY LABS: single and two degree-of-freedom systems, harmonic excitation and isolation, beams and mode shapes, Jeffcott rotor critical speed, single and two-plane balancing, and CSV measurement analysis — labelled educational models with documented limits.
+
+🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/lab-mechanical-vibrations/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/lab-mechanical-vibrations)
+
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 
