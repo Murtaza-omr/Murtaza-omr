@@ -136,6 +136,7 @@ Cybersecurity · Python Programming · Drone Engineering · AI Engineering · Co
 | [📡 LAB 07 — Digital Signal Processing Lab](https://murtaza-omr.github.io/lab-dsp/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-dsp?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-dsp) |
 | [🔌 LAB 08 — Electronics Circuit Simulator](https://murtaza-omr.github.io/lab-electronics-circuit/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-electronics-circuit?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-electronics-circuit) |
 | [👁️ LAB 09 — Computer Vision Research Lab](https://murtaza-omr.github.io/lab-computer-vision/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-computer-vision?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-computer-vision) |
+| [🌍 LAB 33 — Earthquake & Seismic Engineering Lab](https://murtaza-omr.github.io/lab-earthquake-seismic/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-earthquake-seismic?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-earthquake-seismic) |
 | [🛢️ LAB 32 — Petroleum & Reservoir Engineering Lab](https://murtaza-omr.github.io/lab-petroleum-reservoir/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-petroleum-reservoir?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-petroleum-reservoir) |
 | [🏭 LAB 31 — Industrial Engineering & Operations Research Lab](https://murtaza-omr.github.io/lab-industrial-operations/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-industrial-operations?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-industrial-operations) |
 | [⚓ LAB 30 — Marine Engineering & Naval Architecture Lab](https://murtaza-omr.github.io/lab-marine-naval/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-marine-naval?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-marine-naval) |
@@ -1085,6 +1086,19 @@ Decode real ASTM F3411 drone Remote ID broadcasts from hex, base64 or a file: id
 ### 💻 هندسة الكمبيوتر | Computer Engineering
 
 <table>
+<tr>
+<td width="50%" valign="top">
+
+#### 🌍 LAB 33 — مختبر هندسة الزلازل والهندسة الزلزالية
+#### LAB 33 — Earthquake & Seismic Engineering Lab
+
+مختبر جامعي تفاعلي ضمن MURTAZA ENGINEERING & TECHNOLOGY LABS: حركة أرضية اصطناعية موسومة أو CSV صارم مع PGA وشدة أرياس، استجابة SDOF بـNewmark، طيف استجابة من الحركة، مطيلية وهيستيريسيس ثنائية، عزل قاعدة، وفحص تمييع Seed–Idriss مبسّط موسوم — نماذج تعليمية موسومة وحدود موثقة، تعليمي فقط ليس تصميماً إنشائياً ولا تقييم سلامة مبانٍ.
+An interactive university lab in MURTAZA ENGINEERING & TECHNOLOGY LABS: labelled synthetic ground motion or strict CSV with PGA and Arias intensity, Newmark SDOF response, motion response spectrum, bilinear ductility and hysteresis, base isolation, and labelled simplified Seed–Idriss liquefaction screening — labelled educational models with documented limits, educational only not structural design or building safety assessment.
+
+🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/lab-earthquake-seismic/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/lab-earthquake-seismic)
+
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 
