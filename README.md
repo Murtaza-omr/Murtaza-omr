@@ -136,6 +136,7 @@ Cybersecurity · Python Programming · Drone Engineering · AI Engineering · Co
 | [📡 LAB 07 — Digital Signal Processing Lab](https://murtaza-omr.github.io/lab-dsp/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-dsp?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-dsp) |
 | [🔌 LAB 08 — Electronics Circuit Simulator](https://murtaza-omr.github.io/lab-electronics-circuit/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-electronics-circuit?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-electronics-circuit) |
 | [👁️ LAB 09 — Computer Vision Research Lab](https://murtaza-omr.github.io/lab-computer-vision/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-computer-vision?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-computer-vision) |
+| [🚗 LAB 27 — Vehicle Dynamics & Automotive Engineering Lab](https://murtaza-omr.github.io/lab-vehicle-dynamics/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-vehicle-dynamics?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-vehicle-dynamics) |
 | [〰️ LAB 26 — Mechanical Vibrations & Rotordynamics Lab](https://murtaza-omr.github.io/lab-mechanical-vibrations/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-mechanical-vibrations?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-mechanical-vibrations) |
 | [🛰️ LAB 25 — Orbital Mechanics & Space Systems Lab](https://murtaza-omr.github.io/lab-orbital-mechanics/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-orbital-mechanics?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-orbital-mechanics) |
 | [☢️ LAB 24 — Nuclear Engineering & Radiation Lab](https://murtaza-omr.github.io/lab-nuclear-radiation/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-nuclear-radiation?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-nuclear-radiation) |
@@ -1079,6 +1080,19 @@ Decode real ASTM F3411 drone Remote ID broadcasts from hex, base64 or a file: id
 ### 💻 هندسة الكمبيوتر | Computer Engineering
 
 <table>
+<tr>
+<td width="50%" valign="top">
+
+#### 🚗 LAB 27 — مختبر ديناميكا المركبات وهندسة السيارات
+#### LAB 27 — Vehicle Dynamics & Automotive Engineering Lab
+
+مختبر جامعي تفاعلي ضمن MURTAZA ENGINEERING & TECHNOLOGY LABS: أداء طولي مسقوف بالجر، كبح وانتقال حمل، انعطاف نموذج دراجة، إطار Pacejka مبسط موسوم، تعليق ربع سيارة، منظومة دفع، وتحليل أثر سرعة CSV — نماذج تعليمية موسومة وحدود موثقة.
+An interactive university lab in MURTAZA ENGINEERING & TECHNOLOGY LABS: traction-capped longitudinal performance, braking and load transfer, bicycle-model cornering, labelled simplified Pacejka tire, quarter-car suspension, drivetrain, and CSV speed-trace analysis — labelled educational models with documented limits.
+
+🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/lab-vehicle-dynamics/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/lab-vehicle-dynamics)
+
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 
