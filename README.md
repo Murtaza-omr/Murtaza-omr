@@ -136,6 +136,7 @@ Cybersecurity · Python Programming · Drone Engineering · AI Engineering · Co
 | [📡 LAB 07 — Digital Signal Processing Lab](https://murtaza-omr.github.io/lab-dsp/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-dsp?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-dsp) |
 | [🔌 LAB 08 — Electronics Circuit Simulator](https://murtaza-omr.github.io/lab-electronics-circuit/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-electronics-circuit?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-electronics-circuit) |
 | [👁️ LAB 09 — Computer Vision Research Lab](https://murtaza-omr.github.io/lab-computer-vision/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-computer-vision?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-computer-vision) |
+| [💧 LAB 34 — Hydrology & Water Resources Engineering Lab](https://murtaza-omr.github.io/lab-hydrology-water-resources/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-hydrology-water-resources?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-hydrology-water-resources) |
 | [🌍 LAB 33 — Earthquake & Seismic Engineering Lab](https://murtaza-omr.github.io/lab-earthquake-seismic/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-earthquake-seismic?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-earthquake-seismic) |
 | [🛢️ LAB 32 — Petroleum & Reservoir Engineering Lab](https://murtaza-omr.github.io/lab-petroleum-reservoir/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-petroleum-reservoir?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-petroleum-reservoir) |
 | [🏭 LAB 31 — Industrial Engineering & Operations Research Lab](https://murtaza-omr.github.io/lab-industrial-operations/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-industrial-operations?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-industrial-operations) |
@@ -1086,6 +1087,19 @@ Decode real ASTM F3411 drone Remote ID broadcasts from hex, base64 or a file: id
 ### 💻 هندسة الكمبيوتر | Computer Engineering
 
 <table>
+<tr>
+<td width="50%" valign="top">
+
+#### 💧 LAB 34 — مختبر الهيدرولوجيا وهندسة الموارد المائية
+#### LAB 34 — Hydrology & Water Resources Engineering Lab
+
+مختبر جامعي تفاعلي ضمن MURTAZA ENGINEERING & TECHNOLOGY LABS: منحنيات IDF وطريقة Rational وزمن تركيز Kirpich، جريان SCS-CN مع تصحيح AMC، التفاف هيدروغراف وحدة، توجيه Muskingum بفحص استقرار، تكرار فيضان Weibull/Gumbel، هبوط Theis وDupuit، تخزين Rippl وCSV صارم — نماذج تعليمية موسومة وحدود موثقة، تعليمي فقط ليس تصميماً هيدرولوجياً ولا دراسة فيضان ولا سلامة سدود أو آبار ولا مطابقة كود.
+An interactive university lab in MURTAZA ENGINEERING & TECHNOLOGY LABS: IDF curves with the Rational method and Kirpich time of concentration, SCS-CN runoff with AMC adjustment, unit-hydrograph convolution, Muskingum routing with stability checks, Weibull/Gumbel flood frequency, Theis and Dupuit drawdown, Rippl storage and strict CSV — labelled educational models with documented limits, educational only not hydrologic design, a flood study, dam or well safety, or code compliance.
+
+🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/lab-hydrology-water-resources/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/lab-hydrology-water-resources)
+
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 
