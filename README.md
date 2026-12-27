@@ -136,6 +136,7 @@ Cybersecurity · Python Programming · Drone Engineering · AI Engineering · Co
 | [📡 LAB 07 — Digital Signal Processing Lab](https://murtaza-omr.github.io/lab-dsp/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-dsp?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-dsp) |
 | [🔌 LAB 08 — Electronics Circuit Simulator](https://murtaza-omr.github.io/lab-electronics-circuit/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-electronics-circuit?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-electronics-circuit) |
 | [👁️ LAB 09 — Computer Vision Research Lab](https://murtaza-omr.github.io/lab-computer-vision/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-computer-vision?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-computer-vision) |
+| [🌱 LAB 41 — Agricultural & Irrigation Engineering Lab](https://murtaza-omr.github.io/lab-agricultural-irrigation/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-agricultural-irrigation?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-agricultural-irrigation) |
 | [⛏️ LAB 40 — Mining Engineering & Mineral Processing Lab](https://murtaza-omr.github.io/lab-mining-mineral-processing/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-mining-mineral-processing?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-mining-mineral-processing) |
 | [🔬 LAB 39 — Semiconductor Devices & VLSI Engineering Lab](https://murtaza-omr.github.io/lab-semiconductor-vlsi/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-semiconductor-vlsi?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-semiconductor-vlsi) |
 | [🤖 LAB 38 — Mechatronics & Embedded Systems Engineering Lab](https://murtaza-omr.github.io/lab-mechatronics-embedded/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-mechatronics-embedded?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-mechatronics-embedded) |
@@ -1093,6 +1094,19 @@ Decode real ASTM F3411 drone Remote ID broadcasts from hex, base64 or a file: id
 ### 💻 هندسة الكمبيوتر | Computer Engineering
 
 <table>
+<tr>
+<td width="50%" valign="top">
+
+#### 🌱 LAB 41 — مختبر الهندسة الزراعية وهندسة الري
+#### LAB 41 — Agricultural & Irrigation Engineering Lab
+
+مختبر جامعي تفاعلي ضمن MURTAZA ENGINEERING & TECHNOLOGY LABS: FAO-56 Penman–Monteith ET0 كاملة، احتياج محصول Kc وغسيل أملاح، موازنة ماء تربة TAW/RAW ومحاكاة يومية، ري بالتنقيط Hazen–Williams وChristiansen، رش ومحور مركزي، مضخة وTDH وطاقة وتحجيم شمسي مبسّط موسوم، صرف Hooghoudt مبسّط موسوم، استجابة غلة FAO Ky، وCSV طقس يومي صارم، لوحة 18 مؤشراً وتصدير CSV/JSON — نماذج تعليمية موسومة وحدود موثقة، تعليمي فقط ليس تصميم ري نهائياً.
+An interactive university lab in MURTAZA ENGINEERING & TECHNOLOGY LABS: full FAO-56 Penman-Monteith ET0, Kc crop requirement and salt leaching, soil-water TAW/RAW balance with daily simulation, drip Hazen-Williams and Christiansen uniformity, sprinkler and centre pivot, pump TDH, energy and labelled simplified solar sizing, labelled simplified Hooghoudt drainage, FAO Ky yield response, and strict daily-weather CSV, an 18-indicator dashboard and CSV/JSON export — labelled educational models with documented limits, educational only not final irrigation design.
+
+🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/lab-agricultural-irrigation/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/lab-agricultural-irrigation)
+
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 
