@@ -136,6 +136,7 @@ Cybersecurity · Python Programming · Drone Engineering · AI Engineering · Co
 | [📡 LAB 07 — Digital Signal Processing Lab](https://murtaza-omr.github.io/lab-dsp/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-dsp?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-dsp) |
 | [🔌 LAB 08 — Electronics Circuit Simulator](https://murtaza-omr.github.io/lab-electronics-circuit/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-electronics-circuit?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-electronics-circuit) |
 | [👁️ LAB 09 — Computer Vision Research Lab](https://murtaza-omr.github.io/lab-computer-vision/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-computer-vision?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-computer-vision) |
+| [🔥 LAB 42 — Fire Protection & Life Safety Engineering Lab](https://murtaza-omr.github.io/lab-fire-protection-life-safety/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-fire-protection-life-safety?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-fire-protection-life-safety) |
 | [🌱 LAB 41 — Agricultural & Irrigation Engineering Lab](https://murtaza-omr.github.io/lab-agricultural-irrigation/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-agricultural-irrigation?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-agricultural-irrigation) |
 | [⛏️ LAB 40 — Mining Engineering & Mineral Processing Lab](https://murtaza-omr.github.io/lab-mining-mineral-processing/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-mining-mineral-processing?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-mining-mineral-processing) |
 | [🔬 LAB 39 — Semiconductor Devices & VLSI Engineering Lab](https://murtaza-omr.github.io/lab-semiconductor-vlsi/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-semiconductor-vlsi?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-semiconductor-vlsi) |
@@ -1094,6 +1095,19 @@ Decode real ASTM F3411 drone Remote ID broadcasts from hex, base64 or a file: id
 ### 💻 هندسة الكمبيوتر | Computer Engineering
 
 <table>
+<tr>
+<td width="50%" valign="top">
+
+#### 🔥 LAB 42 — مختبر هندسة الحماية من الحريق وسلامة الأرواح
+#### LAB 42 — Fire Protection & Life Safety Engineering Lab
+
+مختبر جامعي تفاعلي ضمن MURTAZA ENGINEERING & TECHNOLOGY LABS: مختبر جامعي تفاعلي: نمو حريق t² بأصناف α وطاقة تحليلية وكتلة وقود، اشتعال شامل Thomas/McCaffrey وحرارة طبقة MQH مبسّطة موسومة، عمود دخان Heskestad بفرع zl وعادم طبقة وتكامل نزول امتلاء وتهوية طبيعية، كشف حراري RTI بتكامل عددي تحت نفث Alpert مبسّط موسوم وبطارية إنذار، رشاشات K-factor وHazen–Williams ونقطة مضخة مبسّطة موسومة وخزان، إخلاء RSET مقابل ASET بتدفق SFPE مبسّط موسوم، مصفوفة طفايات A/B/C/D/K تعليمية، وCSV صارم، لوحة 18 مؤشراً وتصدير CSV/JSON، ثنائي اللغة وحدود موثقة، تعليمي فقط ليس تصميم حماية نهائياً ولا بديل NFPA/مهندس مرخّص.
+An interactive university lab in MURTAZA ENGINEERING & TECHNOLOGY LABS: Interactive university lab: t-squared fire growth with standard alpha classes, analytic energy and fuel mass, Thomas/McCaffrey flashover and labelled simplified MQH upper-layer temperature, Heskestad smoke plume with zl branch, layer exhaust, descent-integral filling and natural venting, RTI heat detection by numerical integration under a labelled simplified Alpert ceiling jet plus alarm battery, sprinkler K-factor and Hazen-Williams hydraulics with labelled simplified pump duty and tank, egress RSET vs ASET with labelled simplified SFPE flow, educational A/B/C/D/K extinguisher matrix, and strict CSV, an 18-indicator dashboard and CSV/JSON export, bilingual with documented limits — educational only, not a final fire-protection design nor an NFPA/licensed-engineer substitute.
+
+🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/lab-fire-protection-life-safety/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/lab-fire-protection-life-safety)
+
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 
