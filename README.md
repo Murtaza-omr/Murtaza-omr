@@ -136,6 +136,7 @@ Cybersecurity · Python Programming · Drone Engineering · AI Engineering · Co
 | [📡 LAB 07 — Digital Signal Processing Lab](https://murtaza-omr.github.io/lab-dsp/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-dsp?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-dsp) |
 | [🔌 LAB 08 — Electronics Circuit Simulator](https://murtaza-omr.github.io/lab-electronics-circuit/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-electronics-circuit?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-electronics-circuit) |
 | [👁️ LAB 09 — Computer Vision Research Lab](https://murtaza-omr.github.io/lab-computer-vision/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-computer-vision?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-computer-vision) |
+| [🚦 LAB 35 — Traffic Engineering & Highway Capacity Lab](https://murtaza-omr.github.io/lab-traffic-highway/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-traffic-highway?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-traffic-highway) |
 | [💧 LAB 34 — Hydrology & Water Resources Engineering Lab](https://murtaza-omr.github.io/lab-hydrology-water-resources/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-hydrology-water-resources?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-hydrology-water-resources) |
 | [🌍 LAB 33 — Earthquake & Seismic Engineering Lab](https://murtaza-omr.github.io/lab-earthquake-seismic/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-earthquake-seismic?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-earthquake-seismic) |
 | [🛢️ LAB 32 — Petroleum & Reservoir Engineering Lab](https://murtaza-omr.github.io/lab-petroleum-reservoir/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-petroleum-reservoir?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-petroleum-reservoir) |
@@ -1087,6 +1088,19 @@ Decode real ASTM F3411 drone Remote ID broadcasts from hex, base64 or a file: id
 ### 💻 هندسة الكمبيوتر | Computer Engineering
 
 <table>
+<tr>
+<td width="50%" valign="top">
+
+#### 🚦 LAB 35 — مختبر هندسة المرور وسعة الطرق السريعة
+#### LAB 35 — Traffic Engineering & Highway Capacity Lab
+
+مختبر جامعي تفاعلي ضمن MURTAZA ENGINEERING & TECHNOLOGY LABS: مخطط Greenshields الأساسي، طلب وسعة مبسّطة موسومة، إشارة Webster، طوابير D/D/1 وM/M/1 وM/D/1، مسافة رؤية وتوقّف ومنحنيات، معدلات حوادث، وCSV صارم بانحدار Greenshields — نماذج تعليمية موسومة وحدود موثقة، تعليمي فقط ليس تصميم طرق أو إشارات ولا تقييم سلامة ولا مطابقة HCM أو كود.
+An interactive university lab in MURTAZA ENGINEERING & TECHNOLOGY LABS: Greenshields fundamental diagram, labelled simplified demand and capacity, Webster signal timing, D/D/1, M/M/1 and M/D/1 queues, stopping sight distance and curves, crash rates, and strict CSV with Greenshields regression — labelled educational models with documented limits, educational only not road or signal design, a safety assessment, or HCM/code compliance.
+
+🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/lab-traffic-highway/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/lab-traffic-highway)
+
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 
