@@ -136,6 +136,7 @@ Cybersecurity · Python Programming · Drone Engineering · AI Engineering · Co
 | [📡 LAB 07 — Digital Signal Processing Lab](https://murtaza-omr.github.io/lab-dsp/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-dsp?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-dsp) |
 | [🔌 LAB 08 — Electronics Circuit Simulator](https://murtaza-omr.github.io/lab-electronics-circuit/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-electronics-circuit?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-electronics-circuit) |
 | [👁️ LAB 09 — Computer Vision Research Lab](https://murtaza-omr.github.io/lab-computer-vision/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-computer-vision?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-computer-vision) |
+| [🤖 LAB 38 — Mechatronics & Embedded Systems Engineering Lab](https://murtaza-omr.github.io/lab-mechatronics-embedded/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-mechatronics-embedded?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-mechatronics-embedded) |
 | [🏭 LAB 37 — Manufacturing & Advanced Machining Engineering Lab](https://murtaza-omr.github.io/lab-manufacturing-machining/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-manufacturing-machining?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-manufacturing-machining) |
 | [❄️ LAB 36 — HVAC & Refrigeration Engineering Lab](https://murtaza-omr.github.io/lab-hvac-refrigeration/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-hvac-refrigeration?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-hvac-refrigeration) |
 | [🚦 LAB 35 — Traffic Engineering & Highway Capacity Lab](https://murtaza-omr.github.io/lab-traffic-highway/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-traffic-highway?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-traffic-highway) |
@@ -1090,6 +1091,19 @@ Decode real ASTM F3411 drone Remote ID broadcasts from hex, base64 or a file: id
 ### 💻 هندسة الكمبيوتر | Computer Engineering
 
 <table>
+<tr>
+<td width="50%" valign="top">
+
+#### 🤖 LAB 38 — مختبر هندسة الميكاترونيكس والأنظمة المدمجة
+#### LAB 38 — Mechatronics & Embedded Systems Engineering Lab
+
+مختبر جامعي تفاعلي ضمن MURTAZA ENGINEERING & TECHNOLOGY LABS: ADC/DAC وأخذ عيّنات وalias، حساسات ثرمستور/Pt100/جسر ويتستون/خلية حمل، PWM ومحرك DC، إنكودر وخطوي ولولبي، اتصالات UART/I2C/SPI/CAN، كالمان ومرشح مكمّل، طاقة مدمجة وبطارية، وCSV صارم لانجراف حساس — نماذج تعليمية موسومة وحدود موثقة، تعليمي فقط ليس تصميم منتج/PCB ولا سلامة كهربائية ولا مطابقة EMC/كود.
+An interactive university lab in MURTAZA ENGINEERING & TECHNOLOGY LABS: ADC/DAC, sampling and aliasing, thermistor/Pt100/Wheatstone bridge/load-cell sensors, PWM and DC motor, encoder, stepper and lead screw, UART/I2C/SPI/CAN communications, Kalman and complementary filters, embedded power and battery life, and strict sensor-drift CSV — labelled educational models with documented limits, educational only not product/PCB design, electrical safety or EMC/code compliance.
+
+🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/lab-mechatronics-embedded/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/lab-mechatronics-embedded)
+
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 
