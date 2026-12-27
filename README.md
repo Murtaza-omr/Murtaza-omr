@@ -136,6 +136,7 @@ Cybersecurity · Python Programming · Drone Engineering · AI Engineering · Co
 | [📡 LAB 07 — Digital Signal Processing Lab](https://murtaza-omr.github.io/lab-dsp/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-dsp?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-dsp) |
 | [🔌 LAB 08 — Electronics Circuit Simulator](https://murtaza-omr.github.io/lab-electronics-circuit/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-electronics-circuit?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-electronics-circuit) |
 | [👁️ LAB 09 — Computer Vision Research Lab](https://murtaza-omr.github.io/lab-computer-vision/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-computer-vision?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-computer-vision) |
+| [⛏️ LAB 40 — Mining Engineering & Mineral Processing Lab](https://murtaza-omr.github.io/lab-mining-mineral-processing/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-mining-mineral-processing?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-mining-mineral-processing) |
 | [🔬 LAB 39 — Semiconductor Devices & VLSI Engineering Lab](https://murtaza-omr.github.io/lab-semiconductor-vlsi/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-semiconductor-vlsi?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-semiconductor-vlsi) |
 | [🤖 LAB 38 — Mechatronics & Embedded Systems Engineering Lab](https://murtaza-omr.github.io/lab-mechatronics-embedded/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-mechatronics-embedded?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-mechatronics-embedded) |
 | [🏭 LAB 37 — Manufacturing & Advanced Machining Engineering Lab](https://murtaza-omr.github.io/lab-manufacturing-machining/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-manufacturing-machining?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-manufacturing-machining) |
@@ -1092,6 +1093,19 @@ Decode real ASTM F3411 drone Remote ID broadcasts from hex, base64 or a file: id
 ### 💻 هندسة الكمبيوتر | Computer Engineering
 
 <table>
+<tr>
+<td width="50%" valign="top">
+
+#### ⛏️ LAB 40 — مختبر هندسة التعدين ومعالجة المعادن
+#### LAB 40 — Mining Engineering & Mineral Processing Lab
+
+مختبر جامعي تفاعلي ضمن MURTAZA ENGINEERING & TECHNOLOGY LABS: جسم خام ودرجة قطع وNPV-lite مبسّط موسوم ليس بيان احتياطي/NI 43-101/JORC، ميكانيكا صخور Mohr–Coulomb وHoek–Brown مبسّط وRMR وركيزة تجريبية، حفر وتفجير تعليمي Konya/Kuz–Ram/PPV تجريبية موسومة، تهوية Atkinson وميثان، نقل مقيّد بسعة المحمّلة وMF، تكسير Bond وسيكلون مبسّط وحمل دائر، تعويم دفعي ومنتجان وCSV صارم، لوحة 18 مؤشراً وتصدير CSV/JSON — نماذج تعليمية موسومة وحدود موثقة، تعليمي فقط ليس تصميم منجم/سلامة/مطابقة كود.
+An interactive university lab in MURTAZA ENGINEERING & TECHNOLOGY LABS: orebody, cutoff grade and labelled simplified NPV-lite (not a reserve statement / NI 43-101 / JORC), Mohr–Coulomb and simplified Hoek–Brown rock mechanics, RMR and empirical pillar checks, educational Konya/Kuz–Ram/PPV drilling & blasting empirics (labelled), Atkinson ventilation and methane, haulage constrained by loader capacity and match factor, Bond grinding, simplified cyclone and circulating load, batch flotation with two products and strict CSV, an 18-indicator dashboard and CSV/JSON export — labelled educational models with documented limits, educational only not mine design, safety or code compliance.
+
+🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/lab-mining-mineral-processing/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/lab-mining-mineral-processing)
+
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 
