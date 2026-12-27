@@ -136,6 +136,7 @@ Cybersecurity · Python Programming · Drone Engineering · AI Engineering · Co
 | [📡 LAB 07 — Digital Signal Processing Lab](https://murtaza-omr.github.io/lab-dsp/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-dsp?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-dsp) |
 | [🔌 LAB 08 — Electronics Circuit Simulator](https://murtaza-omr.github.io/lab-electronics-circuit/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-electronics-circuit?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-electronics-circuit) |
 | [👁️ LAB 09 — Computer Vision Research Lab](https://murtaza-omr.github.io/lab-computer-vision/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-computer-vision?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-computer-vision) |
+| [🔬 LAB 39 — Semiconductor Devices & VLSI Engineering Lab](https://murtaza-omr.github.io/lab-semiconductor-vlsi/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-semiconductor-vlsi?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-semiconductor-vlsi) |
 | [🤖 LAB 38 — Mechatronics & Embedded Systems Engineering Lab](https://murtaza-omr.github.io/lab-mechatronics-embedded/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-mechatronics-embedded?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-mechatronics-embedded) |
 | [🏭 LAB 37 — Manufacturing & Advanced Machining Engineering Lab](https://murtaza-omr.github.io/lab-manufacturing-machining/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-manufacturing-machining?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-manufacturing-machining) |
 | [❄️ LAB 36 — HVAC & Refrigeration Engineering Lab](https://murtaza-omr.github.io/lab-hvac-refrigeration/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-hvac-refrigeration?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-hvac-refrigeration) |
@@ -1091,6 +1092,19 @@ Decode real ASTM F3411 drone Remote ID broadcasts from hex, base64 or a file: id
 ### 💻 هندسة الكمبيوتر | Computer Engineering
 
 <table>
+<tr>
+<td width="50%" valign="top">
+
+#### 🔬 LAB 39 — مختبر هندسة أجهزة أشباه الموصلات وVLSI
+#### LAB 39 — Semiconductor Devices & VLSI Engineering Lab
+
+مختبر جامعي تفاعلي ضمن MURTAZA ENGINEERING & TECHNOLOGY LABS: مادة وتطعيم وفيرمي ومقاومية، وصلة PN وثنائي، BJT، MOSFET، عاكس CMOS، توصيلات وعائد بواسون/مورفي وقياس Dennard، وCSV صارم لملاءمة I–V ثنائي، تصدير CSV/JSON ولوحة 14 مؤشراً — نماذج تعليمية موسومة وحدود موثقة، تعليمي فقط ليس تصميم شرائح/تصنيع ولا تأهيل عملية ولا مطابقة كود.
+An interactive university lab in MURTAZA ENGINEERING & TECHNOLOGY LABS: material, doping, Fermi level and resistivity, PN junction and diode, BJT, MOSFET, CMOS inverter, interconnects, Poisson/Murphy yield and Dennard scaling, and strict diode I–V fitting CSV, CSV/JSON export and a 14-indicator dashboard — labelled educational models with documented limits, educational only not chip design/manufacturing, process qualification or code compliance.
+
+🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/lab-semiconductor-vlsi/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/lab-semiconductor-vlsi)
+
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 
