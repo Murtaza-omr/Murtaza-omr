@@ -136,6 +136,7 @@ Cybersecurity · Python Programming · Drone Engineering · AI Engineering · Co
 | [📡 LAB 07 — Digital Signal Processing Lab](https://murtaza-omr.github.io/lab-dsp/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-dsp?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-dsp) |
 | [🔌 LAB 08 — Electronics Circuit Simulator](https://murtaza-omr.github.io/lab-electronics-circuit/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-electronics-circuit?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-electronics-circuit) |
 | [👁️ LAB 09 — Computer Vision Research Lab](https://murtaza-omr.github.io/lab-computer-vision/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-computer-vision?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-computer-vision) |
+| [❄️ LAB 36 — HVAC & Refrigeration Engineering Lab](https://murtaza-omr.github.io/lab-hvac-refrigeration/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-hvac-refrigeration?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-hvac-refrigeration) |
 | [🚦 LAB 35 — Traffic Engineering & Highway Capacity Lab](https://murtaza-omr.github.io/lab-traffic-highway/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-traffic-highway?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-traffic-highway) |
 | [💧 LAB 34 — Hydrology & Water Resources Engineering Lab](https://murtaza-omr.github.io/lab-hydrology-water-resources/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-hydrology-water-resources?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-hydrology-water-resources) |
 | [🌍 LAB 33 — Earthquake & Seismic Engineering Lab](https://murtaza-omr.github.io/lab-earthquake-seismic/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-earthquake-seismic?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-earthquake-seismic) |
@@ -1086,6 +1087,22 @@ Decode real ASTM F3411 drone Remote ID broadcasts from hex, base64 or a file: id
 </table>
 
 ### 💻 هندسة الكمبيوتر | Computer Engineering
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+#### ❄️ LAB 36 — مختبر هندسة التكييف والتبريد
+#### LAB 36 — HVAC & Refrigeration Engineering Lab
+
+مختبر جامعي تفاعلي ضمن MURTAZA ENGINEERING & TECHNOLOGY LABS: سيكرومترية Magnus/Stull موسومة، حمل تبريد مبسّط موسوم ليس CLTD/RTS، دورة انضغاط بخار بـCOP كارنو وηII، هواء ومجرى ومروحة، ماء مبرد وLMTD ومضخة، طاقة واسترداد، وCSV صارم بانحدار حمل-حرارة — نماذج تعليمية موسومة وحدود موثقة، تعليمي فقط ليس تصميم HVAC ولا مطابقة ASHRAE أو كود.
+An interactive university lab in MURTAZA ENGINEERING & TECHNOLOGY LABS: labelled Magnus/Stull psychrometrics, a labelled simplified cooling load that is not CLTD/RTS, a vapour-compression cycle with Carnot COP and ηII, air, duct and fan, chilled water, LMTD and pump, energy and payback, and strict CSV with load-temperature regression — labelled educational models with documented limits, educational only not HVAC design or ASHRAE/code compliance.
+
+🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/lab-hvac-refrigeration/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/lab-hvac-refrigeration)
+
+</td>
+</tr>
+</table>
 
 <table>
 <tr>
