@@ -137,6 +137,7 @@ Cybersecurity · Python Programming · Drone Engineering · AI Engineering · Co
 | [🔌 LAB 08 — Electronics Circuit Simulator](https://murtaza-omr.github.io/lab-electronics-circuit/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-electronics-circuit?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-electronics-circuit) |
 | [👁️ LAB 09 — Computer Vision Research Lab](https://murtaza-omr.github.io/lab-computer-vision/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-computer-vision?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-computer-vision) |
 | [🔥 LAB 42 — Fire Protection & Life Safety Engineering Lab](https://murtaza-omr.github.io/lab-fire-protection-life-safety/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-fire-protection-life-safety?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-fire-protection-life-safety) |
+| [⚡ LAB 45 — Hydrogen Energy & Fuel Cell Engineering Lab](https://murtaza-omr.github.io/lab-hydrogen-fuel-cell/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-hydrogen-fuel-cell?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-hydrogen-fuel-cell) |
 | [⚛️ LAB 44 — Quantum Computing & Quantum Information Engineering Lab](https://murtaza-omr.github.io/lab-quantum-computing/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-quantum-computing?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-quantum-computing) |
 | [🌊 LAB 43 — Coastal, Port & Ocean Engineering Lab](https://murtaza-omr.github.io/lab-coastal-port-ocean/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-coastal-port-ocean?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-coastal-port-ocean) |
 | [🌱 LAB 41 — Agricultural & Irrigation Engineering Lab](https://murtaza-omr.github.io/lab-agricultural-irrigation/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-agricultural-irrigation?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-agricultural-irrigation) |
@@ -1097,6 +1098,19 @@ Decode real ASTM F3411 drone Remote ID broadcasts from hex, base64 or a file: id
 ### 💻 هندسة الكمبيوتر | Computer Engineering
 
 <table>
+<tr>
+<td width="50%" valign="top">
+
+#### ⚡ LAB 45 — مختبر هندسة طاقة الهيدروجين وخلايا الوقود
+#### LAB 45 — Hydrogen Energy & Fuel Cell Engineering Lab
+
+مختبر جامعي تفاعلي ضمن MURTAZA ENGINEERING & TECHNOLOGY LABS: تحليل ماء كهربائي بقانون فاراداي وكفاءة HHV/LHV مقابل 1.481/1.229V، خلية وقود PEM بنرنست ومنحنى استقطاب تافل/أومي/تركيز وذروة قدرة عددية، تخزين مضغوط بتقريب Z موسوم 350/700 bar وسائل وهيدريد وحدود انضغاط، LCOH مبسّط موسوم ودورة كاملة وخلط غاز ومدى مركبة، تهوية تعليمية دون نسبة من LFL، CSV استقطاب صارم بـRMSE مقابل النموذج، لوحة 18 مؤشراً وتصدير CSV/JSON، ثنائي اللغة وحدود موثقة — نماذج تعليمية موسومة ليست تصميماً ولا سلامة ولا مطابقة أكواد، بالعربي والإنجليزي مع صابونة AI
+An interactive university lab in MURTAZA ENGINEERING & TECHNOLOGY LABS: water electrolysis by Faraday law with HHV/LHV efficiency vs 1.481/1.229 V, PEM fuel cell with Nernst potential and Tafel/ohmic/concentration polarization with numeric peak power, compressed storage with labelled Z approximation at 350/700 bar plus liquid/hydride and compression bounds, simplified labelled LCOH, round-trip efficiency, gas blending and vehicle range, educational ventilation vs LFL fraction, strict polarization CSV with RMSE vs model, an 18-indicator dashboard and CSV/JSON export, bilingual with documented limits — labelled educational models, not design, safety or code compliance. Arabic and English with Sabouna AI.
+
+🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/lab-hydrogen-fuel-cell/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/lab-hydrogen-fuel-cell)
+
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 
