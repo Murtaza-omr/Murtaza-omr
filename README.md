@@ -137,6 +137,7 @@ Cybersecurity · Python Programming · Drone Engineering · AI Engineering · Co
 | [🔌 LAB 08 — Electronics Circuit Simulator](https://murtaza-omr.github.io/lab-electronics-circuit/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-electronics-circuit?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-electronics-circuit) |
 | [👁️ LAB 09 — Computer Vision Research Lab](https://murtaza-omr.github.io/lab-computer-vision/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-computer-vision?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-computer-vision) |
 | [🔥 LAB 42 — Fire Protection & Life Safety Engineering Lab](https://murtaza-omr.github.io/lab-fire-protection-life-safety/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-fire-protection-life-safety?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-fire-protection-life-safety) |
+| [❄️ LAB 48 — Cryogenic Engineering & Superconductivity Lab](https://murtaza-omr.github.io/lab-cryogenics-superconductivity/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-cryogenics-superconductivity?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-cryogenics-superconductivity) |
 | [💧 LAB 47 — Desalination & Membrane Engineering Lab](https://murtaza-omr.github.io/lab-desalination-membrane/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-desalination-membrane?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-desalination-membrane) |
 | [🧪 LAB 46 — Nanotechnology & MEMS Engineering Lab](https://murtaza-omr.github.io/lab-nanotech-mems/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-nanotech-mems?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-nanotech-mems) |
 | [⚡ LAB 45 — Hydrogen Energy & Fuel Cell Engineering Lab](https://murtaza-omr.github.io/lab-hydrogen-fuel-cell/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-hydrogen-fuel-cell?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-hydrogen-fuel-cell) |
@@ -1100,6 +1101,19 @@ Decode real ASTM F3411 drone Remote ID broadcasts from hex, base64 or a file: id
 ### 💻 هندسة الكمبيوتر | Computer Engineering
 
 <table>
+<tr>
+<td width="50%" valign="top">
+
+#### ❄️ LAB 48 — مختبر هندسة التبريد العميق والموصلية الفائقة
+#### LAB 48 — Cryogenic Engineering & Superconductivity Lab
+
+مختبر جامعي تفاعلي ضمن MURTAZA ENGINEERING & TECHNOLOGY LABS: كارنو ومراحل، ديوار وتبخر، عزل MLI، إسالة JT/Linde، مبادل ε-NTU، موصل فائق Bc2/Jc تقريبي موسوم، تبريد ابتدائي وLN2، CSV تبريد صارم، لوحة 18 مؤشراً وتصدير CSV/JSON، ثنائي اللغة وحدود موثقة — نماذج تعليمية موسومة ليست تصميم سلامة أو ضغط أو مغناطيس، بالعربي والإنجليزي مع صابونة AI
+An interactive university lab in MURTAZA ENGINEERING & TECHNOLOGY LABS: staged Carnot, dewar boil-off, MLI insulation, JT/Linde liquefaction, epsilon-NTU exchanger, labelled approximate Bc2/Jc superconductivity, cooldown and LN2, strict cooldown CSV, an 18-indicator dashboard and CSV/JSON export, bilingual with documented limits — labelled educational models, not safety, pressure or magnet design. Arabic and English with Sabouna AI.
+
+🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/lab-cryogenics-superconductivity/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/lab-cryogenics-superconductivity)
+
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 
