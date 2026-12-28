@@ -137,6 +137,7 @@ Cybersecurity · Python Programming · Drone Engineering · AI Engineering · Co
 | [🔌 LAB 08 — Electronics Circuit Simulator](https://murtaza-omr.github.io/lab-electronics-circuit/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-electronics-circuit?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-electronics-circuit) |
 | [👁️ LAB 09 — Computer Vision Research Lab](https://murtaza-omr.github.io/lab-computer-vision/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-computer-vision?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-computer-vision) |
 | [🔥 LAB 42 — Fire Protection & Life Safety Engineering Lab](https://murtaza-omr.github.io/lab-fire-protection-life-safety/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-fire-protection-life-safety?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-fire-protection-life-safety) |
+| [⚛️ LAB 44 — Quantum Computing & Quantum Information Engineering Lab](https://murtaza-omr.github.io/lab-quantum-computing/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-quantum-computing?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-quantum-computing) |
 | [🌊 LAB 43 — Coastal, Port & Ocean Engineering Lab](https://murtaza-omr.github.io/lab-coastal-port-ocean/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-coastal-port-ocean?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-coastal-port-ocean) |
 | [🌱 LAB 41 — Agricultural & Irrigation Engineering Lab](https://murtaza-omr.github.io/lab-agricultural-irrigation/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-agricultural-irrigation?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-agricultural-irrigation) |
 | [⛏️ LAB 40 — Mining Engineering & Mineral Processing Lab](https://murtaza-omr.github.io/lab-mining-mineral-processing/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-mining-mineral-processing?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-mining-mineral-processing) |
@@ -1096,6 +1097,19 @@ Decode real ASTM F3411 drone Remote ID broadcasts from hex, base64 or a file: id
 ### 💻 هندسة الكمبيوتر | Computer Engineering
 
 <table>
+<tr>
+<td width="50%" valign="top">
+
+#### ⚛️ LAB 44 — مختبر هندسة الحوسبة والمعلومات الكمومية
+#### LAB 44 — Quantum Computing & Quantum Information Engineering Lab
+
+مختبر جامعي تفاعلي ضمن MURTAZA ENGINEERING & TECHNOLOGY LABS: كيوبت وكرة بلوخ بتوقعات باولي وإنتروبيا وعيّنات ببذرة موسومة، محاكي دوائر متجه حالة 1–4 كيوبت ببوابات H/X/Y/Z/S/T/Rx/Ry/Rz/CNOT/CZ/SWAP وإعدادات Bell/GHZ/QFT-3 وإنتروبيا تشابك بمصفوفة كثافة مختزلة، Grover بصيغة مغلقة وقمة أولى وتسريع متوقع وBernstein–Vazirani دقيق وShor تعليمي صغير، قنوات ضوضاء Kraus وتصحيح تكرار ثنائي دقيق وتقدير سطحي مبسّط موسوم بعتبة، BB84 بمحاكاة ببذرة موسومة وQBER ومعدل مقارب موسوم، CSV سعات صارم بلا تطبيع صامت، لوحة 18 مؤشراً وتصدير CSV/JSON، ثنائي اللغة وحدود موثقة — محاكاة كلاسيكية فقط ليست عتاداً كمومياً، بالعربي والإنجليزي مع صابونة AI
+An interactive university lab in MURTAZA ENGINEERING & TECHNOLOGY LABS: qubit and Bloch sphere with Pauli expectations, entropy and labelled seeded sampling, 1-4 qubit statevector circuit simulator with H/X/Y/Z/S/T/Rx/Ry/Rz/CNOT/CZ/SWAP gates, Bell/GHZ/QFT-3 presets and reduced-density-matrix entanglement entropy, closed-form Grover with first peak and expected speedup, exact Bernstein-Vazirani and educational small-N Shor, Kraus noise channels, exact binomial repetition correction and labelled simplified surface estimate with threshold, seeded labelled BB84 simulation with QBER and labelled asymptotic rate, strict amplitude CSV with no silent renormalization, an 18-indicator dashboard and CSV/JSON export, bilingual with documented limits — classical simulation only, not quantum hardware. Arabic and English with Sabouna AI.
+
+🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/lab-quantum-computing/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/lab-quantum-computing)
+
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 
