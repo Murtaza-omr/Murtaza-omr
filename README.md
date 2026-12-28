@@ -137,6 +137,7 @@ Cybersecurity · Python Programming · Drone Engineering · AI Engineering · Co
 | [🔌 LAB 08 — Electronics Circuit Simulator](https://murtaza-omr.github.io/lab-electronics-circuit/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-electronics-circuit?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-electronics-circuit) |
 | [👁️ LAB 09 — Computer Vision Research Lab](https://murtaza-omr.github.io/lab-computer-vision/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-computer-vision?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-computer-vision) |
 | [🔥 LAB 42 — Fire Protection & Life Safety Engineering Lab](https://murtaza-omr.github.io/lab-fire-protection-life-safety/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-fire-protection-life-safety?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-fire-protection-life-safety) |
+| [💧 LAB 47 — Desalination & Membrane Engineering Lab](https://murtaza-omr.github.io/lab-desalination-membrane/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-desalination-membrane?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-desalination-membrane) |
 | [🧪 LAB 46 — Nanotechnology & MEMS Engineering Lab](https://murtaza-omr.github.io/lab-nanotech-mems/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-nanotech-mems?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-nanotech-mems) |
 | [⚡ LAB 45 — Hydrogen Energy & Fuel Cell Engineering Lab](https://murtaza-omr.github.io/lab-hydrogen-fuel-cell/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-hydrogen-fuel-cell?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-hydrogen-fuel-cell) |
 | [⚛️ LAB 44 — Quantum Computing & Quantum Information Engineering Lab](https://murtaza-omr.github.io/lab-quantum-computing/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-quantum-computing?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-quantum-computing) |
@@ -1099,6 +1100,19 @@ Decode real ASTM F3411 drone Remote ID broadcasts from hex, base64 or a file: id
 ### 💻 هندسة الكمبيوتر | Computer Engineering
 
 <table>
+<tr>
+<td width="50%" valign="top">
+
+#### 💧 LAB 47 — مختبر هندسة تحلية المياه والأغشية
+#### LAB 47 — Desalination & Membrane Engineering Lab
+
+مختبر جامعي تفاعلي ضمن MURTAZA ENGINEERING & TECHNOLOGY LABS: تناضح عكسي بضغط تناضحي فان هوف تقريبي موسوم وNDP وتدفق ومساحة وSEC مع ERD وحد ثرموديناميكي، استقطاب تركيز مقترن، تلوث أغشية بمقاومات متسلسلة، NF/UF/MF بهاغن–بوازوي موسوم، تحلية كهربائية بفاراداي وتيار حدي محافظ، MED حرارية مبسطة موسومة، محلول مركز وخلط تصريف، CSV تدفق صارم، لوحة 18 مؤشراً وتصدير CSV/JSON، ثنائي اللغة وحدود موثقة — نماذج تعليمية موسومة ليست تصميم محطة ولا سلامة، بالعربي والإنجليزي مع صابونة AI
+An interactive university lab in MURTAZA ENGINEERING & TECHNOLOGY LABS: reverse osmosis with labelled van't Hoff osmotic pressure, NDP, flux, area and SEC with ERD and thermodynamic limit, coupled concentration polarization, resistance-in-series membrane fouling, labelled Hagen-Poiseuille NF/UF/MF, Faraday electrodialysis with conservative limiting current, simplified labelled MED, brine and discharge mixing, strict flux CSV, an 18-indicator dashboard and CSV/JSON export, bilingual with documented limits — labelled educational models, not plant design or safety. Arabic and English with Sabouna AI.
+
+🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/lab-desalination-membrane/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/lab-desalination-membrane)
+
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 
