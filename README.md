@@ -137,6 +137,7 @@ Cybersecurity · Python Programming · Drone Engineering · AI Engineering · Co
 | [🔌 LAB 08 — Electronics Circuit Simulator](https://murtaza-omr.github.io/lab-electronics-circuit/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-electronics-circuit?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-electronics-circuit) |
 | [👁️ LAB 09 — Computer Vision Research Lab](https://murtaza-omr.github.io/lab-computer-vision/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-computer-vision?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-computer-vision) |
 | [🔥 LAB 42 — Fire Protection & Life Safety Engineering Lab](https://murtaza-omr.github.io/lab-fire-protection-life-safety/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-fire-protection-life-safety?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-fire-protection-life-safety) |
+| [🌊 LAB 43 — Coastal, Port & Ocean Engineering Lab](https://murtaza-omr.github.io/lab-coastal-port-ocean/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-coastal-port-ocean?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-coastal-port-ocean) |
 | [🌱 LAB 41 — Agricultural & Irrigation Engineering Lab](https://murtaza-omr.github.io/lab-agricultural-irrigation/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-agricultural-irrigation?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-agricultural-irrigation) |
 | [⛏️ LAB 40 — Mining Engineering & Mineral Processing Lab](https://murtaza-omr.github.io/lab-mining-mineral-processing/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-mining-mineral-processing?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-mining-mineral-processing) |
 | [🔬 LAB 39 — Semiconductor Devices & VLSI Engineering Lab](https://murtaza-omr.github.io/lab-semiconductor-vlsi/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-semiconductor-vlsi?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-semiconductor-vlsi) |
@@ -1095,6 +1096,19 @@ Decode real ASTM F3411 drone Remote ID broadcasts from hex, base64 or a file: id
 ### 💻 هندسة الكمبيوتر | Computer Engineering
 
 <table>
+<tr>
+<td width="50%" valign="top">
+
+#### 🌊 LAB 43 — مختبر هندسة السواحل والموانئ والمحيطات
+#### LAB 43 — Coastal, Port & Ocean Engineering Lab
+
+مختبر جامعي تفاعلي ضمن MURTAZA ENGINEERING & TECHNOLOGY LABS: موجة Airy بتشتت عددي وتصنيف وطاقة وقدرة وUrsell، تحويل قرب شاطئ shoaling/Snell وتكسر McCowan/Miche ورفع مستوى ماء مبسّط موسوم، صعود Stockdon تجريبي وهامش فيضان، نقل رواسب CERC قياسي بمكافئ سنوي موسوم، كاسر أمواج Hudson/Van der Meer مبسّط/EurOtop مبسّط موسوم، رسو سفن وفندرات ورياح وتيار وعمق قناة بـsquat Barrass موسوم، مد توافقي M2/S2/K1/O1 ليس تنبؤاً رسمياً، وCSV ارتفاع موجة صارم بـWeibull، لوحة 18 مؤشراً وتصدير CSV/JSON بمصدر سلسلة، ثنائي اللغة وحدود موثقة — تعليمي فقط ليس تصميماً ساحلياً/مينائياً نهائياً ولا بديل مهندس مرخّص، بالعربي والإنجليزي مع صابونة AI
+An interactive university lab in MURTAZA ENGINEERING & TECHNOLOGY LABS: Airy waves with numerical dispersion, classification, energy, power and Ursell, nearshore shoaling/Snell transformation, McCowan/Miche breaking and labelled simplified wave setup, empirical Stockdon runup and flood margin, standard CERC sediment transport with labelled annual equivalent, Hudson breakwater with labelled simplified Van der Meer/EurOtop, ship berthing, fenders, wind/current and channel depth with labelled Barrass squat, M2/S2/K1/O1 tidal synthesis (not an official prediction), and strict wave-height CSV with Weibull, an 18-indicator dashboard and CSV/JSON export with series source, bilingual with documented limits — educational only, not final coastal/port design nor a licensed-engineer substitute. Arabic and English with Sabouna AI.
+
+🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/lab-coastal-port-ocean/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/lab-coastal-port-ocean)
+
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 
