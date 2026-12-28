@@ -137,6 +137,7 @@ Cybersecurity · Python Programming · Drone Engineering · AI Engineering · Co
 | [🔌 LAB 08 — Electronics Circuit Simulator](https://murtaza-omr.github.io/lab-electronics-circuit/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-electronics-circuit?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-electronics-circuit) |
 | [👁️ LAB 09 — Computer Vision Research Lab](https://murtaza-omr.github.io/lab-computer-vision/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-computer-vision?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-computer-vision) |
 | [🔥 LAB 42 — Fire Protection & Life Safety Engineering Lab](https://murtaza-omr.github.io/lab-fire-protection-life-safety/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-fire-protection-life-safety?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-fire-protection-life-safety) |
+| [🏺 LAB 50 — Ceramic & Glass Engineering Lab](https://murtaza-omr.github.io/lab-ceramic-glass-engineering/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-ceramic-glass-engineering?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-ceramic-glass-engineering) |
 | [🥫 LAB 49 — Food Process Engineering & Preservation Lab](https://murtaza-omr.github.io/lab-food-process-preservation/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-food-process-preservation?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-food-process-preservation) |
 | [❄️ LAB 48 — Cryogenic Engineering & Superconductivity Lab](https://murtaza-omr.github.io/lab-cryogenics-superconductivity/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-cryogenics-superconductivity?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-cryogenics-superconductivity) |
 | [💧 LAB 47 — Desalination & Membrane Engineering Lab](https://murtaza-omr.github.io/lab-desalination-membrane/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-desalination-membrane?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-desalination-membrane) |
@@ -1102,6 +1103,19 @@ Decode real ASTM F3411 drone Remote ID broadcasts from hex, base64 or a file: id
 ### 💻 هندسة الكمبيوتر | Computer Engineering
 
 <table>
+<tr>
+<td width="50%" valign="top">
+
+#### 🏺 LAB 50 — مختبر هندسة السيراميك والزجاج
+#### LAB 50 — Ceramic & Glass Engineering Lab
+
+مختبر جامعي تفاعلي ضمن MURTAZA ENGINEERING & TECHNOLOGY LABS: زجاج VFT ونقاط عمل/تلدين وإجهاد عدم توافق موسوم وانكسار Sellmeier، صدمة حرارية Kingery R/R′/R″ ومقارنة مواد قابلة للتحرير، موثوقية Weibull وتأثير الحجم، تلبيد وانكماش وكثافة أرخميدس ومسامية ونمو حبيبات، قاعدة رافعة، خواص حرارية/كهربائية، CSV قوى كسر صارم بملاءمة Weibull، لوحة 18 مؤشراً وتصدير CSV/JSON، ثنائي اللغة وحدود موثقة — نماذج تعليمية موسومة ليست قياسات ولا بيانات مصنّع ولا تصميم فرن/منتج، بالعربي والإنجليزي مع صابونة AI
+An interactive university lab in MURTAZA ENGINEERING & TECHNOLOGY LABS: glass VFT viscosity with working/annealing points, labelled mismatch stress and Sellmeier refraction, Kingery thermal shock R/R'/R'' with editable material comparison, Weibull reliability with volume effect, sintering shrinkage, Archimedes density, porosity and grain growth, lever rule, thermal/electrical properties, strict fracture-strength CSV Weibull fitting, an 18-indicator dashboard and CSV/JSON export, bilingual with documented limits — labelled educational models, not measurements, manufacturer data or kiln/product design. Arabic and English with Sabouna AI.
+
+🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/lab-ceramic-glass-engineering/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/lab-ceramic-glass-engineering)
+
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 
