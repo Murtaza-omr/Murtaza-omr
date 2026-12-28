@@ -137,6 +137,7 @@ Cybersecurity · Python Programming · Drone Engineering · AI Engineering · Co
 | [🔌 LAB 08 — Electronics Circuit Simulator](https://murtaza-omr.github.io/lab-electronics-circuit/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-electronics-circuit?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-electronics-circuit) |
 | [👁️ LAB 09 — Computer Vision Research Lab](https://murtaza-omr.github.io/lab-computer-vision/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-computer-vision?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-computer-vision) |
 | [🔥 LAB 42 — Fire Protection & Life Safety Engineering Lab](https://murtaza-omr.github.io/lab-fire-protection-life-safety/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-fire-protection-life-safety?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-fire-protection-life-safety) |
+| [🥫 LAB 49 — Food Process Engineering & Preservation Lab](https://murtaza-omr.github.io/lab-food-process-preservation/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-food-process-preservation?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-food-process-preservation) |
 | [❄️ LAB 48 — Cryogenic Engineering & Superconductivity Lab](https://murtaza-omr.github.io/lab-cryogenics-superconductivity/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-cryogenics-superconductivity?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-cryogenics-superconductivity) |
 | [💧 LAB 47 — Desalination & Membrane Engineering Lab](https://murtaza-omr.github.io/lab-desalination-membrane/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-desalination-membrane?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-desalination-membrane) |
 | [🧪 LAB 46 — Nanotechnology & MEMS Engineering Lab](https://murtaza-omr.github.io/lab-nanotech-mems/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-nanotech-mems?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-nanotech-mems) |
@@ -1101,6 +1102,19 @@ Decode real ASTM F3411 drone Remote ID broadcasts from hex, base64 or a file: id
 ### 💻 هندسة الكمبيوتر | Computer Engineering
 
 <table>
+<tr>
+<td width="50%" valign="top">
+
+#### 🥫 LAB 49 — مختبر هندسة عمليات وحفظ الأغذية
+#### LAB 49 — Food Process Engineering & Preservation Lab
+
+مختبر جامعي تفاعلي ضمن MURTAZA ENGINEERING & TECHNOLOGY LABS: معالجة حرارية D/z ووحدات بسترة PU موسومة، تجفيف Page وربط نسبة الرطوبة MR بالرطوبة، GAB ونشاط ماء aw وعمر رف موسوم، تجميد Plank ومعامل أداء COP، مبخر وارتفاع نقطة غليان BPR، ريولوجيا Metzner–Reed، CSV تجفيف Page صارم، لوحة 18 مؤشراً وتصدير CSV/JSON، ثنائي اللغة وحدود موثقة — نماذج تعليمية موسومة ليست سلامة غذاء ولا تعقيماً ولا تصميم عملية، بالعربي والإنجليزي مع صابونة AI
+An interactive university lab in MURTAZA ENGINEERING & TECHNOLOGY LABS: labelled D/z thermal processing and pasteurisation units (PU), Page drying with moisture-ratio (MR) to moisture coupling, GAB sorption, water activity (aw) and labelled shelf life, Plank freezing and COP, evaporator boiling-point rise (BPR), Metzner-Reed rheology, strict Page-drying CSV, an 18-indicator dashboard and CSV/JSON export, bilingual with documented limits — labelled educational models, not food safety, sterilisation or process design. Arabic and English with Sabouna AI.
+
+🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/lab-food-process-preservation/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/lab-food-process-preservation)
+
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 
