@@ -137,6 +137,7 @@ Cybersecurity · Python Programming · Drone Engineering · AI Engineering · Co
 | [🔌 LAB 08 — Electronics Circuit Simulator](https://murtaza-omr.github.io/lab-electronics-circuit/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-electronics-circuit?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-electronics-circuit) |
 | [👁️ LAB 09 — Computer Vision Research Lab](https://murtaza-omr.github.io/lab-computer-vision/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-computer-vision?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-computer-vision) |
 | [🔥 LAB 42 — Fire Protection & Life Safety Engineering Lab](https://murtaza-omr.github.io/lab-fire-protection-life-safety/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-fire-protection-life-safety?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-fire-protection-life-safety) |
+| [🧪 LAB 46 — Nanotechnology & MEMS Engineering Lab](https://murtaza-omr.github.io/lab-nanotech-mems/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-nanotech-mems?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-nanotech-mems) |
 | [⚡ LAB 45 — Hydrogen Energy & Fuel Cell Engineering Lab](https://murtaza-omr.github.io/lab-hydrogen-fuel-cell/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-hydrogen-fuel-cell?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-hydrogen-fuel-cell) |
 | [⚛️ LAB 44 — Quantum Computing & Quantum Information Engineering Lab](https://murtaza-omr.github.io/lab-quantum-computing/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-quantum-computing?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-quantum-computing) |
 | [🌊 LAB 43 — Coastal, Port & Ocean Engineering Lab](https://murtaza-omr.github.io/lab-coastal-port-ocean/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-coastal-port-ocean?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-coastal-port-ocean) |
@@ -1098,6 +1099,19 @@ Decode real ASTM F3411 drone Remote ID broadcasts from hex, base64 or a file: id
 ### 💻 هندسة الكمبيوتر | Computer Engineering
 
 <table>
+<tr>
+<td width="50%" valign="top">
+
+#### 🧪 LAB 46 — مختبر هندسة تقنية النانو والأنظمة الكهروميكانيكية الدقيقة
+#### LAB 46 — Nanotechnology & MEMS Engineering Lab
+
+مختبر جامعي تفاعلي ضمن MURTAZA ENGINEERING & TECHNOLOGY LABS: حصر نقطة كمومية بمعادلة Brus، عارضة MEMS ورنين وجهد انهيار pull-in، مقياس تسارع وضوضاء براونية، جسيمات نانوية وانتشار Stokes–Einstein، أغشية رقيقة وانتشار أرينيوس، نفق كمومي/STM، تلامس هيرتز/AFM، وCSV أحجام جسيمات صارم، لوحة 18 مؤشراً وتصدير CSV/JSON، ثنائي اللغة وحدود موثقة — نماذج تعليمية موسومة ليست قياسات حقيقية ولا تصميم تصنيع، بالعربي والإنجليزي مع صابونة AI
+An interactive university lab in MURTAZA ENGINEERING & TECHNOLOGY LABS: quantum-dot confinement by the Brus equation, MEMS cantilever resonance and pull-in voltage, accelerometer sensitivity and Brownian noise, nanoparticle Stokes–Einstein diffusion, thin-film Arrhenius diffusion, quantum tunneling/STM, Hertz/AFM contact, strict particle-size CSV, an 18-indicator dashboard and CSV/JSON export, bilingual with documented limits — labelled educational models, not real measurements or fabrication design. Arabic and English with Sabouna AI.
+
+🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/lab-nanotech-mems/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/lab-nanotech-mems)
+
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 
