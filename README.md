@@ -137,6 +137,7 @@ Cybersecurity · Python Programming · Drone Engineering · AI Engineering · Co
 | [🔌 LAB 08 — Electronics Circuit Simulator](https://murtaza-omr.github.io/lab-electronics-circuit/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-electronics-circuit?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-electronics-circuit) |
 | [👁️ LAB 09 — Computer Vision Research Lab](https://murtaza-omr.github.io/lab-computer-vision/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-computer-vision?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-computer-vision) |
 | [🔥 LAB 42 — Fire Protection & Life Safety Engineering Lab](https://murtaza-omr.github.io/lab-fire-protection-life-safety/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-fire-protection-life-safety?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-fire-protection-life-safety) |
+| [🛰️ LAB 58 — Photogrammetry, Remote Sensing & GIS Engineering Lab](https://murtaza-omr.github.io/lab-photogrammetry-remote-sensing-gis/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-photogrammetry-remote-sensing-gis?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-photogrammetry-remote-sensing-gis) |
 | [🌦️ LAB 57 — Meteorology, Atmospheric & Climate Engineering Lab](https://murtaza-omr.github.io/lab-meteorology-climate-engineering/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-meteorology-climate-engineering?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-meteorology-climate-engineering) |
 | [🧬 LAB 56 — Bioinformatics & Computational Biology Engineering Lab](https://murtaza-omr.github.io/lab-bioinformatics-computational-biology/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-bioinformatics-computational-biology?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-bioinformatics-computational-biology) |
 | [🏗️ LAB 55 — Construction Engineering & Project Controls Lab](https://murtaza-omr.github.io/lab-construction-project-controls/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-construction-project-controls?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-construction-project-controls) |
@@ -1110,6 +1111,19 @@ Decode real ASTM F3411 drone Remote ID broadcasts from hex, base64 or a file: id
 ### 💻 هندسة الكمبيوتر | Computer Engineering
 
 <table>
+<tr>
+<td width="50%" valign="top">
+
+#### 🛰️ LAB 58 — مختبر هندسة المساحة التصويرية والاستشعار عن بُعد وGIS
+#### LAB 58 — Photogrammetry, Remote Sensing & GIS Engineering Lab
+
+GSD وتخطيط طيران وبصمة وتداخل، إزاحة تضاريس وخطية تعليمية وتحويل نقاط تحكم بـRMSE حقيقي، مؤشرات طيفية NDVI/EVI/NDWI/SAVI/NBR/BSI، دقة تصنيف وكابا كوهين، DEM بانحدار Horn وتظليل وحجم، هافرساين ومساحة كروية وWeb Mercator، كثافة LiDAR، واستيراد CSV صارم — لوحة 14 مؤشراً حية وصابونة AI، ثنائي اللغة وحدود موثقة، نماذج تعليمية موسومة ليست مسحاً رسمياً.
+GSD, footprint and overlap flight planning, relief displacement, educational collinearity and ground-control transforms with true RMSE, NDVI/EVI/NDWI/SAVI/NBR/BSI spectral indices, classification accuracy and Cohen's kappa, DEM Horn slope/aspect, hillshade and volume, haversine, spherical area and Web Mercator, LiDAR density, strict CSV import — live 14-KPI dashboard and Sabouna AI, bilingual with documented limits, labelled educational models, not official surveying.
+
+🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/lab-photogrammetry-remote-sensing-gis/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/lab-photogrammetry-remote-sensing-gis)
+
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 
