@@ -137,6 +137,7 @@ Cybersecurity · Python Programming · Drone Engineering · AI Engineering · Co
 | [🔌 LAB 08 — Electronics Circuit Simulator](https://murtaza-omr.github.io/lab-electronics-circuit/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-electronics-circuit?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-electronics-circuit) |
 | [👁️ LAB 09 — Computer Vision Research Lab](https://murtaza-omr.github.io/lab-computer-vision/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-computer-vision?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-computer-vision) |
 | [🔥 LAB 42 — Fire Protection & Life Safety Engineering Lab](https://murtaza-omr.github.io/lab-fire-protection-life-safety/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-fire-protection-life-safety?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-fire-protection-life-safety) |
+| [🧵 LAB 51 — Polymer & Composite Materials Engineering Lab](https://murtaza-omr.github.io/lab-polymer-composite-engineering/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-polymer-composite-engineering?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-polymer-composite-engineering) |
 | [🏺 LAB 50 — Ceramic & Glass Engineering Lab](https://murtaza-omr.github.io/lab-ceramic-glass-engineering/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-ceramic-glass-engineering?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-ceramic-glass-engineering) |
 | [🥫 LAB 49 — Food Process Engineering & Preservation Lab](https://murtaza-omr.github.io/lab-food-process-preservation/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-food-process-preservation?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-food-process-preservation) |
 | [❄️ LAB 48 — Cryogenic Engineering & Superconductivity Lab](https://murtaza-omr.github.io/lab-cryogenics-superconductivity/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-cryogenics-superconductivity?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-cryogenics-superconductivity) |
@@ -1103,6 +1104,19 @@ Decode real ASTM F3411 drone Remote ID broadcasts from hex, base64 or a file: id
 ### 💻 هندسة الكمبيوتر | Computer Engineering
 
 <table>
+<tr>
+<td width="50%" valign="top">
+
+#### 🧵 LAB 51 — مختبر هندسة البوليمرات والمواد المركّبة
+#### LAB 51 — Polymer & Composite Materials Engineering Lab
+
+مختبر جامعي تفاعلي ضمن MURTAZA ENGINEERING & TECHNOLOGY LABS: درجة انتقال زجاجي Fox/Gordon–Taylor وإزاحة WLF موسومة النطاق، لزوجة مرنة Maxwell/Kelvin–Voigt، ميكانيكا دقيقة ROM/Halpin–Tsai ونظرية صفائح CLT غشائية موسومة، فشل Tsai–Hill/Tsai–Wu لكل معيار أسوأ طبقة، ريولوجيا قانون قوة/Carreau وقالب حقن مبسّط موسوم، معالجة Kamal–Sourour وتبلور Avrami، انتشار Fick ونفاذية، CSV DMA/شد صارم، لوحة 18 مؤشراً وتصدير CSV/JSON، ثنائي اللغة وحدود موثقة — نماذج تعليمية موسومة ليست قياسات ولا بيانات مصنّع ولا تصميم منتج/تصنيع، بالعربي والإنجليزي مع صابونة AI
+An interactive university lab in MURTAZA ENGINEERING & TECHNOLOGY LABS: Fox/Gordon–Taylor glass transition and range-labelled WLF shift, Maxwell/Kelvin–Voigt viscoelasticity, ROM/Halpin–Tsai micromechanics and labelled membrane CLT laminate theory, Tsai–Hill/Tsai–Wu failure with worst ply per criterion, power-law/Carreau rheology and labelled simplified injection moulding, Kamal–Sourour cure and Avrami crystallisation, Fick diffusion and permeability, strict DMA/tensile CSV, an 18-indicator dashboard and CSV/JSON export, bilingual with documented limits — labelled educational models, not measurements, manufacturer data or product/manufacturing design. Arabic and English with Sabouna AI.
+
+🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/lab-polymer-composite-engineering/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/lab-polymer-composite-engineering)
+
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 
