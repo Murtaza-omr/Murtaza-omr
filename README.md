@@ -137,6 +137,7 @@ Cybersecurity · Python Programming · Drone Engineering · AI Engineering · Co
 | [🔌 LAB 08 — Electronics Circuit Simulator](https://murtaza-omr.github.io/lab-electronics-circuit/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-electronics-circuit?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-electronics-circuit) |
 | [👁️ LAB 09 — Computer Vision Research Lab](https://murtaza-omr.github.io/lab-computer-vision/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-computer-vision?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-computer-vision) |
 | [🔥 LAB 42 — Fire Protection & Life Safety Engineering Lab](https://murtaza-omr.github.io/lab-fire-protection-life-safety/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-fire-protection-life-safety?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-fire-protection-life-safety) |
+| [🏢 LAB 60 — Data Center & Critical Facilities Engineering Lab](https://murtaza-omr.github.io/lab-data-center-critical-facilities/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-data-center-critical-facilities?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-data-center-critical-facilities) |
 | [🧪 LAB 59 — Corrosion & Electrochemical Engineering Lab](https://murtaza-omr.github.io/lab-corrosion-electrochemical-engineering/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-corrosion-electrochemical-engineering?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-corrosion-electrochemical-engineering) |
 | [🛰️ LAB 58 — Photogrammetry, Remote Sensing & GIS Engineering Lab](https://murtaza-omr.github.io/lab-photogrammetry-remote-sensing-gis/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-photogrammetry-remote-sensing-gis?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-photogrammetry-remote-sensing-gis) |
 | [🌦️ LAB 57 — Meteorology, Atmospheric & Climate Engineering Lab](https://murtaza-omr.github.io/lab-meteorology-climate-engineering/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-meteorology-climate-engineering?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-meteorology-climate-engineering) |
@@ -1112,6 +1113,19 @@ Decode real ASTM F3411 drone Remote ID broadcasts from hex, base64 or a file: id
 ### 💻 هندسة الكمبيوتر | Computer Engineering
 
 <table>
+<tr>
+<td width="50%" valign="top">
+
+#### 🏢 LAB 60 — مختبر هندسة مراكز البيانات والمنشآت الحرجة
+#### LAB 60 — Data Center & Critical Facilities Engineering Lab
+
+كفاءة PUE/DCiE، تبريد وتدفق هواء ووحدات CRAH، كثافة راكات وسعة، UPS وبطارية، مولّد ووقود، توفر وتكرار k-of-n ومقارنة SLA، ماء وكربون WUE/CUE، وسجل قدرة CSV صارم — لوحة 14 مؤشراً حية وصابونة AI، ثنائي اللغة وحدود موثقة، تعليمي فقط ليس تصميم منشأة حرجة ولا اعتماد Tier.
+PUE/DCiE efficiency, cooling, airflow and CRAH units, rack density and capacity, UPS and battery, generator and fuel, availability and k-of-n redundancy with SLA comparison, WUE/CUE water and carbon, and a strict power-log CSV — live 14-KPI dashboard and Sabouna AI, bilingual with documented limits, educational only, not a critical-facility design or Tier certification.
+
+🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/lab-data-center-critical-facilities/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/lab-data-center-critical-facilities)
+
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 
