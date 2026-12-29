@@ -137,6 +137,7 @@ Cybersecurity · Python Programming · Drone Engineering · AI Engineering · Co
 | [🔌 LAB 08 — Electronics Circuit Simulator](https://murtaza-omr.github.io/lab-electronics-circuit/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-electronics-circuit?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-electronics-circuit) |
 | [👁️ LAB 09 — Computer Vision Research Lab](https://murtaza-omr.github.io/lab-computer-vision/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-computer-vision?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-computer-vision) |
 | [🔥 LAB 42 — Fire Protection & Life Safety Engineering Lab](https://murtaza-omr.github.io/lab-fire-protection-life-safety/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-fire-protection-life-safety?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-fire-protection-life-safety) |
+| [⚡ LAB 54 — Power Electronics & Electric Drives Engineering Lab](https://murtaza-omr.github.io/lab-power-electronics-drives/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-power-electronics-drives?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-power-electronics-drives) |
 | [🛡️ LAB 53 — Reliability & Maintainability Engineering Lab](https://murtaza-omr.github.io/lab-reliability-maintainability/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-reliability-maintainability?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-reliability-maintainability) |
 | [🛩️ LAB 52 — Aerospace Propulsion & Turbomachinery Engineering Lab](https://murtaza-omr.github.io/lab-aerospace-propulsion-turbomachinery/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-aerospace-propulsion-turbomachinery?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-aerospace-propulsion-turbomachinery) |
 | [🧵 LAB 51 — Polymer & Composite Materials Engineering Lab](https://murtaza-omr.github.io/lab-polymer-composite-engineering/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-polymer-composite-engineering?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-polymer-composite-engineering) |
@@ -1106,6 +1107,19 @@ Decode real ASTM F3411 drone Remote ID broadcasts from hex, base64 or a file: id
 ### 💻 هندسة الكمبيوتر | Computer Engineering
 
 <table>
+<tr>
+<td width="50%" valign="top">
+
+#### ⚡ LAB 54 — مختبر هندسة إلكترونيات القدرة والمحركات الكهربائية
+#### LAB 54 — Power Electronics & Electric Drives Engineering Lab
+
+مختبر جامعي تفاعلي ضمن MURTAZA ENGINEERING & TECHNOLOGY LABS: محولات DC–DC ‏Buck/Boost/Buck-Boost بحد CCM/DCM (افتراضياً D=25٪ وΔiL=0.900A وهامش CCM ‏11.11×)، مقوّمات دايود وثايرستور مقابل α (467.8V عند 30°)، عاكس SPWM بموجة عددية وDFT (أساسي LL ‏195.2V وTHD كلي غير مرشّح 146.6٪)، محرك DC بمقطّع (1747rpm وكفاءة 74.4٪)، حثّي V/f وعزم Kloss (98.4N·m و28.3A)، خسائر وحرارة (57.4W وTj=115.5°C)، مغناطيسيات وFlyback (3.20mJ وB=0.200T)، وموجة CSV صارمة قدرة/PF/THD ‏(PF=0.897 عيّنة اصطناعية موسومة) — لوحة 18 مؤشراً وتصدير CSV/JSON، ثنائي اللغة وحدود موثقة، نماذج تعليمية موسومة ليست تصميم منتج ولا سلامة كهربائية ولا بيانات مصنّع، بالعربي والإنجليزي مع صابونة AI
+An interactive university lab in MURTAZA ENGINEERING & TECHNOLOGY LABS: buck/boost/buck-boost DC–DC converters with CCM/DCM boundary (defaults D=25%, ΔiL=0.900A, CCM margin 11.11×), diode and thyristor rectifiers versus α (467.8V at 30°), SPWM inverter with numeric waveform and DFT (LL fundamental 195.2V, total unfiltered THD 146.6%), DC-motor chopper drive (1747rpm, 74.4% efficiency), induction V/f with Kloss torque (98.4N·m, 28.3A), losses and thermal design (57.4W, Tj=115.5°C), magnetics and flyback (3.20mJ, B=0.200T), and strict waveform-CSV power/PF/THD (PF=0.897, labelled synthetic sample) — 18-indicator dashboard, CSV/JSON export, bilingual with documented limits, labelled educational models, not product design, electrical safety, or manufacturer data. Arabic and English with Sabouna AI.
+
+🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/lab-power-electronics-drives/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/lab-power-electronics-drives)
+
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 
