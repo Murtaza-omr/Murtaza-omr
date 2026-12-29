@@ -137,6 +137,7 @@ Cybersecurity · Python Programming · Drone Engineering · AI Engineering · Co
 | [🔌 LAB 08 — Electronics Circuit Simulator](https://murtaza-omr.github.io/lab-electronics-circuit/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-electronics-circuit?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-electronics-circuit) |
 | [👁️ LAB 09 — Computer Vision Research Lab](https://murtaza-omr.github.io/lab-computer-vision/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-computer-vision?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-computer-vision) |
 | [🔥 LAB 42 — Fire Protection & Life Safety Engineering Lab](https://murtaza-omr.github.io/lab-fire-protection-life-safety/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-fire-protection-life-safety?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-fire-protection-life-safety) |
+| [🧬 LAB 56 — Bioinformatics & Computational Biology Engineering Lab](https://murtaza-omr.github.io/lab-bioinformatics-computational-biology/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-bioinformatics-computational-biology?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-bioinformatics-computational-biology) |
 | [🏗️ LAB 55 — Construction Engineering & Project Controls Lab](https://murtaza-omr.github.io/lab-construction-project-controls/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-construction-project-controls?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-construction-project-controls) |
 | [⚡ LAB 54 — Power Electronics & Electric Drives Engineering Lab](https://murtaza-omr.github.io/lab-power-electronics-drives/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-power-electronics-drives?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-power-electronics-drives) |
 | [🛡️ LAB 53 — Reliability & Maintainability Engineering Lab](https://murtaza-omr.github.io/lab-reliability-maintainability/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-reliability-maintainability?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-reliability-maintainability) |
@@ -1108,6 +1109,19 @@ Decode real ASTM F3411 drone Remote ID broadcasts from hex, base64 or a file: id
 ### 💻 هندسة الكمبيوتر | Computer Engineering
 
 <table>
+<tr>
+<td width="50%" valign="top">
+
+#### 🧬 LAB 56 — مختبر هندسة المعلوماتية الحيوية والبيولوجيا الحاسوبية
+#### LAB 56 — Bioinformatics & Computational Biology Engineering Lab
+
+تحليل تسلسل وترجمة وORF، محاذاة NW/SW بتتبع، طيف k-mer وإنتروبيا، مسح PWM، فحص بوادئ وإنزيمات تقييد، مسافات JC وشجرة UPGMA/Newick، هاري–واينبرغ، واستيراد FASTA/CSV صارم — لوحة 14 مؤشراً حية وصابونة AI، ثنائي اللغة وحدود موثقة، نماذج تعليمية موسومة ليست BLAST ولا تشخيصاً ولا تحليلاً سريرياً.
+Sequence analysis, translation and ORFs, NW/SW alignment with traceback, k-mer spectrum and entropy, PWM scanning, primer and restriction checks, JC distances with UPGMA/Newick tree, Hardy-Weinberg, strict FASTA/CSV import — live 14-KPI dashboard and Sabouna AI, bilingual with documented limits, labelled educational models, not BLAST, diagnostics, or clinical analysis.
+
+🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/lab-bioinformatics-computational-biology/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/lab-bioinformatics-computational-biology)
+
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 
