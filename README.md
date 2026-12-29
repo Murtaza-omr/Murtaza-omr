@@ -137,6 +137,7 @@ Cybersecurity · Python Programming · Drone Engineering · AI Engineering · Co
 | [🔌 LAB 08 — Electronics Circuit Simulator](https://murtaza-omr.github.io/lab-electronics-circuit/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-electronics-circuit?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-electronics-circuit) |
 | [👁️ LAB 09 — Computer Vision Research Lab](https://murtaza-omr.github.io/lab-computer-vision/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-computer-vision?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-computer-vision) |
 | [🔥 LAB 42 — Fire Protection & Life Safety Engineering Lab](https://murtaza-omr.github.io/lab-fire-protection-life-safety/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-fire-protection-life-safety?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-fire-protection-life-safety) |
+| [🛡️ LAB 53 — Reliability & Maintainability Engineering Lab](https://murtaza-omr.github.io/lab-reliability-maintainability/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-reliability-maintainability?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-reliability-maintainability) |
 | [🛩️ LAB 52 — Aerospace Propulsion & Turbomachinery Engineering Lab](https://murtaza-omr.github.io/lab-aerospace-propulsion-turbomachinery/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-aerospace-propulsion-turbomachinery?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-aerospace-propulsion-turbomachinery) |
 | [🧵 LAB 51 — Polymer & Composite Materials Engineering Lab](https://murtaza-omr.github.io/lab-polymer-composite-engineering/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-polymer-composite-engineering?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-polymer-composite-engineering) |
 | [🏺 LAB 50 — Ceramic & Glass Engineering Lab](https://murtaza-omr.github.io/lab-ceramic-glass-engineering/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-ceramic-glass-engineering?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-ceramic-glass-engineering) |
@@ -1105,6 +1106,19 @@ Decode real ASTM F3411 drone Remote ID broadcasts from hex, base64 or a file: id
 ### 💻 هندسة الكمبيوتر | Computer Engineering
 
 <table>
+<tr>
+<td width="50%" valign="top">
+
+#### 🛡️ LAB 53 — مختبر هندسة الموثوقية وقابلية الصيانة
+#### LAB 53 — Reliability & Maintainability Engineering Lab
+
+مختبر جامعي تفاعلي ضمن MURTAZA ENGINEERING & TECHNOLOGY LABS: توزيعات عمر Weibull/أسّي/لوغاريتمي طبيعي/طبيعي (افتراضياً R=87.528% وB10=1797.8h)، RBD بتعداد حالات دقيق وBirnbaum (جسر 98.37%)، توفر وMarkov ثلاثي وROCOF (98.533% و7.135/1000h)، استبدال عمري أمثل (T*=1418.3h بمعدل 0.237527/h)، قطع Poisson (مخزون أمثل 13 وfill rate ‏94.677%)، FMEA/RPN (أقصى 210)، نمو Duane (α=0.3357 عيّنة اصطناعية موسومة)، وCSV عمر صارم بملاءمة Weibull MLE مع رقابة (β=1.5614 عيّنة اصطناعية موسومة) — لوحة 18 مؤشراً وتصدير CSV/JSON، ثنائي اللغة وحدود موثقة، نماذج تعليمية موسومة ليست اعتماد سلامة ولا بيانات مصنّع ولا قرارات صيانة حرجة، بالعربي والإنجليزي مع صابونة AI
+An interactive university lab in MURTAZA ENGINEERING & TECHNOLOGY LABS: Weibull/exponential/lognormal/normal life distributions (defaults R=87.528%, B10=1797.8h), RBD by exact state enumeration with Birnbaum importance (bridge 98.37%), availability/3-state Markov/ROCOF (98.533%, 7.135/1000h), optimal age replacement (T*=1418.3h at 0.237527/h), Poisson spares (optimal stock 13, fill rate 94.677%), FMEA/RPN (max 210), Duane growth (α=0.3357, labelled synthetic sample), and strict life-data CSV with censored Weibull MLE (β=1.5614, labelled synthetic sample) — 18-indicator dashboard, CSV/JSON export, bilingual with documented limits, labelled educational models, not safety certification, manufacturer data, or critical maintenance decisions. Arabic and English with Sabouna AI.
+
+🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/lab-reliability-maintainability/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/lab-reliability-maintainability)
+
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 
