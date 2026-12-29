@@ -137,6 +137,7 @@ Cybersecurity · Python Programming · Drone Engineering · AI Engineering · Co
 | [🔌 LAB 08 — Electronics Circuit Simulator](https://murtaza-omr.github.io/lab-electronics-circuit/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-electronics-circuit?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-electronics-circuit) |
 | [👁️ LAB 09 — Computer Vision Research Lab](https://murtaza-omr.github.io/lab-computer-vision/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-computer-vision?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-computer-vision) |
 | [🔥 LAB 42 — Fire Protection & Life Safety Engineering Lab](https://murtaza-omr.github.io/lab-fire-protection-life-safety/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-fire-protection-life-safety?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-fire-protection-life-safety) |
+| [🧪 LAB 59 — Corrosion & Electrochemical Engineering Lab](https://murtaza-omr.github.io/lab-corrosion-electrochemical-engineering/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-corrosion-electrochemical-engineering?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-corrosion-electrochemical-engineering) |
 | [🛰️ LAB 58 — Photogrammetry, Remote Sensing & GIS Engineering Lab](https://murtaza-omr.github.io/lab-photogrammetry-remote-sensing-gis/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-photogrammetry-remote-sensing-gis?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-photogrammetry-remote-sensing-gis) |
 | [🌦️ LAB 57 — Meteorology, Atmospheric & Climate Engineering Lab](https://murtaza-omr.github.io/lab-meteorology-climate-engineering/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-meteorology-climate-engineering?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-meteorology-climate-engineering) |
 | [🧬 LAB 56 — Bioinformatics & Computational Biology Engineering Lab](https://murtaza-omr.github.io/lab-bioinformatics-computational-biology/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-bioinformatics-computational-biology?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-bioinformatics-computational-biology) |
@@ -1111,6 +1112,19 @@ Decode real ASTM F3411 drone Remote ID broadcasts from hex, base64 or a file: id
 ### 💻 هندسة الكمبيوتر | Computer Engineering
 
 <table>
+<tr>
+<td width="50%" valign="top">
+
+#### 🧪 LAB 59 — مختبر هندسة التآكل والهندسة الكهروكيميائية
+#### LAB 59 — Corrosion & Electrochemical Engineering Lab
+
+معدل تآكل بفقد الكتلة وفاراداي، استقطاب Tafel وStern–Geary، أزواج جلفانية، حماية كاثودية تعليمية بأنودات تضحية وICCP مبسّط موسوم، مثبطات وطلاء، أرينيوس وعامل pH/كلوريد تجريبي موسوم ومؤشر Langelier، تنقر بقانون قوة، واستيراد CSV صارم — لوحة 14 مؤشراً حية وصابونة AI، ثنائي اللغة وحدود موثقة، تعليمي فقط ليس تصميماً ولا تقييم سلامة.
+Corrosion rate by mass loss and Faraday, Tafel polarization and Stern-Geary, galvanic couples, educational cathodic protection with sacrificial anodes and labelled simplified ICCP, inhibitors and coating, Arrhenius, labelled empirical pH/chloride factor and Langelier index, pitting power law, strict CSV import — live 14-KPI dashboard and Sabouna AI, bilingual with documented limits, educational only, not a design or safety assessment.
+
+🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/lab-corrosion-electrochemical-engineering/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/lab-corrosion-electrochemical-engineering)
+
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 
