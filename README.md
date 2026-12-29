@@ -137,6 +137,7 @@ Cybersecurity · Python Programming · Drone Engineering · AI Engineering · Co
 | [🔌 LAB 08 — Electronics Circuit Simulator](https://murtaza-omr.github.io/lab-electronics-circuit/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-electronics-circuit?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-electronics-circuit) |
 | [👁️ LAB 09 — Computer Vision Research Lab](https://murtaza-omr.github.io/lab-computer-vision/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-computer-vision?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-computer-vision) |
 | [🔥 LAB 42 — Fire Protection & Life Safety Engineering Lab](https://murtaza-omr.github.io/lab-fire-protection-life-safety/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-fire-protection-life-safety?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-fire-protection-life-safety) |
+| [🏗️ LAB 55 — Construction Engineering & Project Controls Lab](https://murtaza-omr.github.io/lab-construction-project-controls/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-construction-project-controls?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-construction-project-controls) |
 | [⚡ LAB 54 — Power Electronics & Electric Drives Engineering Lab](https://murtaza-omr.github.io/lab-power-electronics-drives/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-power-electronics-drives?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-power-electronics-drives) |
 | [🛡️ LAB 53 — Reliability & Maintainability Engineering Lab](https://murtaza-omr.github.io/lab-reliability-maintainability/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-reliability-maintainability?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-reliability-maintainability) |
 | [🛩️ LAB 52 — Aerospace Propulsion & Turbomachinery Engineering Lab](https://murtaza-omr.github.io/lab-aerospace-propulsion-turbomachinery/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-aerospace-propulsion-turbomachinery?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-aerospace-propulsion-turbomachinery) |
@@ -1107,6 +1108,19 @@ Decode real ASTM F3411 drone Remote ID broadcasts from hex, base64 or a file: id
 ### 💻 هندسة الكمبيوتر | Computer Engineering
 
 <table>
+<tr>
+<td width="50%" valign="top">
+
+#### 🏗️ LAB 55 — مختبر هندسة الإنشاءات وضبط المشاريع
+#### LAB 55 — Construction Engineering & Project Controls Lab
+
+جدولة CPM بمسار حرج وكشف دورات، PERT واحتمال إنهاء، قيمة مكتسبة EVM، تعجيل جدول، كميات أعمال ترابية، خلطة خرسانية مبسّطة موسومة، فحص رافعة وضغط قوالب، وCSV صارم — لوحة 14 مؤشراً حية وصابونة AI، ثنائي اللغة وحدود موثقة، نماذج تعليمية موسومة ليست تصميماً إنشائياً ولا سلامة رفع ولا اعتماد أكواد.
+CPM scheduling with critical path and cycle detection, PERT finish probability, earned value, schedule crashing, earthwork quantities, labelled simplified concrete mix, crane and formwork checks, strict CSV — live 14-KPI dashboard and Sabouna AI, bilingual with documented limits, labelled educational models, not structural design, lifting safety, or code compliance.
+
+🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/lab-construction-project-controls/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/lab-construction-project-controls)
+
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 
