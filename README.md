@@ -137,6 +137,7 @@ Cybersecurity · Python Programming · Drone Engineering · AI Engineering · Co
 | [🔌 LAB 08 — Electronics Circuit Simulator](https://murtaza-omr.github.io/lab-electronics-circuit/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-electronics-circuit?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-electronics-circuit) |
 | [👁️ LAB 09 — Computer Vision Research Lab](https://murtaza-omr.github.io/lab-computer-vision/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-computer-vision?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-computer-vision) |
 | [🔥 LAB 42 — Fire Protection & Life Safety Engineering Lab](https://murtaza-omr.github.io/lab-fire-protection-life-safety/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-fire-protection-life-safety?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-fire-protection-life-safety) |
+| [🛩️ LAB 52 — Aerospace Propulsion & Turbomachinery Engineering Lab](https://murtaza-omr.github.io/lab-aerospace-propulsion-turbomachinery/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-aerospace-propulsion-turbomachinery?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-aerospace-propulsion-turbomachinery) |
 | [🧵 LAB 51 — Polymer & Composite Materials Engineering Lab](https://murtaza-omr.github.io/lab-polymer-composite-engineering/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-polymer-composite-engineering?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-polymer-composite-engineering) |
 | [🏺 LAB 50 — Ceramic & Glass Engineering Lab](https://murtaza-omr.github.io/lab-ceramic-glass-engineering/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-ceramic-glass-engineering?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-ceramic-glass-engineering) |
 | [🥫 LAB 49 — Food Process Engineering & Preservation Lab](https://murtaza-omr.github.io/lab-food-process-preservation/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-food-process-preservation?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-food-process-preservation) |
@@ -1104,6 +1105,19 @@ Decode real ASTM F3411 drone Remote ID broadcasts from hex, base64 or a file: id
 ### 💻 هندسة الكمبيوتر | Computer Engineering
 
 <table>
+<tr>
+<td width="50%" valign="top">
+
+#### 🛩️ LAB 52 — مختبر هندسة الدفع الجوي والآلات التوربينية
+#### LAB 52 — Aerospace Propulsion & Turbomachinery Engineering Lab
+
+مختبر جامعي تفاعلي ضمن MURTAZA ENGINEERING & TECHNOLOGY LABS: دورة محرك نفاث/توربوفان بتوازن شغل واختناق ودفع ضغطي (افتراضياً دفع نوعي 148.05 N/(kg/s) ودفع 66.621 kN وTSFC 20.211 mg/(N·s) وكفاءة كلية 27.57%)، مثلثات سرعة مرحلة محورية Euler ورد فعل وDe Haller وLieblein DF (PR مرحلة 1.5743)، ضاغط طرد مركزي بانزلاق Stodola (PR 7.081)، مروحة بزخم قرص مشغّل (كفاءة مثالية 0.8379)، احتراق CxHyOz (AFR ستويكيومتري 14.569) وحرارة لهب أدياباتية موسومة، فوهة أيزنتروبية (Mach 1.825 وCf 1.0940)، Rankine بخاري من h/s جداول مستخدم (كفاءة 34.06%)، وخريطة ضاغط CSV صارمة بملاءمة تربيعية وهامش اندفاع 22.30% وR²=0.998304 — لوحة 18 مؤشراً وتصدير CSV/JSON، ثنائي اللغة وحدود موثقة، نماذج تعليمية موسومة ليست تصميم/تصنيع/سلامة محرك ولا بيانات مصنّع، بالعربي والإنجليزي مع صابونة AI
+An interactive university lab in MURTAZA ENGINEERING & TECHNOLOGY LABS: turbojet/turbofan cycle with work balance, choking and pressure thrust (defaults: specific thrust 148.05 N/(kg/s), thrust 66.621 kN, TSFC 20.211 mg/(N·s), overall efficiency 27.57%), axial-stage velocity triangles with Euler work, reaction, De Haller and Lieblein DF (stage PR 1.5743), centrifugal compressor with Stodola slip (PR 7.081), propeller actuator-disk momentum (ideal efficiency 0.8379), CxHyOz combustion stoichiometry (stoich AFR 14.569) with labelled adiabatic flame temperature, isentropic nozzle (Mach 1.825, Cf 1.0940), steam Rankine from user steam-table h/s (efficiency 34.06%), and strict compressor-map CSV quadratic fit with 22.30% surge margin and R²=0.998304 — 18-indicator dashboard, CSV/JSON export, bilingual with documented limits, labelled educational models, not engine design/manufacturing/safety or manufacturer data. Arabic and English with Sabouna AI.
+
+🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/lab-aerospace-propulsion-turbomachinery/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/lab-aerospace-propulsion-turbomachinery)
+
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 
