@@ -137,6 +137,7 @@ Cybersecurity · Python Programming · Drone Engineering · AI Engineering · Co
 | [🔌 LAB 08 — Electronics Circuit Simulator](https://murtaza-omr.github.io/lab-electronics-circuit/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-electronics-circuit?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-electronics-circuit) |
 | [👁️ LAB 09 — Computer Vision Research Lab](https://murtaza-omr.github.io/lab-computer-vision/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-computer-vision?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-computer-vision) |
 | [🔥 LAB 42 — Fire Protection & Life Safety Engineering Lab](https://murtaza-omr.github.io/lab-fire-protection-life-safety/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-fire-protection-life-safety?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-fire-protection-life-safety) |
+| [🌦️ LAB 57 — Meteorology, Atmospheric & Climate Engineering Lab](https://murtaza-omr.github.io/lab-meteorology-climate-engineering/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-meteorology-climate-engineering?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-meteorology-climate-engineering) |
 | [🧬 LAB 56 — Bioinformatics & Computational Biology Engineering Lab](https://murtaza-omr.github.io/lab-bioinformatics-computational-biology/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-bioinformatics-computational-biology?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-bioinformatics-computational-biology) |
 | [🏗️ LAB 55 — Construction Engineering & Project Controls Lab](https://murtaza-omr.github.io/lab-construction-project-controls/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-construction-project-controls?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-construction-project-controls) |
 | [⚡ LAB 54 — Power Electronics & Electric Drives Engineering Lab](https://murtaza-omr.github.io/lab-power-electronics-drives/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-power-electronics-drives?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-power-electronics-drives) |
@@ -1109,6 +1110,19 @@ Decode real ASTM F3411 drone Remote ID broadcasts from hex, base64 or a file: id
 ### 💻 هندسة الكمبيوتر | Computer Engineering
 
 <table>
+<tr>
+<td width="50%" valign="top">
+
+#### 🌦️ LAB 57 — مختبر هندسة الأرصاد الجوية والمناخ
+#### LAB 57 — Meteorology, Atmospheric & Climate Engineering Lab
+
+سيكرومترية ونقطة ندى/صقيع، هيدروستاتيكا ISA مبسطة وارتفاعات، استقرار LCL وCAPE/CIN تعليمي، رياح جيوستروفية وكوريوليس وروسبي، هندسة شمسية وإشعاع مبسّط موسوم، ماء قابل للترسيب وZ–R تجريبية، درجات أيام واتجاه مناخي، واستيراد CSV طقس صارم — لوحة 14 مؤشراً حية وصابونة AI، ثنائي اللغة وحدود موثقة، نماذج تعليمية موسومة ليست تنبؤاً رسمياً ولا نموذج NWP.
+Psychrometrics and dew/frost point, simplified ISA hydrostatics and altitudes, LCL stability and educational CAPE/CIN, geostrophic wind, Coriolis and Rossby number, solar geometry with labelled simplified radiation, precipitable water and empirical Z-R, degree-days and climate trend, strict weather-CSV import — live 14-KPI dashboard and Sabouna AI, bilingual with documented limits, labelled educational models, not an official forecast or NWP model.
+
+🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/lab-meteorology-climate-engineering/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/lab-meteorology-climate-engineering)
+
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 
