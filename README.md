@@ -137,6 +137,7 @@ Cybersecurity · Python Programming · Drone Engineering · AI Engineering · Co
 | [🔌 LAB 08 — Electronics Circuit Simulator](https://murtaza-omr.github.io/lab-electronics-circuit/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-electronics-circuit?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-electronics-circuit) |
 | [👁️ LAB 09 — Computer Vision Research Lab](https://murtaza-omr.github.io/lab-computer-vision/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-computer-vision?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-computer-vision) |
 | [🔥 LAB 42 — Fire Protection & Life Safety Engineering Lab](https://murtaza-omr.github.io/lab-fire-protection-life-safety/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-fire-protection-life-safety?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-fire-protection-life-safety) |
+| [🚇 LAB 65 — Tunnel & Underground Engineering Lab](https://murtaza-omr.github.io/lab-tunnel-underground-engineering/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-tunnel-underground-engineering?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-tunnel-underground-engineering) |
 | [🌉 LAB 64 — Bridge Engineering & Load Rating Lab](https://murtaza-omr.github.io/lab-bridge-engineering-load-rating/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-bridge-engineering-load-rating?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-bridge-engineering-load-rating) |
 | [⚡ LAB 63 — Smart Grid & Microgrid Engineering Lab](https://murtaza-omr.github.io/lab-smart-grid-microgrid-engineering/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-smart-grid-microgrid-engineering?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-smart-grid-microgrid-engineering) |
 | [💡 LAB 62 — Lighting & Illumination Engineering Lab](https://murtaza-omr.github.io/lab-lighting-illumination-engineering/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-lighting-illumination-engineering?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-lighting-illumination-engineering) |
@@ -1116,6 +1117,21 @@ Decode real ASTM F3411 drone Remote ID broadcasts from hex, base64 or a file: id
 
 ### 💻 هندسة الكمبيوتر | Computer Engineering
 
+<table>
+<tr>
+<td width="50%" valign="top">
+
+#### 🚇 LAB 65 — مختبر هندسة الأنفاق والمنشآت تحت الأرض
+#### LAB 65 — Tunnel & Underground Engineering Lab
+
+إجهاد موقعي (σv محور 420 kPa)، تصنيف Q ‏2.20 وRMR ‏52 بقاعدة RQD الاسمية، حفر TBM بدفع 5,791 kN وتقدّم 13.44 m/day، بطانة قطاعية مبسّطة موسومة، هبوط Peck ‏16.11 mm، مياه Goodman ‏3.133 m³/day/m، تهوية وCSV تقارب صارم — لوحة 14 مؤشراً حية وصابونة AI، ثنائي اللغة وحدود موثقة، تعليمي فقط ليس تصميم نفق ولا تقييم سلامة ولا مطابقة كود.
+In-situ stress (axis sigma-v 420 kPa), Q 2.20 and RMR 52 with nominal RQD rule, TBM at 5,791 kN thrust and 13.44 m/day advance, labelled simplified segmental lining, Peck settlement 16.11 mm, Goodman inflow 3.133 m3/day/m, ventilation and strict convergence CSV — live 14-KPI dashboard and Sabouna AI, bilingual with documented limits, educational only, not tunnel design, safety assessment or code compliance.
+
+🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/lab-tunnel-underground-engineering/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/lab-tunnel-underground-engineering)
+
+</td>
+</tr>
+</table>
 <table>
 <tr>
 <td width="50%" valign="top">
