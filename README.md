@@ -137,6 +137,7 @@ Cybersecurity · Python Programming · Drone Engineering · AI Engineering · Co
 | [🔌 LAB 08 — Electronics Circuit Simulator](https://murtaza-omr.github.io/lab-electronics-circuit/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-electronics-circuit?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-electronics-circuit) |
 | [👁️ LAB 09 — Computer Vision Research Lab](https://murtaza-omr.github.io/lab-computer-vision/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-computer-vision?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-computer-vision) |
 | [🔥 LAB 42 — Fire Protection & Life Safety Engineering Lab](https://murtaza-omr.github.io/lab-fire-protection-life-safety/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-fire-protection-life-safety?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-fire-protection-life-safety) |
+| [💡 LAB 62 — Lighting & Illumination Engineering Lab](https://murtaza-omr.github.io/lab-lighting-illumination-engineering/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-lighting-illumination-engineering?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-lighting-illumination-engineering) |
 | [🔋 LAB 61 — Electric Vehicle, Battery & Charging Engineering Lab](https://murtaza-omr.github.io/lab-electric-vehicle-battery-charging/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-electric-vehicle-battery-charging?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-electric-vehicle-battery-charging) |
 | [🏢 LAB 60 — Data Center & Critical Facilities Engineering Lab](https://murtaza-omr.github.io/lab-data-center-critical-facilities/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-data-center-critical-facilities?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-data-center-critical-facilities) |
 | [🧪 LAB 59 — Corrosion & Electrochemical Engineering Lab](https://murtaza-omr.github.io/lab-corrosion-electrochemical-engineering/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-corrosion-electrochemical-engineering?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-corrosion-electrochemical-engineering) |
@@ -1114,6 +1115,19 @@ Decode real ASTM F3411 drone Remote ID broadcasts from hex, base64 or a file: id
 ### 💻 هندسة الكمبيوتر | Computer Engineering
 
 <table>
+<tr>
+<td width="50%" valign="top">
+
+#### 💡 LAB 62 — مختبر هندسة الإضاءة والإنارة
+#### LAB 62 — Lighting & Illumination Engineering Lab
+
+قياس ضوئي وشبكة مستوى عمل، طريقة لومن بجدول CU مبسّط موسوم، ضوء نهار واستقلالية مبسّطة، لون ووميض وتقدير UGR مبسّط موسوم، طاقة وتحديث مبسّط موسوم، شوارع وطوارئ وقياسات CSV صارمة — لوحة 14 مؤشراً حية وصابونة AI، ثنائي اللغة وحدود موثقة، تعليمي فقط ليس تصميم إضاءة ولا شهادة مطابقة ولا بيانات IES من مصنّع.
+Photometry and workplane grid, lumen method with labelled simplified CU table, daylight and autonomy-lite, color/flicker and labelled simplified UGR estimate, energy and labelled simplified retrofit, street/emergency lighting and strict survey CSV — live 14-KPI dashboard and Sabouna AI, bilingual with documented limits, educational only, not a lighting design or compliance certification and no manufacturer IES photometry.
+
+🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/lab-lighting-illumination-engineering/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/lab-lighting-illumination-engineering)
+
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 
