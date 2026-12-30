@@ -137,6 +137,7 @@ Cybersecurity · Python Programming · Drone Engineering · AI Engineering · Co
 | [🔌 LAB 08 — Electronics Circuit Simulator](https://murtaza-omr.github.io/lab-electronics-circuit/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-electronics-circuit?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-electronics-circuit) |
 | [👁️ LAB 09 — Computer Vision Research Lab](https://murtaza-omr.github.io/lab-computer-vision/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-computer-vision?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-computer-vision) |
 | [🔥 LAB 42 — Fire Protection & Life Safety Engineering Lab](https://murtaza-omr.github.io/lab-fire-protection-life-safety/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-fire-protection-life-safety?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-fire-protection-life-safety) |
+| [🛢️ LAB 68 — Pipeline & Pressure Vessel Engineering Lab](https://murtaza-omr.github.io/lab-pipeline-pressure-vessel-engineering/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-pipeline-pressure-vessel-engineering?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-pipeline-pressure-vessel-engineering) |
 | [🌊 LAB 67 — Dam, Reservoir & Spillway Engineering Lab](https://murtaza-omr.github.io/lab-dam-reservoir-spillway-engineering/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-dam-reservoir-spillway-engineering?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-dam-reservoir-spillway-engineering) |
 | [✈️ LAB 66 — Airport & Airfield Engineering Lab](https://murtaza-omr.github.io/lab-airport-airfield-engineering/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-airport-airfield-engineering?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-airport-airfield-engineering) |
 | [🚇 LAB 65 — Tunnel & Underground Engineering Lab](https://murtaza-omr.github.io/lab-tunnel-underground-engineering/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-tunnel-underground-engineering?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-tunnel-underground-engineering) |
@@ -1119,6 +1120,21 @@ Decode real ASTM F3411 drone Remote ID broadcasts from hex, base64 or a file: id
 
 ### 💻 هندسة الكمبيوتر | Computer Engineering
 
+<table>
+<tr>
+<td width="50%" valign="top">
+
+#### 🛢️ LAB 68 — مختبر هندسة خطوط الأنابيب وأوعية الضغط
+#### LAB 68 — Pipeline & Pressure Vessel Engineering Lab
+
+إجهاد حلقي 62.5 MPa وفون ميزس Lamé ‏57.4 MPa وسماكة مطلوبة+تآكل 9.48 mm، هيدروليكا كولبروك ونقطة تشغيل مضخة 0.533 m³/s عند 45.93 m، مطرقة مائية Joukowsky ‏1.477 MPa، تمدد حراري 72.0 mm، وعاء 20.94 m³، انبعاج خارجي وPSV مبسّطان موسومان، كلال Miner/Paris تعليمي وCSV ضغط/تدفق صارم — لوحة 14 مؤشراً حية وصابونة AI، ثنائي اللغة وحدود موثقة، تعليمي فقط ليس تصميماً ولا مطابقة كود، النماذج المبسّطة موسومة.
+Hoop stress 62.5 MPa, Lame von Mises 57.4 MPa, required thickness+corrosion 9.48 mm, Colebrook hydraulics with pump duty 0.533 m3/s at 45.93 m, Joukowsky water hammer 1.477 MPa, thermal expansion 72.0 mm, vessel 20.94 m3, labelled simplified buckling and PSV screen, educational Miner/Paris fatigue and strict pressure/flow CSV — live 14-KPI dashboard and Sabouna AI, bilingual with documented limits, educational only, not design or code compliance, simplified models labelled.
+
+🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/lab-pipeline-pressure-vessel-engineering/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/lab-pipeline-pressure-vessel-engineering)
+
+</td>
+</tr>
+</table>
 <table>
 <tr>
 <td width="50%" valign="top">
