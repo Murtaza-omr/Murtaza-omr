@@ -137,6 +137,7 @@ Cybersecurity · Python Programming · Drone Engineering · AI Engineering · Co
 | [🔌 LAB 08 — Electronics Circuit Simulator](https://murtaza-omr.github.io/lab-electronics-circuit/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-electronics-circuit?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-electronics-circuit) |
 | [👁️ LAB 09 — Computer Vision Research Lab](https://murtaza-omr.github.io/lab-computer-vision/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-computer-vision?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-computer-vision) |
 | [🔥 LAB 42 — Fire Protection & Life Safety Engineering Lab](https://murtaza-omr.github.io/lab-fire-protection-life-safety/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-fire-protection-life-safety?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-fire-protection-life-safety) |
+| [🔋 LAB 61 — Electric Vehicle, Battery & Charging Engineering Lab](https://murtaza-omr.github.io/lab-electric-vehicle-battery-charging/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-electric-vehicle-battery-charging?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-electric-vehicle-battery-charging) |
 | [🏢 LAB 60 — Data Center & Critical Facilities Engineering Lab](https://murtaza-omr.github.io/lab-data-center-critical-facilities/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-data-center-critical-facilities?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-data-center-critical-facilities) |
 | [🧪 LAB 59 — Corrosion & Electrochemical Engineering Lab](https://murtaza-omr.github.io/lab-corrosion-electrochemical-engineering/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-corrosion-electrochemical-engineering?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-corrosion-electrochemical-engineering) |
 | [🛰️ LAB 58 — Photogrammetry, Remote Sensing & GIS Engineering Lab](https://murtaza-omr.github.io/lab-photogrammetry-remote-sensing-gis/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-photogrammetry-remote-sensing-gis?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-photogrammetry-remote-sensing-gis) |
@@ -1113,6 +1114,19 @@ Decode real ASTM F3411 drone Remote ID broadcasts from hex, base64 or a file: id
 ### 💻 هندسة الكمبيوتر | Computer Engineering
 
 <table>
+<tr>
+<td width="50%" valign="top">
+
+#### 🔋 LAB 61 — مختبر هندسة المركبات الكهربائية والبطاريات والشحن
+#### LAB 61 — Electric Vehicle, Battery & Charging Engineering Lab
+
+تحجيم حزمة بطارية، مدى واستهلاك وكلفة، محرك وأداء مبسّط موسوم، شحن CC–CV مبسّط موسوم، حرارة كتلية وتدهور تجريبي موسومان، كبح استرجاعي، ودورة قيادة CSV صارمة — لوحة 14 مؤشراً حية وصابونة AI، ثنائي اللغة وحدود موثقة، تعليمي فقط ليس تصميم بطارية/BMS/شحن ولا شهادة سلامة.
+Battery pack sizing, range, consumption and cost, labelled simplified motor performance, labelled simplified CC-CV charging, labelled lumped thermal and empirical degradation, regenerative braking, and strict drive-cycle CSV — live 14-KPI dashboard and Sabouna AI, bilingual with documented limits, educational only, not a battery/BMS/charging design or safety certification.
+
+🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/lab-electric-vehicle-battery-charging/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/lab-electric-vehicle-battery-charging)
+
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 
