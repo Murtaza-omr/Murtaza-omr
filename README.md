@@ -137,6 +137,7 @@ Cybersecurity · Python Programming · Drone Engineering · AI Engineering · Co
 | [🔌 LAB 08 — Electronics Circuit Simulator](https://murtaza-omr.github.io/lab-electronics-circuit/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-electronics-circuit?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-electronics-circuit) |
 | [👁️ LAB 09 — Computer Vision Research Lab](https://murtaza-omr.github.io/lab-computer-vision/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-computer-vision?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-computer-vision) |
 | [🔥 LAB 42 — Fire Protection & Life Safety Engineering Lab](https://murtaza-omr.github.io/lab-fire-protection-life-safety/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-fire-protection-life-safety?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-fire-protection-life-safety) |
+| [💧 LAB 70 — Water Distribution & Wastewater Collection Networks Engineering Lab](https://murtaza-omr.github.io/lab-water-distribution-sewer-networks/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-water-distribution-sewer-networks?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-water-distribution-sewer-networks) |
 | [♨️ LAB 69 — Geothermal Energy & Ground-Source Heat Pump Engineering Lab](https://murtaza-omr.github.io/lab-geothermal-energy-gshp/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-geothermal-energy-gshp?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-geothermal-energy-gshp) |
 | [🛢️ LAB 68 — Pipeline & Pressure Vessel Engineering Lab](https://murtaza-omr.github.io/lab-pipeline-pressure-vessel-engineering/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-pipeline-pressure-vessel-engineering?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-pipeline-pressure-vessel-engineering) |
 | [🌊 LAB 67 — Dam, Reservoir & Spillway Engineering Lab](https://murtaza-omr.github.io/lab-dam-reservoir-spillway-engineering/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-dam-reservoir-spillway-engineering?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-dam-reservoir-spillway-engineering) |
@@ -1121,6 +1122,21 @@ Decode real ASTM F3411 drone Remote ID broadcasts from hex, base64 or a file: id
 
 ### 💻 هندسة الكمبيوتر | Computer Engineering
 
+<table>
+<tr>
+<td width="50%" valign="top">
+
+#### 💧 LAB 70 — مختبر هندسة شبكات توزيع المياه وشبكات الصرف الصحي
+#### LAB 70 — Water Distribution & Wastewater Collection Networks Engineering Lab
+
+سكان مستقبليون 74,297 وطلب متوسط 154.8 L/s وذروة ساعة 340.5 L/s، تخزين مبسّط موسوم 7,885 m³، سرعة أنبوب 1.273 m/s وفقد Hazen-Williams ‏5.823 m وضغط مصبّ (DW) ‏388.7 kPa، Hardy-Cross متقارب Σh≈0، مضخة 232.0 L/s عند 58.46 m، كلور مخرج 1.178 mg/L (CT ليس اعتماد تطهير)، صرف Q/Qfull ‏0.672 وذروة طقس رطب 462.5 L/s وتشغيل رفع 16.36/h وCSV صارم بعيّنة اصطناعية موسومة — لوحة 14 مؤشراً حية وصابونة AI، ثنائي اللغة وحدود موثقة، تعليمي فقط ليس تصميم شبكة ولا EPANET/SWMM ولا مطابقة كود ولا إنشاء، النماذج المبسّطة موسومة.
+Future population 74,297, average demand 154.8 L/s and peak-hour 340.5 L/s, labelled simplified storage 7,885 m3, pipe velocity 1.273 m/s, Hazen-Williams head loss 5.823 m and downstream pressure (DW) 388.7 kPa, converged Hardy-Cross (sum h approx 0), pump 232.0 L/s at 58.46 m, outlet chlorine 1.178 mg/L (CT is not disinfection credit), sewer Q/Qfull 0.672, peak wet-weather 462.5 L/s, lift-station starts 16.36/h and strict CSV with labelled synthetic sample — live 14-KPI dashboard and Sabouna AI, bilingual with documented limits, educational only, not network design, EPANET/SWMM, code compliance or construction, simplified models labelled.
+
+🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/lab-water-distribution-sewer-networks/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/lab-water-distribution-sewer-networks)
+
+</td>
+</tr>
+</table>
 <table>
 <tr>
 <td width="50%" valign="top">
