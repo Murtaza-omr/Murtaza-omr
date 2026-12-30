@@ -137,6 +137,7 @@ Cybersecurity · Python Programming · Drone Engineering · AI Engineering · Co
 | [🔌 LAB 08 — Electronics Circuit Simulator](https://murtaza-omr.github.io/lab-electronics-circuit/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-electronics-circuit?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-electronics-circuit) |
 | [👁️ LAB 09 — Computer Vision Research Lab](https://murtaza-omr.github.io/lab-computer-vision/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-computer-vision?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-computer-vision) |
 | [🔥 LAB 42 — Fire Protection & Life Safety Engineering Lab](https://murtaza-omr.github.io/lab-fire-protection-life-safety/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-fire-protection-life-safety?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-fire-protection-life-safety) |
+| [♨️ LAB 69 — Geothermal Energy & Ground-Source Heat Pump Engineering Lab](https://murtaza-omr.github.io/lab-geothermal-energy-gshp/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-geothermal-energy-gshp?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-geothermal-energy-gshp) |
 | [🛢️ LAB 68 — Pipeline & Pressure Vessel Engineering Lab](https://murtaza-omr.github.io/lab-pipeline-pressure-vessel-engineering/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-pipeline-pressure-vessel-engineering?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-pipeline-pressure-vessel-engineering) |
 | [🌊 LAB 67 — Dam, Reservoir & Spillway Engineering Lab](https://murtaza-omr.github.io/lab-dam-reservoir-spillway-engineering/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-dam-reservoir-spillway-engineering?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-dam-reservoir-spillway-engineering) |
 | [✈️ LAB 66 — Airport & Airfield Engineering Lab](https://murtaza-omr.github.io/lab-airport-airfield-engineering/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-airport-airfield-engineering?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-airport-airfield-engineering) |
@@ -1120,6 +1121,21 @@ Decode real ASTM F3411 drone Remote ID broadcasts from hex, base64 or a file: id
 
 ### 💻 هندسة الكمبيوتر | Computer Engineering
 
+<table>
+<tr>
+<td width="50%" valign="top">
+
+#### ♨️ LAB 69 — مختبر هندسة الطاقة الحرارية الأرضية والمضخات الحرارية الأرضية
+#### LAB 69 — Geothermal Energy & Ground-Source Heat Pump Engineering Lab
+
+حرارة خزان 90.0 °C وحرارة في المكان مبسّطة موسومة 190.18 PJ، قدرة زوج إنتاج/حقن 9.405 MWth واختراق حراري مبسّط موسوم 25.1 سنة، ORC صافي 593 kW بكفاءة 8.05%، مبادل مباشر 5,756 kW وفعالية 0.656، COP مضخة أرضية 4.62 وطول آبار مبسّط موسوم 313 m، انجراف مبسّط موسوم ليس g-function، فرز LSI مبسّط موسوم ليس جيوكيمياء، LCOE مبسّط موسوم 0.1213 $/kWh وCSV تاريخ إنتاج صارم — لوحة 14 مؤشراً حية وصابونة AI، ثنائي اللغة وحدود موثقة، تعليمي فقط ليس تصميم حفر أو خزان أو شهادة تصميم، النماذج المبسّطة موسومة.
+Reservoir 90.0 C, labelled simplified heat-in-place 190.18 PJ, doublet 9.405 MWth and labelled simplified breakthrough 25.1 yr, ORC net 593 kW at 8.05%, direct-use HX 5,756 kW and effectiveness 0.656, GSHP COP 4.62 and labelled simplified borehole length 313 m, labelled simplified drift (not g-function), labelled simplified LSI screen (not geochemistry), labelled simplified LCOE 0.1213 $/kWh and strict production-history CSV — live 14-KPI dashboard and Sabouna AI, bilingual with documented limits, educational only, not drilling/reservoir design or certification, simplified models labelled.
+
+🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/lab-geothermal-energy-gshp/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/lab-geothermal-energy-gshp)
+
+</td>
+</tr>
+</table>
 <table>
 <tr>
 <td width="50%" valign="top">
