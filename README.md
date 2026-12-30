@@ -137,6 +137,7 @@ Cybersecurity · Python Programming · Drone Engineering · AI Engineering · Co
 | [🔌 LAB 08 — Electronics Circuit Simulator](https://murtaza-omr.github.io/lab-electronics-circuit/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-electronics-circuit?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-electronics-circuit) |
 | [👁️ LAB 09 — Computer Vision Research Lab](https://murtaza-omr.github.io/lab-computer-vision/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-computer-vision?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-computer-vision) |
 | [🔥 LAB 42 — Fire Protection & Life Safety Engineering Lab](https://murtaza-omr.github.io/lab-fire-protection-life-safety/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-fire-protection-life-safety?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-fire-protection-life-safety) |
+| [✈️ LAB 66 — Airport & Airfield Engineering Lab](https://murtaza-omr.github.io/lab-airport-airfield-engineering/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-airport-airfield-engineering?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-airport-airfield-engineering) |
 | [🚇 LAB 65 — Tunnel & Underground Engineering Lab](https://murtaza-omr.github.io/lab-tunnel-underground-engineering/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-tunnel-underground-engineering?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-tunnel-underground-engineering) |
 | [🌉 LAB 64 — Bridge Engineering & Load Rating Lab](https://murtaza-omr.github.io/lab-bridge-engineering-load-rating/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-bridge-engineering-load-rating?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-bridge-engineering-load-rating) |
 | [⚡ LAB 63 — Smart Grid & Microgrid Engineering Lab](https://murtaza-omr.github.io/lab-smart-grid-microgrid-engineering/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-smart-grid-microgrid-engineering?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-smart-grid-microgrid-engineering) |
@@ -1117,6 +1118,21 @@ Decode real ASTM F3411 drone Remote ID broadcasts from hex, base64 or a file: id
 
 ### 💻 هندسة الكمبيوتر | Computer Engineering
 
+<table>
+<tr>
+<td width="50%" valign="top">
+
+#### ✈️ LAB 66 — مختبر هندسة المطارات والمدرجات والعمليات الجوية الأرضية
+#### LAB 66 — Airport & Airfield Engineering Lab
+
+طول مدرج مصحح 3,567.35 m بتصحيحات تعليمية بأسلوب ICAO موسومة ومسافات معلنة TORA/TODA/ASDA/LDA، رياح جانبية 13.79 kt وتغطية وردة رياح 84%، رصف ACN/PCN تعليمي مبسّط موسوم 0.867 وسماكة CBR مبسّطة 356.73 mm، عوائق OLS مبسّطة موسومة، سعة 40 حركة/ساعة وتأخير مبسّط موسوم 4.25 min، ساحة ووقود وأمتعة وفحص ضوضاء مبسّط موسوم وCSV حركات صارم — لوحة 14 مؤشراً حية وصابونة AI، ثنائي اللغة وحدود موثقة، تعليمي فقط ليس تصميم مطار ولا تشغيلاً ولا مطابقة كود.
+Corrected runway length 3,567.35 m with labelled ICAO-style educational corrections and declared distances TORA/TODA/ASDA/LDA, crosswind 13.79 kt and 84% wind-rose coverage, labelled simplified educational ACN/PCN 0.867 and simplified CBR thickness 356.73 mm, labelled simplified OLS, capacity 40 mov/h with labelled simplified delay 4.25 min, apron, fuel, baggage, labelled simplified noise screening and strict movements CSV — live 14-KPI dashboard and Sabouna AI, bilingual with documented limits, educational only, not airport design, operations or code compliance.
+
+🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/lab-airport-airfield-engineering/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/lab-airport-airfield-engineering)
+
+</td>
+</tr>
+</table>
 <table>
 <tr>
 <td width="50%" valign="top">
