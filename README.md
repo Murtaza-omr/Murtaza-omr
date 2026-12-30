@@ -137,6 +137,7 @@ Cybersecurity · Python Programming · Drone Engineering · AI Engineering · Co
 | [🔌 LAB 08 — Electronics Circuit Simulator](https://murtaza-omr.github.io/lab-electronics-circuit/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-electronics-circuit?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-electronics-circuit) |
 | [👁️ LAB 09 — Computer Vision Research Lab](https://murtaza-omr.github.io/lab-computer-vision/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-computer-vision?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-computer-vision) |
 | [🔥 LAB 42 — Fire Protection & Life Safety Engineering Lab](https://murtaza-omr.github.io/lab-fire-protection-life-safety/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-fire-protection-life-safety?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-fire-protection-life-safety) |
+| [🌊 LAB 67 — Dam, Reservoir & Spillway Engineering Lab](https://murtaza-omr.github.io/lab-dam-reservoir-spillway-engineering/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-dam-reservoir-spillway-engineering?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-dam-reservoir-spillway-engineering) |
 | [✈️ LAB 66 — Airport & Airfield Engineering Lab](https://murtaza-omr.github.io/lab-airport-airfield-engineering/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-airport-airfield-engineering?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-airport-airfield-engineering) |
 | [🚇 LAB 65 — Tunnel & Underground Engineering Lab](https://murtaza-omr.github.io/lab-tunnel-underground-engineering/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-tunnel-underground-engineering?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-tunnel-underground-engineering) |
 | [🌉 LAB 64 — Bridge Engineering & Load Rating Lab](https://murtaza-omr.github.io/lab-bridge-engineering-load-rating/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-bridge-engineering-load-rating?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-bridge-engineering-load-rating) |
@@ -1118,6 +1119,21 @@ Decode real ASTM F3411 drone Remote ID broadcasts from hex, base64 or a file: id
 
 ### 💻 هندسة الكمبيوتر | Computer Engineering
 
+<table>
+<tr>
+<td width="50%" valign="top">
+
+#### 🌊 LAB 67 — مختبر هندسة السدود والخزانات والمفيضات
+#### LAB 67 — Dam, Reservoir & Spillway Engineering Lab
+
+استقرار سد خرساني ثقلي FS انزلاق 1.414 وانقلاب 2.027، تخزين حي 229.5 Mm³، مفيض 981.1 m³/s، توجيه فيضان Modified Puls بذروة موجّهة 1353.1 m³/s وتوهين 24.8%، FS أنابيب 1.68، قدرة كهرومائية 53.05 MW، احتجاز رواسب Brune مبسّطة موسومة 93.8% وCSV صارم — لوحة 14 مؤشراً حية وصابونة AI، ثنائي اللغة وحدود موثقة، تعليمي فقط ليس تصميم سد ولا تقييم سلامة رسمي، النماذج المبسّطة موسومة.
+Concrete gravity dam stability FS sliding 1.414 and overturning 2.027, live storage 229.5 Mm3, spillway 981.1 m3/s, Modified Puls flood routing with routed peak 1353.1 m3/s and 24.8% attenuation, piping FS 1.68, hydropower capacity 53.05 MW, labelled simplified Brune sediment trapping 93.8% and strict CSV — live 14-KPI dashboard and Sabouna AI, bilingual with documented limits, educational only, not dam design or an official safety assessment, simplified models labelled.
+
+🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/lab-dam-reservoir-spillway-engineering/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/lab-dam-reservoir-spillway-engineering)
+
+</td>
+</tr>
+</table>
 <table>
 <tr>
 <td width="50%" valign="top">
