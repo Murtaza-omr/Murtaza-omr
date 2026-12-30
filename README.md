@@ -137,6 +137,7 @@ Cybersecurity · Python Programming · Drone Engineering · AI Engineering · Co
 | [🔌 LAB 08 — Electronics Circuit Simulator](https://murtaza-omr.github.io/lab-electronics-circuit/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-electronics-circuit?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-electronics-circuit) |
 | [👁️ LAB 09 — Computer Vision Research Lab](https://murtaza-omr.github.io/lab-computer-vision/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-computer-vision?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-computer-vision) |
 | [🔥 LAB 42 — Fire Protection & Life Safety Engineering Lab](https://murtaza-omr.github.io/lab-fire-protection-life-safety/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-fire-protection-life-safety?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-fire-protection-life-safety) |
+| [⚡ LAB 63 — Smart Grid & Microgrid Engineering Lab](https://murtaza-omr.github.io/lab-smart-grid-microgrid-engineering/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-smart-grid-microgrid-engineering?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-smart-grid-microgrid-engineering) |
 | [💡 LAB 62 — Lighting & Illumination Engineering Lab](https://murtaza-omr.github.io/lab-lighting-illumination-engineering/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-lighting-illumination-engineering?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-lighting-illumination-engineering) |
 | [🔋 LAB 61 — Electric Vehicle, Battery & Charging Engineering Lab](https://murtaza-omr.github.io/lab-electric-vehicle-battery-charging/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-electric-vehicle-battery-charging?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-electric-vehicle-battery-charging) |
 | [🏢 LAB 60 — Data Center & Critical Facilities Engineering Lab](https://murtaza-omr.github.io/lab-data-center-critical-facilities/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-data-center-critical-facilities?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-data-center-critical-facilities) |
@@ -1114,6 +1115,21 @@ Decode real ASTM F3411 drone Remote ID broadcasts from hex, base64 or a file: id
 
 ### 💻 هندسة الكمبيوتر | Computer Engineering
 
+<table>
+<tr>
+<td width="50%" valign="top">
+
+#### ⚡ LAB 63 — مختبر هندسة الشبكات الذكية والشبكات المصغّرة
+#### LAB 63 — Smart Grid & Microgrid Engineering Lab
+
+إرسال شبكة مصغّرة بقواعد مبسّطة موسومة (كسر متجدد 67.1٪)، استجابة طلب تحلق الذروة 850→806 kW، انحدار تردد وقصور مبسّط موسوم، استضافة مغذٍّ وارتفاع جهد مبسّط موسوم، موثوقية SAIDI واقتصاد مبسّط موسوم، وCSV ساعي صارم — لوحة 14 مؤشراً حية وصابونة AI، ثنائي اللغة وحدود موثقة، تعليمي فقط ليس تصميم شبكة ولا إعدادات حماية ولا موافقة ربط.
+Labelled simplified rule-based microgrid dispatch (67.1% renewable fraction), demand response shaving peak 850 to 806 kW, labelled simplified droop and inertia, feeder hosting and voltage rise, SAIDI reliability and labelled simplified economics, and strict hourly CSV — live 14-KPI dashboard and Sabouna AI, bilingual with documented limits, educational only, not a grid design, protection settings or interconnection approval.
+
+🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/lab-smart-grid-microgrid-engineering/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/lab-smart-grid-microgrid-engineering)
+
+</td>
+</tr>
+</table>
 <table>
 <tr>
 <td width="50%" valign="top">
