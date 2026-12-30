@@ -137,6 +137,7 @@ Cybersecurity · Python Programming · Drone Engineering · AI Engineering · Co
 | [🔌 LAB 08 — Electronics Circuit Simulator](https://murtaza-omr.github.io/lab-electronics-circuit/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-electronics-circuit?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-electronics-circuit) |
 | [👁️ LAB 09 — Computer Vision Research Lab](https://murtaza-omr.github.io/lab-computer-vision/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-computer-vision?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-computer-vision) |
 | [🔥 LAB 42 — Fire Protection & Life Safety Engineering Lab](https://murtaza-omr.github.io/lab-fire-protection-life-safety/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-fire-protection-life-safety?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-fire-protection-life-safety) |
+| [🌉 LAB 64 — Bridge Engineering & Load Rating Lab](https://murtaza-omr.github.io/lab-bridge-engineering-load-rating/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-bridge-engineering-load-rating?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-bridge-engineering-load-rating) |
 | [⚡ LAB 63 — Smart Grid & Microgrid Engineering Lab](https://murtaza-omr.github.io/lab-smart-grid-microgrid-engineering/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-smart-grid-microgrid-engineering?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-smart-grid-microgrid-engineering) |
 | [💡 LAB 62 — Lighting & Illumination Engineering Lab](https://murtaza-omr.github.io/lab-lighting-illumination-engineering/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-lighting-illumination-engineering?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-lighting-illumination-engineering) |
 | [🔋 LAB 61 — Electric Vehicle, Battery & Charging Engineering Lab](https://murtaza-omr.github.io/lab-electric-vehicle-battery-charging/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-electric-vehicle-battery-charging?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-electric-vehicle-battery-charging) |
@@ -1115,6 +1116,21 @@ Decode real ASTM F3411 drone Remote ID broadcasts from hex, base64 or a file: id
 
 ### 💻 هندسة الكمبيوتر | Computer Engineering
 
+<table>
+<tr>
+<td width="50%" valign="top">
+
+#### 🌉 LAB 64 — مختبر هندسة الجسور وتقييم الحمولة
+#### LAB 64 — Bridge Engineering & Load Rating Lab
+
+خطوط تأثير وأحمال متحركة بمسح المواضع (عزم حي أقصى 2,055.7 kN·m)، عوارض وبلاطة سطح، خرسانة مسبقة الإجهاد بخسائر مبسّطة موسومة، مساند وتمدد حراري، تقييم حمولة تعليمي مبسّط موسوم RF ‏1.319 ليس تقييماً رسمياً، كلال ونحر مبسّط موسوم، وCSV صارم — لوحة 14 مؤشراً حية وصابونة AI، ثنائي اللغة وحدود موثقة، تعليمي فقط ليس تصميم جسر ولا تقييم حمولة رسمي ولا فحص سلامة.
+Influence lines and moving loads by placement scan (max live moment 2,055.7 kN·m), girders and deck slab, prestressed concrete with labelled simplified losses, bearings and thermal expansion, labelled simplified educational load rating RF 1.319, not an official rating, fatigue and labelled simplified scour, and strict CSV — live 14-KPI dashboard and Sabouna AI, bilingual with documented limits, educational only, not bridge design, official load rating or safety inspection.
+
+🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/lab-bridge-engineering-load-rating/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/lab-bridge-engineering-load-rating)
+
+</td>
+</tr>
+</table>
 <table>
 <tr>
 <td width="50%" valign="top">
