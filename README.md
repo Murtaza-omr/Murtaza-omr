@@ -137,6 +137,7 @@ Cybersecurity · Python Programming · Drone Engineering · AI Engineering · Co
 | [🔌 LAB 08 — Electronics Circuit Simulator](https://murtaza-omr.github.io/lab-electronics-circuit/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-electronics-circuit?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-electronics-circuit) |
 | [👁️ LAB 09 — Computer Vision Research Lab](https://murtaza-omr.github.io/lab-computer-vision/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-computer-vision?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-computer-vision) |
 | [🔥 LAB 42 — Fire Protection & Life Safety Engineering Lab](https://murtaza-omr.github.io/lab-fire-protection-life-safety/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-fire-protection-life-safety?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-fire-protection-life-safety) |
+| [🌐 LAB 74 — Distributed Systems & Cloud Engineering Lab](https://murtaza-omr.github.io/lab-distributed-systems-cloud/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-distributed-systems-cloud?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-distributed-systems-cloud) |
 | [⚡ LAB 73 — High Voltage & Electrical Insulation Engineering Lab](https://murtaza-omr.github.io/lab-high-voltage-insulation/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-high-voltage-insulation?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-high-voltage-insulation) |
 | [🌍 LAB 72 — Carbon Capture Utilization & Storage (CCUS) Lab](https://murtaza-omr.github.io/lab-carbon-capture-storage/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-carbon-capture-storage?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-carbon-capture-storage) |
 | [♻️ LAB 71 — Solid Waste Recycling & Circular Economy Lab](https://murtaza-omr.github.io/lab-solid-waste-circular-economy/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-solid-waste-circular-economy?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-solid-waste-circular-economy) |
@@ -1125,6 +1126,21 @@ Decode real ASTM F3411 drone Remote ID broadcasts from hex, base64 or a file: id
 
 ### 💻 هندسة الكمبيوتر | Computer Engineering
 
+<table>
+<tr>
+<td width="50%" valign="top">
+
+#### 🌐 LAB 74 — مختبر هندسة الأنظمة الموزعة والسحابة
+#### LAB 74 — Distributed Systems & Cloud Engineering Lab
+
+زمن RTT ‏81.02 ms وBDP ‏10.128 MB وإنتاجية قصوى 103.5 Mbps، توفر تسلسلي 99.7003% وميزانية أخطاء 21.60 min واحتراق مبسّط موسوم 4.00×، تداخل نصاب 1، تجزئة متسقة 1.079× ومفاتيح منقولة 1,467، Raft تعليمي بمؤشر التزام 115، Erlang-C ‏59.64% ومتوسط استجابة 6.982 ms، كاش فعّال 24.80 ms، مثيلات مطلوبة 10 بأسعار المستخدم، وCSV صارم بعيّنة اصطناعية موسومة SYNTHETIC زمن p95 فيها 132 ms — لوحة 14 مؤشراً حية وصابونة AI، ثنائي اللغة وحدود موثقة، تعليمي فقط ليس تصميم إنتاج ولا SRE، النماذج المبسّطة موسومة.
+RTT 81.02 ms, BDP 10.128 MB, max throughput 103.5 Mbps, series availability 99.7003%, error budget 21.60 min, labelled simplified burn rate 4.00x, quorum overlap 1, consistent-hash imbalance 1.079x with 1,467 keys moved, educational Raft commit index 115, Erlang-C 59.64%, mean queue response 6.982 ms, effective cache latency 24.80 ms, 10 instances needed at user-entered prices, and strict CSV with labelled SYNTHETIC sample at p95 132 ms — live 14-KPI dashboard and Sabouna AI, bilingual with documented limits, educational only, not production design or SRE, simplified models labelled.
+
+🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/lab-distributed-systems-cloud/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/lab-distributed-systems-cloud)
+
+</td>
+</tr>
+</table>
 <table>
 <tr>
 <td width="50%" valign="top">
