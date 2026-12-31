@@ -137,6 +137,7 @@ Cybersecurity · Python Programming · Drone Engineering · AI Engineering · Co
 | [🔌 LAB 08 — Electronics Circuit Simulator](https://murtaza-omr.github.io/lab-electronics-circuit/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-electronics-circuit?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-electronics-circuit) |
 | [👁️ LAB 09 — Computer Vision Research Lab](https://murtaza-omr.github.io/lab-computer-vision/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-computer-vision?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-computer-vision) |
 | [🔥 LAB 42 — Fire Protection & Life Safety Engineering Lab](https://murtaza-omr.github.io/lab-fire-protection-life-safety/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-fire-protection-life-safety?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-fire-protection-life-safety) |
+| [♻️ LAB 71 — Solid Waste Recycling & Circular Economy Lab](https://murtaza-omr.github.io/lab-solid-waste-circular-economy/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-solid-waste-circular-economy?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-solid-waste-circular-economy) |
 | [💧 LAB 70 — Water Distribution & Wastewater Collection Networks Engineering Lab](https://murtaza-omr.github.io/lab-water-distribution-sewer-networks/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-water-distribution-sewer-networks?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-water-distribution-sewer-networks) |
 | [♨️ LAB 69 — Geothermal Energy & Ground-Source Heat Pump Engineering Lab](https://murtaza-omr.github.io/lab-geothermal-energy-gshp/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-geothermal-energy-gshp?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-geothermal-energy-gshp) |
 | [🛢️ LAB 68 — Pipeline & Pressure Vessel Engineering Lab](https://murtaza-omr.github.io/lab-pipeline-pressure-vessel-engineering/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-pipeline-pressure-vessel-engineering?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-pipeline-pressure-vessel-engineering) |
@@ -1122,6 +1123,21 @@ Decode real ASTM F3411 drone Remote ID broadcasts from hex, base64 or a file: id
 
 ### 💻 هندسة الكمبيوتر | Computer Engineering
 
+<table>
+<tr>
+<td width="50%" valign="top">
+
+#### ♻️ LAB 71 — مختبر النفايات الصلبة وإعادة التدوير والاقتصاد الدائري
+#### LAB 71 — Solid Waste Recycling & Circular Economy Lab
+
+توليد 180 t/d وبقايا 117 t/d وتحويل 35% ومستقبلي 242.26 t/d، كلفة جمع 29.96 عملة/t، استرداد MRF ‏54.81 t/d والتقاط 73.17% وإيراد 4,125.60 عملة/d، سماد B/A ‏0.527 وهضم لاهوائي 12.68 MWh_e/d، عمر مكب 42.0 سنة وCH4 ‏8,658 m³/d، تحويل لطاقة 2.68 MW_e بقيمة LHV ‏9.21، تجنّب 40.26 tCO2e/d بعوامل مستخدم — ليست LCA معتمدة، دائرية 41.45/100 وCSV صارم بعيّنة اصطناعية موسومة تحويلها 36.41% — لوحة مؤشرات حية وصابونة AI، ثنائي اللغة وحدود موثقة، تعليمي فقط ليس تصميم منشأة ولا مطابقة كود ولا إنشاء، النماذج المبسّطة موسومة.
+Generation 180 t/d, residual 117 t/d, diversion 35%, future 242.26 t/d, collection cost 29.96 currency/t, MRF recovered 54.81 t/d at 73.17% capture, revenue 4,125.60 currency/d, compost B/A 0.527, anaerobic digestion 12.68 MWh_e/d, landfill life 42.0 yr, CH4 8,658 m3/d, WtE 2.68 MW_e at LHV 9.21, avoided 40.26 tCO2e/d from user factors — not a certified LCA, circularity 41.45/100 and strict CSV with labelled synthetic sample at 36.41% diversion — live KPI dashboard and Sabouna AI, bilingual with documented limits, educational only, not facility design, code compliance or construction, simplified models labelled.
+
+🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/lab-solid-waste-circular-economy/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/lab-solid-waste-circular-economy)
+
+</td>
+</tr>
+</table>
 <table>
 <tr>
 <td width="50%" valign="top">
