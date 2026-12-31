@@ -137,6 +137,7 @@ Cybersecurity · Python Programming · Drone Engineering · AI Engineering · Co
 | [🔌 LAB 08 — Electronics Circuit Simulator](https://murtaza-omr.github.io/lab-electronics-circuit/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-electronics-circuit?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-electronics-circuit) |
 | [👁️ LAB 09 — Computer Vision Research Lab](https://murtaza-omr.github.io/lab-computer-vision/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-computer-vision?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-computer-vision) |
 | [🔥 LAB 42 — Fire Protection & Life Safety Engineering Lab](https://murtaza-omr.github.io/lab-fire-protection-life-safety/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-fire-protection-life-safety?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-fire-protection-life-safety) |
+| [⚡ LAB 73 — High Voltage & Electrical Insulation Engineering Lab](https://murtaza-omr.github.io/lab-high-voltage-insulation/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-high-voltage-insulation?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-high-voltage-insulation) |
 | [🌍 LAB 72 — Carbon Capture Utilization & Storage (CCUS) Lab](https://murtaza-omr.github.io/lab-carbon-capture-storage/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-carbon-capture-storage?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-carbon-capture-storage) |
 | [♻️ LAB 71 — Solid Waste Recycling & Circular Economy Lab](https://murtaza-omr.github.io/lab-solid-waste-circular-economy/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-solid-waste-circular-economy?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-solid-waste-circular-economy) |
 | [💧 LAB 70 — Water Distribution & Wastewater Collection Networks Engineering Lab](https://murtaza-omr.github.io/lab-water-distribution-sewer-networks/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-water-distribution-sewer-networks?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-water-distribution-sewer-networks) |
@@ -1124,6 +1125,21 @@ Decode real ASTM F3411 drone Remote ID broadcasts from hex, base64 or a file: id
 
 ### 💻 هندسة الكمبيوتر | Computer Engineering
 
+<table>
+<tr>
+<td width="50%" valign="top">
+
+#### ⚡ LAB 73 — مختبر هندسة الجهد العالي والعزل الكهربائي
+#### LAB 73 — High Voltage & Electrical Insulation Engineering Lab
+
+مجال أقصى Emax ‏36.65 kV/cm RMS وكفاءة η ‏0.462، باشن هواء 35.51 kV ذروة وSF6 موسوم 88.77، هامش حماية 132.1% وهامش MCOV ‏10.2%، زحف مطلوب 2,904.9 mm (طور-أرض بأسلوب USCD) بهامش +79.01%، بدء كورونا 195.4 kV RMS طور بنسبة 2.56×، فقد عازل 1.963 W ومجال طبقة-1 ‏10.09 kV/mm وطاقة مخزونة 46.5 J وCSV صارم بعيّنة اصطناعية موسومة متوسط تفريغها الجزئي 451.8 pC — لوحة 14 مؤشراً حية وصابونة AI، ثنائي اللغة وحدود موثقة، تحذير سلامة جهد عالٍ، تعليمي فقط ليس تصميم عزل ولا إنشاء، النماذج المبسّطة موسومة.
+Emax 36.65 kV/cm RMS, eta 0.462, Paschen air 35.51 kV peak, labelled SF6 88.77, protective margin 132.1%, MCOV margin 10.2%, required creepage 2,904.9 mm (phase-earth USCD-style) with +79.01% margin, corona onset 195.4 kV RMS phase at 2.56x, dielectric loss 1.963 W, layer-1 field 10.09 kV/mm, stored energy 46.5 J and strict CSV with labelled synthetic sample at mean PD 451.8 pC — live 14-KPI dashboard and Sabouna AI, bilingual with documented limits, high-voltage safety warning, educational only, not insulation design or construction, simplified models labelled.
+
+🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/lab-high-voltage-insulation/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/lab-high-voltage-insulation)
+
+</td>
+</tr>
+</table>
 <table>
 <tr>
 <td width="50%" valign="top">
