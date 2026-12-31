@@ -137,6 +137,7 @@ Cybersecurity · Python Programming · Drone Engineering · AI Engineering · Co
 | [🔌 LAB 08 — Electronics Circuit Simulator](https://murtaza-omr.github.io/lab-electronics-circuit/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-electronics-circuit?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-electronics-circuit) |
 | [👁️ LAB 09 — Computer Vision Research Lab](https://murtaza-omr.github.io/lab-computer-vision/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-computer-vision?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-computer-vision) |
 | [🔥 LAB 42 — Fire Protection & Life Safety Engineering Lab](https://murtaza-omr.github.io/lab-fire-protection-life-safety/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-fire-protection-life-safety?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-fire-protection-life-safety) |
+| [🌍 LAB 72 — Carbon Capture Utilization & Storage (CCUS) Lab](https://murtaza-omr.github.io/lab-carbon-capture-storage/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-carbon-capture-storage?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-carbon-capture-storage) |
 | [♻️ LAB 71 — Solid Waste Recycling & Circular Economy Lab](https://murtaza-omr.github.io/lab-solid-waste-circular-economy/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-solid-waste-circular-economy?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-solid-waste-circular-economy) |
 | [💧 LAB 70 — Water Distribution & Wastewater Collection Networks Engineering Lab](https://murtaza-omr.github.io/lab-water-distribution-sewer-networks/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-water-distribution-sewer-networks?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-water-distribution-sewer-networks) |
 | [♨️ LAB 69 — Geothermal Energy & Ground-Source Heat Pump Engineering Lab](https://murtaza-omr.github.io/lab-geothermal-energy-gshp/) | [![Stars](https://img.shields.io/github/stars/Murtaza-omr/lab-geothermal-energy-gshp?style=flat-square&color=yellow)](https://github.com/Murtaza-omr/lab-geothermal-energy-gshp) |
@@ -1123,6 +1124,21 @@ Decode real ASTM F3411 drone Remote ID broadcasts from hex, base64 or a file: id
 
 ### 💻 هندسة الكمبيوتر | Computer Engineering
 
+<table>
+<tr>
+<td width="50%" valign="top">
+
+#### 🌍 LAB 72 — مختبر هندسة احتجاز الكربون واستخدامه وتخزينه
+#### LAB 72 — Carbon Capture Utilization & Storage (CCUS) Lab
+
+احتجاز 84.82 t/h عند 90.0% وبقايا 9.42 t/h وسنوي 0.679 Mt/yr، تدوير أمين 1,494.3 m³/h، غلاية مبسّطة موسومة 3.058 GJ/t و72.04 MW_th، ضغط 7.90 MW_e وأنبوب مبسّط موسوم هبوطه 17.276 bar، سعة تخزين 11.70 Mt تكفي 17.2 سنة وآبار حقن 2 وعمود مبسّط موسوم 1.074 km، كلفة 150.70 عملة/طن متجنَّب وCSV صارم بعيّنة اصطناعية موسومة 89.99% — لوحة 14 مؤشراً حية وصابونة AI، ثنائي اللغة وحدود موثقة، تعليمي فقط ليس تصميم محطة ولا اعتماد موقع تخزين ولا امتثال انبعاثات، النماذج المبسّطة موسومة.
+Captured 84.82 t/h at 90.0%, residual 9.42 t/h, 0.679 Mt/yr, amine circulation 1,494.3 m3/h, labelled simplified reboiler 3.058 GJ/t and 72.04 MW_th, compression 7.90 MW_e, labelled simplified pipeline drop 17.276 bar, storage 11.70 Mt for 17.2 yr, 2 injection wells, labelled simplified plume 1.074 km, cost 150.70 currency/t avoided and strict CSV with labelled synthetic sample at 89.99% — live 14-KPI dashboard and Sabouna AI, bilingual with documented limits, educational only, not plant design, storage-site certification or emissions compliance, simplified models labelled.
+
+🔗 [المعاينة Live Preview](https://murtaza-omr.github.io/lab-carbon-capture-storage/) · 📦 [المستودع Repository](https://github.com/Murtaza-omr/lab-carbon-capture-storage)
+
+</td>
+</tr>
+</table>
 <table>
 <tr>
 <td width="50%" valign="top">
